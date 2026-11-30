@@ -1,3 +1,4 @@
+import { parentEdgeStatus } from "./pack";
 import type { Person } from "./data";
 
 export type MapScope = "connection" | "context" | "all";
@@ -302,12 +303,10 @@ function makeGraph(people: Person[]): Graph {
           from: id,
           to: person.id,
           kind: "parent",
-          label: person.uncertainty
-            ? "Recorded parent (qualification in record)"
-            : "Recorded parent",
-          status: person.uncertainty ? "uncertain" : "recorded",
+          label: parentEdgeStatus(person, id).label,
+          status: parentEdgeStatus(person, id).uncertain ? "uncertain" : "recorded",
           sources: [...person.sources],
-          notes: person.uncertainty,
+          notes: parentEdgeStatus(person, id).notes,
         });
         adjacent.get(id)!.push({
           from: id,

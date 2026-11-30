@@ -1,0 +1,163 @@
+﻿from_id,to_id,type,status,legitimate,start,end,end_reason,note,sources,record_status,checked_by,checked_on
+william-i,robert-curthose,parent,secure,yes,,,,,,researched,original seed (Manus),2026-11-29
+matilda-of-flanders,robert-curthose,parent,secure,yes,,,,,,researched,original seed (Manus),2026-11-29
+william-i,adeliza-of-normandy,parent,secure,yes,,,,,,researched,original seed (Manus),2026-11-29
+matilda-of-flanders,adeliza-of-normandy,parent,secure,yes,,,,,,researched,original seed (Manus),2026-11-29
+william-i,richard-of-normandy,parent,secure,yes,,,,,,researched,original seed (Manus),2026-11-29
+matilda-of-flanders,richard-of-normandy,parent,secure,yes,,,,,,researched,original seed (Manus),2026-11-29
+william-i,william-ii,parent,secure,yes,,,,,,researched,original seed (Manus),2026-11-29
+matilda-of-flanders,william-ii,parent,secure,yes,,,,,,researched,original seed (Manus),2026-11-29
+william-i,cecilia-of-normandy,parent,secure,yes,,,,,,researched,original seed (Manus),2026-11-29
+matilda-of-flanders,cecilia-of-normandy,parent,secure,yes,,,,,,researched,original seed (Manus),2026-11-29
+william-i,matilda-of-normandy,parent,secure,yes,,,,,,researched,original seed (Manus),2026-11-29
+matilda-of-flanders,matilda-of-normandy,parent,secure,yes,,,,,,researched,original seed (Manus),2026-11-29
+william-i,constance-of-normandy,parent,secure,yes,,,,,,researched,original seed (Manus),2026-11-29
+matilda-of-flanders,constance-of-normandy,parent,secure,yes,,,,,,researched,original seed (Manus),2026-11-29
+william-i,adela-of-normandy,parent,secure,yes,,,,,,researched,original seed (Manus),2026-11-29
+matilda-of-flanders,adela-of-normandy,parent,secure,yes,,,,,,researched,original seed (Manus),2026-11-29
+adela-of-normandy,stephen-count-of-blois,spouse,married,,1080,1102,death,"Britannica explicitly attests marriage in 1080 at Breteuil; the end year is Stephen's death, explicitly dated 1102 by Columbia in the same saved research record. A second ceremonial celebration mentioned in historical DNB is not a second marriage.",https://www.britannica.com/biography/Adela,researched,"research batch v3 (Manus, 2026-11-29)",2026-11-29
+william-i,henry-i,parent,secure,yes,,,,,,researched,original seed (Manus),2026-11-29
+matilda-of-flanders,henry-i,parent,secure,yes,,,,,,researched,original seed (Manus),2026-11-29
+william-i,agatha-of-normandy,parent,disputed,,,,,Named as a daughter only by Orderic Vitalis; the Henry Project and Historic Royal Palaces treat her existence as doubtful (possibly confused with Adeliza).,,researched,original seed (Manus),2026-11-29
+matilda-of-flanders,agatha-of-normandy,parent,disputed,,,,,Named as a daughter only by Orderic Vitalis; the Henry Project and Historic Royal Palaces treat her existence as doubtful (possibly confused with Adeliza).,,researched,original seed (Manus),2026-11-29
+robert-curthose,william-clito,parent,secure,yes,,,,,,researched,original seed (Manus),2026-11-29
+sibyl-of-conversano,william-clito,parent,secure,yes,,,,,,researched,original seed (Manus),2026-11-29
+henry-i,empress-matilda,parent,secure,,,,,,,researched,original seed (Manus),2026-11-29
+matilda-of-scotland,empress-matilda,parent,secure,,,,,,,researched,original seed (Manus),2026-11-29
+henry-i,william-adelin,parent,secure,yes,,,,,,researched,original seed (Manus),2026-11-29
+matilda-of-scotland,william-adelin,parent,secure,yes,,,,,,researched,original seed (Manus),2026-11-29
+adela-of-normandy,stephen,parent,secure,,,,,,,researched,original seed (Manus),2026-11-29
+stephen-count-of-blois,stephen,parent,secure,,,,,,,researched,original seed (Manus),2026-11-29
+matilda-of-boulogne,stephen,spouse,married,,,,,"Marriage is explicit. The start remains blank because Oxford DNB and the saved Stephen reference give 1125, whereas the Matilda reference gives around 1120. No exact end is asserted by the saved spouse_link; Matilda's death is generally dated 1152, with a 1151 variant noted in the saved reference.",https://academic.oup.com/oxford-dictionary-of-national-biography/reference/63486/reference-article-abstract/581148625,researched,"research batch v3 (Manus, 2026-11-29)",2026-11-29
+empress-matilda,henry-ii,parent,secure,,,,,,,researched,original seed (Manus),2026-11-29
+geoffrey-v-of-anjou,henry-ii,parent,secure,,,,,,,researched,original seed (Manus),2026-11-29
+henry-ii,henry-the-young-king,parent,secure,,,,,,,researched,original seed (Manus),2026-11-29
+eleanor-of-aquitaine,henry-the-young-king,parent,secure,,,,,,,researched,original seed (Manus),2026-11-29
+henry-ii,matilda-of-england,parent,secure,,,,,,,researched,original seed (Manus),2026-11-29
+eleanor-of-aquitaine,matilda-of-england,parent,secure,,,,,,,researched,original seed (Manus),2026-11-29
+henry-ii,richard-i,parent,secure,,,,,,,researched,original seed (Manus),2026-11-29
+eleanor-of-aquitaine,richard-i,parent,secure,,,,,,,researched,original seed (Manus),2026-11-29
+henry-ii,john,parent,secure,,,,,,,researched,original seed (Manus),2026-11-29
+eleanor-of-aquitaine,john,parent,secure,,,,,,,researched,original seed (Manus),2026-11-29
+henry-ii,geoffrey-of-brittany,parent,secure,,,,,,,researched,original seed (Manus),2026-11-29
+eleanor-of-aquitaine,geoffrey-of-brittany,parent,secure,,,,,,,researched,original seed (Manus),2026-11-29
+constance-duchess-of-brittany,geoffrey-of-brittany,spouse,married,,1181,1186,death,"Britannica explicitly attests the 1181 marriage. It ended at Geoffrey's death in 1186; saved accounts differ between 19 and 27 August, so no exact termination day is adopted.",https://www.britannica.com/biography/Geoffrey-IV-duke-of-Brittany,researched,"research batch v3 (Manus, 2026-11-29)",2026-11-29
+henry-ii,eleanor-of-england,parent,secure,,,,,,,researched,original seed (Manus),2026-11-29
+eleanor-of-aquitaine,eleanor-of-england,parent,secure,,,,,,,researched,original seed (Manus),2026-11-29
+henry-ii,joan-of-england,parent,secure,,,,,,,researched,original seed (Manus),2026-11-29
+eleanor-of-aquitaine,joan-of-england,parent,secure,,,,,,,researched,original seed (Manus),2026-11-29
+john,henry-iii,parent,secure,,,,,,,researched,"research batch v1 (Manus, 2026-11-29)",2026-11-29
+isabella-of-angouleme,henry-iii,parent,secure,,,,,,,researched,"research batch v1 (Manus, 2026-11-29)",2026-11-29
+john,richard-of-cornwall,parent,secure,,,,,,,researched,"research batch v1 (Manus, 2026-11-29)",2026-11-29
+isabella-of-angouleme,richard-of-cornwall,parent,secure,,,,,,,researched,"research batch v1 (Manus, 2026-11-29)",2026-11-29
+john,eleanor-of-england-countess-of-leicester,parent,secure,,,,,,,researched,"research batch v1 (Manus, 2026-11-29)",2026-11-29
+isabella-of-angouleme,eleanor-of-england-countess-of-leicester,parent,secure,,,,,,,researched,"research batch v1 (Manus, 2026-11-29)",2026-11-29
+henry-iii,edward-i,parent,secure,,,,,,,researched,"research batch v1 (Manus, 2026-11-29)",2026-11-29
+eleanor-of-provence,edward-i,parent,secure,,,,,,,researched,"research batch v1 (Manus, 2026-11-29)",2026-11-29
+henry-iii,edmund-crouchback,parent,secure,,,,,,,researched,"research batch v1 (Manus, 2026-11-29)",2026-11-29
+eleanor-of-provence,edmund-crouchback,parent,secure,,,,,,,researched,"research batch v1 (Manus, 2026-11-29)",2026-11-29
+edward-i,joan-of-acre,parent,secure,,,,,,,researched,"research batch v1 (Manus, 2026-11-29)",2026-11-29
+eleanor-of-castile,joan-of-acre,parent,secure,,,,,,,researched,"research batch v1 (Manus, 2026-11-29)",2026-11-29
+edward-i,edward-ii,parent,secure,,,,,,,researched,"research batch v1 (Manus, 2026-11-29)",2026-11-29
+eleanor-of-castile,edward-ii,parent,secure,,,,,,,researched,"research batch v1 (Manus, 2026-11-29)",2026-11-29
+edward-ii,edward-iii,parent,secure,,,,,,,researched,"research batch v1 (Manus, 2026-11-29)",2026-11-29
+isabella-of-france,edward-iii,parent,secure,,,,,,,researched,"research batch v1 (Manus, 2026-11-29)",2026-11-29
+edward-ii,john-of-eltham,parent,secure,,,,,,,researched,"research batch v1 (Manus, 2026-11-29)",2026-11-29
+isabella-of-france,john-of-eltham,parent,secure,,,,,,,researched,"research batch v1 (Manus, 2026-11-29)",2026-11-29
+edward-iii,edward-black-prince,parent,secure,,,,,,,researched,"research batch v1 (Manus, 2026-11-29)",2026-11-29
+philippa-of-hainault,edward-black-prince,parent,secure,,,,,,,researched,"research batch v1 (Manus, 2026-11-29)",2026-11-29
+edward-iii,lionel-of-antwerp,parent,secure,,,,,,,researched,"research batch v1 (Manus, 2026-11-29)",2026-11-29
+philippa-of-hainault,lionel-of-antwerp,parent,secure,,,,,,,researched,"research batch v1 (Manus, 2026-11-29)",2026-11-29
+elizabeth-de-burgh-countess-of-ulster,lionel-of-antwerp,spouse,married,,,1363,death,"Marriage to Lionel is explicit. The start remains blank because Dictionary of Irish Biography gives 9 September 1342, while the saved Encyclopedia.com entry gives 1352; the institutional biography is the stronger date source, but this manifest does not settle the disagreement. The end is Elizabeth's supported death year 1363.",https://www.dib.ie/biography/burgh-elizabeth-de-a1127,researched,"research batch v3 (Manus, 2026-11-29)",2026-11-29
+edward-iii,john-of-gaunt,parent,secure,,,,,,,researched,"research batch v1 (Manus, 2026-11-29)",2026-11-29
+philippa-of-hainault,john-of-gaunt,parent,secure,,,,,,,researched,"research batch v1 (Manus, 2026-11-29)",2026-11-29
+edward-black-prince,richard-ii,parent,secure,,,,,,,researched,"research batch v1 (Manus, 2026-11-29)",2026-11-29
+joan-of-kent,richard-ii,parent,secure,,,,,,,researched,"research batch v1 (Manus, 2026-11-29)",2026-11-29
+john-of-gaunt,henry-iv,parent,secure,,,,,,,researched,"research batch v1 (Manus, 2026-11-29)",2026-11-29
+blanche-of-lancaster,henry-iv,parent,secure,,,,,,,researched,"research batch v1 (Manus, 2026-11-29)",2026-11-29
+henry-iv,henry-v,parent,secure,,,,,,,researched,"research batch v1 (Manus, 2026-11-29)",2026-11-29
+mary-de-bohun,henry-v,parent,secure,,,,,,,researched,"research batch v1 (Manus, 2026-11-29)",2026-11-29
+henry-v,henry-vi,parent,secure,,,,,,,researched,"research batch v1 (Manus, 2026-11-29)",2026-11-29
+catherine-of-valois,henry-vi,parent,secure,,,,,,,researched,"research batch v1 (Manus, 2026-11-29)",2026-11-29
+edmund-of-woodstock,joan-of-kent,parent,secure,,,,,,,researched,"research batch v2 (Manus, 2026-11-29)",2026-11-29
+john,joan-of-england-queen-of-scots,parent,secure,,,,,,,researched,"research batch v2 (Manus, 2026-11-29)",2026-11-29
+isabella-of-angouleme,joan-of-england-queen-of-scots,parent,secure,,,,,,,researched,"research batch v2 (Manus, 2026-11-29)",2026-11-29
+john,isabella-of-england-empress,parent,secure,,,,,,,researched,"research batch v2 (Manus, 2026-11-29)",2026-11-29
+isabella-of-angouleme,isabella-of-england-empress,parent,secure,,,,,,,researched,"research batch v2 (Manus, 2026-11-29)",2026-11-29
+henry-iii,margaret-of-england-queen-of-scots,parent,secure,,,,,,,researched,"research batch v2 (Manus, 2026-11-29)",2026-11-29
+eleanor-of-provence,margaret-of-england-queen-of-scots,parent,secure,,,,,,,researched,"research batch v2 (Manus, 2026-11-29)",2026-11-29
+henry-iii,beatrice-of-england-countess-of-richmond,parent,secure,,,,,,,researched,"research batch v2 (Manus, 2026-11-29)",2026-11-29
+eleanor-of-provence,beatrice-of-england-countess-of-richmond,parent,secure,,,,,,,researched,"research batch v2 (Manus, 2026-11-29)",2026-11-29
+henry-iii,katherine-of-england,parent,secure,,,,,,,researched,"research batch v2 (Manus, 2026-11-29)",2026-11-29
+eleanor-of-provence,katherine-of-england,parent,secure,,,,,,,researched,"research batch v2 (Manus, 2026-11-29)",2026-11-29
+edward-i,eleanor-of-england-countess-of-bar,parent,secure,,,,,,,researched,"research batch v2 (Manus, 2026-11-29)",2026-11-29
+eleanor-of-castile,eleanor-of-england-countess-of-bar,parent,secure,,,,,,,researched,"research batch v2 (Manus, 2026-11-29)",2026-11-29
+edward-i,margaret-of-england-duchess-of-brabant,parent,secure,,,,,,,researched,"research batch v2 (Manus, 2026-11-29)",2026-11-29
+eleanor-of-castile,margaret-of-england-duchess-of-brabant,parent,secure,,,,,,,researched,"research batch v2 (Manus, 2026-11-29)",2026-11-29
+edward-i,mary-of-woodstock,parent,secure,,,,,,,researched,"research batch v2 (Manus, 2026-11-29)",2026-11-29
+eleanor-of-castile,mary-of-woodstock,parent,secure,,,,,,,researched,"research batch v2 (Manus, 2026-11-29)",2026-11-29
+edward-i,elizabeth-of-rhuddlan,parent,secure,,,,,,,researched,"research batch v2 (Manus, 2026-11-29)",2026-11-29
+eleanor-of-castile,elizabeth-of-rhuddlan,parent,secure,,,,,,,researched,"research batch v2 (Manus, 2026-11-29)",2026-11-29
+edward-i,alphonso-earl-of-chester,parent,secure,,,,,,,researched,"research batch v2 (Manus, 2026-11-29)",2026-11-29
+eleanor-of-castile,alphonso-earl-of-chester,parent,secure,,,,,,,researched,"research batch v2 (Manus, 2026-11-29)",2026-11-29
+edward-i,thomas-of-brotherton,parent,secure,,,,,,,researched,"research batch v2 (Manus, 2026-11-29)",2026-11-29
+margaret-of-france,thomas-of-brotherton,parent,secure,,,,,,,researched,"research batch v2 (Manus, 2026-11-29)",2026-11-29
+edward-i,edmund-of-woodstock,parent,secure,,,,,,,researched,"research batch v2 (Manus, 2026-11-29)",2026-11-29
+margaret-of-france,edmund-of-woodstock,parent,secure,,,,,,,researched,"research batch v2 (Manus, 2026-11-29)",2026-11-29
+edward-i,eleanor-of-england-1306,parent,secure,,,,,,,researched,"research batch v2 (Manus, 2026-11-29)",2026-11-29
+margaret-of-france,eleanor-of-england-1306,parent,secure,,,,,,,researched,"research batch v2 (Manus, 2026-11-29)",2026-11-29
+edward-ii,eleanor-of-woodstock,parent,secure,,,,,,,researched,"research batch v2 (Manus, 2026-11-29)",2026-11-29
+isabella-of-france,eleanor-of-woodstock,parent,secure,,,,,,,researched,"research batch v2 (Manus, 2026-11-29)",2026-11-29
+edward-ii,joan-of-the-tower,parent,secure,,,,,,,researched,"research batch v2 (Manus, 2026-11-29)",2026-11-29
+isabella-of-france,joan-of-the-tower,parent,secure,,,,,,,researched,"research batch v2 (Manus, 2026-11-29)",2026-11-29
+edward-iii,isabella-of-england-countess-of-bedford,parent,secure,,,,,,,researched,"research batch v2 (Manus, 2026-11-29)",2026-11-29
+philippa-of-hainault,isabella-of-england-countess-of-bedford,parent,secure,,,,,,,researched,"research batch v2 (Manus, 2026-11-29)",2026-11-29
+edward-iii,joan-of-england-1335,parent,secure,,,,,,,researched,"research batch v2 (Manus, 2026-11-29)",2026-11-29
+philippa-of-hainault,joan-of-england-1335,parent,secure,,,,,,,researched,"research batch v2 (Manus, 2026-11-29)",2026-11-29
+edward-iii,edmund-of-langley,parent,secure,yes,,,,,,researched,"research batch v2 (Manus, 2026-11-29)",2026-11-29
+philippa-of-hainault,edmund-of-langley,parent,secure,yes,,,,,,researched,"research batch v2 (Manus, 2026-11-29)",2026-11-29
+edmund-of-langley,isabella-of-castile-duchess-of-york,spouse,married,,1372,1392,death,The saved spouse_link explicitly attests marriage in 1372. The end is Isabella's death year 1392; no exact end day is settled. Richard's paternity question does not negate the documented marriage.,https://www.encyclopedia.com/women/encyclopedias-almanacs-transcripts-and-maps/isabel-castile-1355-1392,researched,"research batch v3 (Manus, 2026-11-29)",2026-11-29
+edward-iii,mary-of-england-duchess-of-brittany,parent,secure,,,,,,,researched,"research batch v2 (Manus, 2026-11-29)",2026-11-29
+philippa-of-hainault,mary-of-england-duchess-of-brittany,parent,secure,,,,,,,researched,"research batch v2 (Manus, 2026-11-29)",2026-11-29
+edward-iii,margaret-of-england-countess-of-pembroke,parent,secure,,,,,,,researched,"research batch v2 (Manus, 2026-11-29)",2026-11-29
+philippa-of-hainault,margaret-of-england-countess-of-pembroke,parent,secure,,,,,,,researched,"research batch v2 (Manus, 2026-11-29)",2026-11-29
+edward-iii,thomas-of-woodstock,parent,secure,,,,,,,researched,"research batch v2 (Manus, 2026-11-29)",2026-11-29
+philippa-of-hainault,thomas-of-woodstock,parent,secure,,,,,,,researched,"research batch v2 (Manus, 2026-11-29)",2026-11-29
+adela-of-normandy,theobald-ii-of-champagne,parent,secure,,,,,,,researched,"research batch v3 (Manus, 2026-11-29)",2026-11-29
+stephen-count-of-blois,theobald-ii-of-champagne,parent,secure,,,,,,,researched,"research batch v3 (Manus, 2026-11-29)",2026-11-29
+adela-of-normandy,henry-of-blois,parent,secure,,,,,,,researched,"research batch v3 (Manus, 2026-11-29)",2026-11-29
+stephen-count-of-blois,henry-of-blois,parent,secure,,,,,,,researched,"research batch v3 (Manus, 2026-11-29)",2026-11-29
+stephen,eustace-iv-of-boulogne,parent,secure,,,,,,,researched,"research batch v3 (Manus, 2026-11-29)",2026-11-29
+matilda-of-boulogne,eustace-iv-of-boulogne,parent,secure,,,,,,,researched,"research batch v3 (Manus, 2026-11-29)",2026-11-29
+stephen,william-i-of-boulogne,parent,secure,,,,,,,researched,"research batch v3 (Manus, 2026-11-29)",2026-11-29
+matilda-of-boulogne,william-i-of-boulogne,parent,secure,,,,,,,researched,"research batch v3 (Manus, 2026-11-29)",2026-11-29
+stephen,marie-i-of-boulogne,parent,secure,,,,,,,researched,"research batch v3 (Manus, 2026-11-29)",2026-11-29
+matilda-of-boulogne,marie-i-of-boulogne,parent,secure,,,,,,,researched,"research batch v3 (Manus, 2026-11-29)",2026-11-29
+geoffrey-of-brittany,arthur-i-of-brittany,parent,secure,,,,,,,researched,"research batch v3 (Manus, 2026-11-29)",2026-11-29
+constance-duchess-of-brittany,arthur-i-of-brittany,parent,secure,,,,,,,researched,"research batch v3 (Manus, 2026-11-29)",2026-11-29
+geoffrey-of-brittany,eleanor-fair-maid-of-brittany,parent,secure,,,,,,,researched,"research batch v3 (Manus, 2026-11-29)",2026-11-29
+constance-duchess-of-brittany,eleanor-fair-maid-of-brittany,parent,secure,,,,,,,researched,"research batch v3 (Manus, 2026-11-29)",2026-11-29
+lionel-of-antwerp,philippa-countess-of-ulster,parent,secure,,,,,,,researched,"research batch v3 (Manus, 2026-11-29)",2026-11-29
+elizabeth-de-burgh-countess-of-ulster,philippa-countess-of-ulster,parent,secure,,,,,,,researched,"research batch v3 (Manus, 2026-11-29)",2026-11-29
+edmund-mortimer-3rd-earl-of-march,philippa-countess-of-ulster,spouse,married,,,,,"Deduplicated from explicit spouse_links in both records, including the University of Victoria attestation in Philippa's record. Oxford DNB and historical DNB give 1368; Philippa's saved biographical page gives 1369, so start is blank. End remains blank because Philippa's death date is uncertain: c. 1377 or 7 January 1378 are reported; the supplied 1382 lead is not adopted.",https://www.oxforddnb.com/view/article/19342,researched,"research batch v3 (Manus, 2026-11-29)",2026-11-29
+edmund-mortimer-3rd-earl-of-march,roger-mortimer-4th-earl-of-march,parent,secure,,,,,,,researched,"research batch v3 (Manus, 2026-11-29)",2026-11-29
+philippa-countess-of-ulster,roger-mortimer-4th-earl-of-march,parent,secure,,,,,,,researched,"research batch v3 (Manus, 2026-11-29)",2026-11-29
+edmund-of-langley,edward-of-norwich,parent,secure,,,,,,,researched,"research batch v3 (Manus, 2026-11-29)",2026-11-29
+isabella-of-castile-duchess-of-york,edward-of-norwich,parent,secure,,,,,,,researched,"research batch v3 (Manus, 2026-11-29)",2026-11-29
+edmund-of-langley,richard-of-conisburgh,parent,legal,,,,,Recorded and legal father. A single late source suggests Isabella's liaison with John Holland; ODNB treats this as unproven.,,researched,"research batch v3 (Manus, 2026-11-29)",2026-11-29
+isabella-of-castile-duchess-of-york,richard-of-conisburgh,parent,secure,,,,,,,researched,"research batch v3 (Manus, 2026-11-29)",2026-11-29
+william-i,matilda-of-flanders,spouse,married,,,,,,,needs_source,added by Claude from existing records,2026-11-30
+robert-curthose,sibyl-of-conversano,spouse,married,,,,,,,needs_source,added by Claude from existing records,2026-11-30
+henry-i,matilda-of-scotland,spouse,married,,,,,,,needs_source,added by Claude from existing records,2026-11-30
+empress-matilda,geoffrey-v-of-anjou,spouse,married,,1128,,,Geoffrey V record: married Empress Matilda in June 1128 (Britannica).,,needs_source,added by Claude from existing records,2026-11-30
+henry-ii,eleanor-of-aquitaine,spouse,married,,,,,,,needs_source,added by Claude from existing records,2026-11-30
+john,isabella-of-angouleme,spouse,married,,1200,,,Isabella record: married John 24 August 1200 (Oxford DNB).,,needs_source,added by Claude from existing records,2026-11-30
+henry-iii,eleanor-of-provence,spouse,married,,1236,,,Eleanor of Provence record: married at Canterbury 14 January 1236 (Oxford DNB).,,needs_source,added by Claude from existing records,2026-11-30
+edward-i,eleanor-of-castile,spouse,married,,,,,,,needs_source,added by Claude from existing records,2026-11-30
+edward-i,margaret-of-france,spouse,married,,1299,,,Margaret of France record: married at Canterbury 10 September 1299 (Oxford DNB).,,needs_source,added by Claude from existing records,2026-11-30
+edward-ii,isabella-of-france,spouse,married,,,,,,,needs_source,added by Claude from existing records,2026-11-30
+edward-iii,philippa-of-hainault,spouse,married,,,,,,,needs_source,added by Claude from existing records,2026-11-30
+edward-black-prince,joan-of-kent,spouse,married,,,,,,,needs_source,added by Claude from existing records,2026-11-30
+john-of-gaunt,blanche-of-lancaster,spouse,married,,,,,,,needs_source,added by Claude from existing records,2026-11-30
+henry-iv,mary-de-bohun,spouse,married,,,,,,,needs_source,added by Claude from existing records,2026-11-30
+henry-v,catherine-of-valois,spouse,married,,,,,,,needs_source,added by Claude from existing records,2026-11-30

@@ -31,6 +31,7 @@ import {
   X,
 } from "lucide-react";
 import type { Person } from "@/lib/family/data";
+import { flagged, flagLabel } from "@/lib/family/pack";
 import {
   buildRelationshipMap,
   getMarriageLinks,
@@ -361,10 +362,10 @@ export function RelationshipPersonDetails({
                 {person.type}
               </span>
             )}
-            {person.uncertainty && (
+            {flagged(person) && (
               <span className="rm-tag rm-uncertain-tag">
                 <TriangleAlert size={12} aria-hidden="true" />
-                Uncertain information
+                {flagLabel(person)}
               </span>
             )}
           </div>
@@ -1487,7 +1488,7 @@ export function RelationshipMap({
                       <button
                         type="button"
                         key={person.id}
-                        className={`rm-person${node.onPath ? " rm-person-on-path" : ""}${monarch ? " rm-person-monarch" : ""}${inspectedId === person.id ? " rm-person-inspected" : ""}${person.uncertainty ? " rm-person-uncertain" : ""}`}
+                        className={`rm-person${node.onPath ? " rm-person-on-path" : ""}${monarch ? " rm-person-monarch" : ""}${inspectedId === person.id ? " rm-person-inspected" : ""}${flagged(person) ? " rm-person-uncertain" : ""}`}
                         style={{
                           left: node.x,
                           top: node.y,
@@ -1499,7 +1500,7 @@ export function RelationshipMap({
                           setInspectedId(person.id);
                         }}
                         title={`${person.name} (${person.id}) · ${dates(person)}${person.uncertainty ? ` · Uncertain: ${person.uncertainty}` : ""}`}
-                        aria-label={`${person.name} (${person.id}). ${dates(person)}.${endpointA ? " Comparison endpoint A." : ""}${endpointB ? " Comparison endpoint B." : ""}${node.onPath ? " On connecting route." : ""}${monarch ? " Monarch." : ""}${person.uncertainty ? " Uncertain information." : ""} Inspect record.`}
+                        aria-label={`${person.name} (${person.id}). ${dates(person)}.${endpointA ? " Comparison endpoint A." : ""}${endpointB ? " Comparison endpoint B." : ""}${node.onPath ? " On connecting route." : ""}${monarch ? " Monarch." : ""}${flagged(person) ? ` ${flagLabel(person)}.` : ""} Inspect record.`}
                         aria-expanded={inspectedId === person.id}
                         aria-controls={panelId}
                       >
@@ -1517,7 +1518,7 @@ export function RelationshipMap({
                               aria-hidden="true"
                             />
                           )}
-                          {person.uncertainty && (
+                          {flagged(person) && (
                             <TriangleAlert
                               size={13}
                               className="rm-card-alert"

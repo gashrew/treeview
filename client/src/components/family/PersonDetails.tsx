@@ -10,9 +10,48 @@ import {
   FileText,
 } from "lucide-react";
 import type { Person } from "@/lib/family/data";
+import {
+  extraValue,
+  flagLabel,
+  flagged,
+  isPackPerson,
+  otherLinks,
+  PACK_JSON_FIELDS,
+  PACK_PERSON_FIELDS,
+  parentLinks,
+  personConflicts,
+  recordStatus,
+  STATUS_LABELS,
+} from "@/lib/family/pack";
+
+const HIDDEN_EXTRAS = new Set<string>([
+  ...PACK_PERSON_FIELDS,
+  ...PACK_JSON_FIELDS,
+  "spouse_ids",
+  "spouse_details",
+]);
+const LINK_LABELS: Record<string, string> = {
+  spouse: "Spouse",
+  partner: "Partner",
+  sibling: "Sibling",
+  adoptive_parent: "Adoptive parent",
+  step_parent: "Step-parent",
+};
+
+function linkify(value: string): { href?: string; label: string } {
+  try {
+    const url = new URL(value);
+    return ["http:", "https:"].includes(url.protocol)
+      ? { href: value, label: url.hostname.replace(/^www\./, "") }
+      : { label: value };
+  } catch {
+    return { label: value };
+  }
+}
 
 export function PersonDetails({
   person,
+  people,
   parents,
   siblings,
   children,
@@ -22,6 +61,7 @@ export function PersonDetails({
   onReport,
 }: {
   person: Person | undefined;
+  people?: Map<string, Person>;
   parents: Person[];
   siblings: Person[];
   children: Person[];
@@ -42,18 +82,31 @@ export function PersonDetails({
     );
   const knownIds = new Set(parents.map(parent => parent.id));
   const unresolved = person.parentIds.filter(id => !knownIds.has(id));
-  const sources: { href?: string; label: string }[] = person.sources.map(
-    source => {
-      try {
-        const url = new URL(source);
-        return ["http:", "https:"].includes(url.protocol)
-          ? { href: source, label: url.hostname.replace(/^www\./, "") }
-          : { label: source };
-      } catch {
-        return { label: source };
-      }
-    }
-  );
+  const sources = person.sources.map(linkify);
+  const pack = isPackPerson(person);
+  const status = recordStatus(person);
+  const links = parentLinks(person);
+  const others = otherLinks(person);
+  const conflicts = personConflicts(person);
+  const reading = extraValue(person, "further_reading")
+    .split("|")
+    .map(item => item.trim())
+    .filter(Boolean)
+    .map(linkify);
+  const nameOf = (id: string) => people?.get(id)?.name ?? id;
+  const facts: [string, string][] = (
+    [
+      ["Born as", "birth_name"],
+      ["Titles", "titles"],
+      ["Occupation", "occupation"],
+      ["House", "house"],
+      ["Born at", "birth_place"],
+      ["Died at", "death_place"],
+      ["Buried at", "burial_place"],
+    ] as const
+  )
+    .map(([label, key]) => [label, extraValue(person, key).split("|").join(" · ")] as [string, string])
+    .filter(([, value]) => value);
   return (
     <aside
       className="details-panel"
@@ -90,10 +143,21 @@ export function PersonDetails({
         >
           {person.type || "Person"}
         </span>
-        {person.uncertainty && (
-          <span className="badge uncertainty-badge">Uncertain information</span>
+        {flagged(person) && (
+          <span className="badge uncertainty-badge">{flagLabel(person)}</span>
+        )}
+        {status && (
+          <span className={`badge record-badge record-${status}`}>
+            {STATUS_LABELS[status] ?? status}
+          </span>
+        )}
+        {extraValue(person, "died_young") && (
+          <span className="badge">Died in {extraValue(person, "died_young") === "infant" ? "infancy" : "childhood"}</span>
         )}
       </div>
+      {extraValue(person, "summary") && (
+        <p className="detail-summary">{extraValue(person, "summary")}</p>
+      )}
       <button
         className="button secondary start-person"
         onClick={() => onStart(person.id)}
@@ -113,8 +177,21 @@ export function PersonDetails({
       {person.uncertainty && (
         <div className="uncertainty-note">
           <Info size={15} />
-          <p>{person.uncertainty}</p>
+          <p>
+            {pack && <strong>Uncertain: </strong>}
+            {person.uncertainty}
+          </p>
         </div>
+      )}
+      {facts.length > 0 && (
+        <dl className="detail-facts">
+          {facts.map(([label, value]) => (
+            <React.Fragment key={label}>
+              <dt>{label}</dt>
+              <dd>{value}</dd>
+            </React.Fragment>
+          ))}
+        </dl>
       )}
       <div className="detail-section">
         <h3>
@@ -126,16 +203,28 @@ export function PersonDetails({
           </p>
         )}
         {parents.length ? (
-          parents.map(parent => (
-            <button
-              className="relative-link"
-              key={parent.id}
-              onClick={() => onStart(parent.id)}
-            >
-              {parent.name}
-              <ArrowUpRight size={14} />
-            </button>
-          ))
+          parents.map(parent => {
+            const link = links[parent.id];
+            const qualified = link && link.status && link.status !== "secure";
+            return (
+              <div key={parent.id}>
+                <button
+                  className="relative-link"
+                  onClick={() => onStart(parent.id)}
+                >
+                  {parent.name}
+                  <ArrowUpRight size={14} />
+                </button>
+                {(qualified || link?.legitimate === "no" || link?.note) && (
+                  <p className="link-note">
+                    {qualified && <strong>{STATUS_LABELS[link.status] ?? link.status}. </strong>}
+                    {link?.legitimate === "no" && "Illegitimate. "}
+                    {link?.note}
+                  </p>
+                )}
+              </div>
+            );
+          })
         ) : (
           <p className="muted">No parents recorded in this dataset.</p>
         )}
@@ -168,6 +257,73 @@ export function PersonDetails({
           </p>
         )}
       </div>
+      {others.length > 0 && (
+        <div className="detail-section">
+          <h3>
+            Marriages and other relationships <span>{others.length}</span>
+          </h3>
+          {others.map((link, index) => (
+            <div key={`${link.type}-${link.with}-${index}`}>
+              <button
+                className="relative-link"
+                onClick={() => onInspect(link.with)}
+              >
+                {LINK_LABELS[link.type] ?? link.type}: {nameOf(link.with)}
+                <ArrowUpRight size={14} />
+              </button>
+              <p className="link-note">
+                {[
+                  link.status && link.status !== "married" ? link.status : "",
+                  link.start || link.end ? `${link.start || "?"}–${link.end || "?"}` : "",
+                  link.end_reason ? `ended by ${link.end_reason}` : "",
+                ]
+                  .filter(Boolean)
+                  .join(", ")}
+                {link.note ? ` ${link.note}` : ""}
+                {!link.sources.length && " (no source yet)"}
+              </p>
+            </div>
+          ))}
+        </div>
+      )}
+      {conflicts.length > 0 && (
+        <div className="detail-section">
+          <h3>
+            Where sources disagree <span>{conflicts.length}</span>
+          </h3>
+          {conflicts.map((conflict, index) => (
+            <div className="conflict" key={index}>
+              <strong>{conflict.field}</strong>
+              <ul>
+                {conflict.values.map((item, i) => {
+                  const letter = "abcd"[i];
+                  const source = linkify(item.source);
+                  return (
+                    <li key={i} className={conflict.chosen === letter ? "chosen" : ""}>
+                      {item.value}
+                      {item.source && (
+                        <>
+                          {" — "}
+                          {source.href ? (
+                            <a href={source.href} target="_blank" rel="noopener noreferrer">
+                              {source.label}
+                            </a>
+                          ) : (
+                            source.label
+                          )}
+                        </>
+                      )}
+                      {conflict.chosen === letter && " ✓ used"}
+                    </li>
+                  );
+                })}
+              </ul>
+              {conflict.reason && <p className="link-note">{conflict.reason}</p>}
+              {!conflict.chosen && <p className="link-note">Not yet resolved.</p>}
+            </div>
+          ))}
+        </div>
+      )}
       {siblings.length > 0 && (
         <div className="detail-section">
           <h3>
@@ -195,14 +351,37 @@ export function PersonDetails({
           <p>{person.aliases.join(" · ")}</p>
         </div>
       )}
-      {person.notes && (
+      {person.notes &&
+        (pack ? (
+          <details className="detail-section">
+            <summary>
+              <h3>Research notes</h3>
+            </summary>
+            <p className="historical-notes">{person.notes}</p>
+          </details>
+        ) : (
+          <div className="detail-section">
+            <h3>Historical notes</h3>
+            <p className="historical-notes">{person.notes}</p>
+          </div>
+        ))}
+      {reading.length > 0 && (
         <div className="detail-section">
-          <h3>Historical notes</h3>
-          <p className="historical-notes">{person.notes}</p>
+          <h3>Further reading</h3>
+          {reading.map((item, index) =>
+            item.href ? (
+              <a className="source-link" href={item.href} target="_blank" rel="noopener noreferrer" key={index}>
+                {item.label}
+                <ExternalLink size={13} />
+              </a>
+            ) : (
+              <p key={index}>{item.label}</p>
+            )
+          )}
         </div>
       )}
       {Object.entries(person.extra)
-        .filter(([, value]) => value)
+        .filter(([key, value]) => value && !HIDDEN_EXTRAS.has(key))
         .map(([key, value]) => (
           <div className="detail-section" key={key}>
             <h3>{key}</h3>
@@ -234,6 +413,13 @@ export function PersonDetails({
       )}
       <div className="record-id">
         Record ID <code>{person.id}</code>
+        {extraValue(person, "checked_by") && (
+          <span>
+            {" "}· last checked by {extraValue(person, "checked_by")}
+            {extraValue(person, "checked_on") && `, ${extraValue(person, "checked_on")}`}
+          </span>
+        )}
+        {extraValue(person, "pack") && <span> · pack: {extraValue(person, "pack")}</span>}
       </div>
     </aside>
   );

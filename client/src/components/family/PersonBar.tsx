@@ -1,6 +1,7 @@
 import { ChevronRight, Crown, CircleHelp, Info, FileText } from "lucide-react";
 import React, { type CSSProperties } from "react";
 import type { Person } from "@/lib/family/data";
+import { flagged, flagLabel, isPackPerson, parentageQualified, recordStatus, STATUS_LABELS } from "@/lib/family/pack";
 
 export function PersonBar({
   person,
@@ -20,7 +21,10 @@ export function PersonBar({
   colour?: string;
 }) {
   const monarch = person.type.toLowerCase() === "monarch";
-  const disputed = /disput|parentage|identity/i.test(person.uncertainty);
+  const disputed = isPackPerson(person)
+    ? parentageQualified(person) !== ""
+    : /disput|parentage|identity/i.test(person.uncertainty);
+  const status = recordStatus(person);
   const dates = [person.birth, person.death].filter(Boolean).join(" – ");
   return (
     <div
@@ -40,8 +44,15 @@ export function PersonBar({
           <span className="person-name">
             <span className="person-label">{person.name}</span>
             {monarch && <Crown size={11} aria-label="Monarch" />}
-            {person.uncertainty && (
-              <CircleHelp size={11} aria-label={person.uncertainty} />
+            {flagged(person) && (
+              <CircleHelp size={11} aria-label={flagLabel(person)} />
+            )}
+            {status && status !== "researched" && (
+              <span
+                className={`record-dot record-${status}`}
+                title={STATUS_LABELS[status] ?? status}
+                aria-label={STATUS_LABELS[status] ?? status}
+              />
             )}
           </span>
           <span className="person-dates">{dates || "Dates not recorded"}</span>

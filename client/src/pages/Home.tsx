@@ -6,6 +6,8 @@ import {
   CircleHelp,
   Download,
   FileSpreadsheet,
+  FolderOpen,
+  Plus,
   GitFork,
   Home as HomeIcon,
   Info,
@@ -30,6 +32,8 @@ import {
   type Person,
 } from "@/lib/family/data";
 import { csvDownloadText } from "@/lib/family/encoding";
+import { buildPackDataset, diedYoung, isPackPerson, type PackInput } from "@/lib/family/pack";
+import { fetchPack, readPackFiles } from "@/lib/family/packFiles";
 import { useExplorer } from "@/lib/family/useExplorer";
 import { PersonBar } from "@/components/family/PersonBar";
 import { PersonDetails } from "@/components/family/PersonDetails";
@@ -52,6 +56,10 @@ import NotFound from "@/pages/NotFound";
 const STORAGE_KEY = "family-explorer-dataset-v1";
 function readDataset(csv: string) {
   return importFamilyCSV(csv, suggestMapping(parseCSV(csv).headers));
+}
+function defaultColourField(people: Person[]): string {
+  if (people.some(person => (person.extra.house ?? "").trim())) return "extra:house";
+  return people.some(person => person.type.trim()) ? "type" : "";
 }
 function download(csv: string, filename: string) {
   const url = URL.createObjectURL(
@@ -100,7 +108,12 @@ export default function Home() {
     people: [],
     warnings: [],
   });
-  const [filename, setFilename] = useState("william-family.csv");
+  const [filename, setFilename] = useState("william-i");
+  const [packs, setPacks] = useState<PackInput[]>([]);
+  const [hideYoung, setHideYoung] = useState(false);
+  const packFilesRef = useRef<HTMLInputElement>(null);
+  const packFolderRef = useRef<HTMLInputElement>(null);
+  const addingPack = useRef(false);
   const [loading, setLoading] = useState(true);
   const [loadError, setLoadError] = useState("");
   const [importOpen, setImportOpen] = useState(false);
@@ -125,18 +138,21 @@ export default function Home() {
   const [, navigate] = useLocation();
   const reportId = reportPersonId(location);
   const explorer = useExplorer();
-  const index = useMemo(
-    () => createFamilyIndex(dataset.people),
+  const hiddenYoung = useMemo(
+    () => dataset.people.filter(diedYoung).length,
     [dataset.people]
   );
+  // What the views show. Exports and browser memory always use the full dataset.
+  const people = useMemo(
+    () => (hideYoung ? dataset.people.filter(person => !diedYoung(person)) : dataset.people),
+    [dataset.people, hideYoung]
+  );
+  const isPack = dataset.people.some(isPackPerson);
+  const index = useMemo(() => createFamilyIndex(people), [people]);
   const colours = useMemo(
     () =>
-      categoryColours(
-        dataset.people,
-        colourField,
-        colourOverrides[colourField] || {}
-      ),
-    [dataset.people, colourField, colourOverrides]
+      categoryColours(people, colourField, colourOverrides[colourField] || {}),
+    [people, colourField, colourOverrides]
   );
   useEffect(() => {
     const canvas = canvasRef.current;
@@ -156,14 +172,14 @@ export default function Home() {
   }, [columnMode, autoColumns, explorer.resize]);
   const focused = index.byId.get(explorer.focusedId);
   const root = index.byId.get(explorer.path[0]);
-  const relationships = dataset.people.reduce(
+  const relationships = people.reduce(
     (total, person) =>
       total + person.parentIds.filter(id => index.byId.has(id)).length,
     0
   );
   const results = useMemo(() => {
     const term = query.toLowerCase().trim();
-    return dataset.people
+    return people
       .filter(
         person =>
           !term ||
@@ -172,7 +188,7 @@ export default function Home() {
             .includes(term)
       )
       .slice(0, 12);
-  }, [query, dataset.people]);
+  }, [query, people]);
   const accept = (next: FamilyDataset, name: string) => {
     setDataset(next);
     setDatasetVersion(previous => previous + 1);
@@ -184,9 +200,7 @@ export default function Home() {
     setSearchOpen(false);
     setLoadError("");
     setWarningsOpen(false);
-    setColourField(
-      next.people.some(person => person.type.trim()) ? "type" : ""
-    );
+    setColourField(defaultColourField(next.people));
     setColourOverrides({});
     setDetailsOpen(false);
     if (remember) {
@@ -210,12 +224,9 @@ export default function Home() {
     setLoading(true);
     setLoadError("");
     try {
-      const response = await fetch("/data/william-family.csv");
-      if (!response.ok)
-        throw new Error(
-          "The starter file is unavailable. You can import your own CSV instead."
-        );
-      accept(readDataset(await response.text()), "william-family.csv");
+      const pack = await fetchPack("/packs/william-i");
+      setPacks([pack]);
+      accept(buildPackDataset([pack]), pack.label);
     } catch (problem) {
       setLoadError(
         problem instanceof Error
@@ -268,9 +279,7 @@ export default function Home() {
               setDataset(next);
               setFilename(saved.name || "family.csv");
               setRemember(true);
-              setColourField(
-                next.people.some(person => person.type.trim()) ? "type" : ""
-              );
+              setColourField(defaultColourField(next.people));
               explorer.startFrom(initialPersonId(next.people));
             }
             return;
@@ -278,17 +287,13 @@ export default function Home() {
             /* restore the known starter instead */
           }
         }
-        const response = await fetch("/data/william-family.csv");
-        if (!response.ok)
-          throw new Error(
-            "Could not load the starter CSV. You can still import your own file."
-          );
-        const next = readDataset(await response.text());
+        const pack = await fetchPack("/packs/william-i");
+        const next = buildPackDataset([pack]);
         if (active) {
           setDataset(next);
-          setColourField(
-            next.people.some(person => person.type.trim()) ? "type" : ""
-          );
+          setPacks([pack]);
+          setFilename(pack.label);
+          setColourField(defaultColourField(next.people));
           explorer.startFrom(initialPersonId(next.people));
         }
       } catch (problem) {
@@ -323,6 +328,33 @@ export default function Home() {
       );
       setRemember(false);
     }
+  };
+  const openPack = async (fileList: FileList | null) => {
+    const files = [...(fileList ?? [])];
+    const adding = addingPack.current;
+    addingPack.current = false;
+    if (!files.length) return;
+    try {
+      const pack = await readPackFiles(files);
+      const next = adding ? [...packs, pack] : [pack];
+      const built = buildPackDataset(next);
+      setPacks(next);
+      accept(built, next.map(item => item.label).join(" + "));
+      toast.success(
+        `${adding ? "Added" : "Opened"} ${pack.label}: ${pack.people.length} people. Read on this device only.`
+      );
+    } catch (problem) {
+      toast.error(
+        problem instanceof Error ? problem.message : "The pack could not be opened."
+      );
+    } finally {
+      if (packFilesRef.current) packFilesRef.current.value = "";
+      if (packFolderRef.current) packFolderRef.current.value = "";
+    }
+  };
+  const choosePack = (mode: "files" | "folder", add = false) => {
+    addingPack.current = add;
+    (mode === "files" ? packFilesRef : packFolderRef).current?.click();
   };
   const startPerson = (id: string) => {
     explorer.startFrom(id);
@@ -375,8 +407,8 @@ export default function Home() {
     if (location === "/map")
       return (
         <RelationshipMap
-          key={datasetVersion}
-          people={dataset.people}
+          key={`${datasetVersion}-${hideYoung}`}
+          people={people}
           filename={filename}
           initialPersonId={mapInitialId || focused?.id}
           onBack={() => navigate("/")}
@@ -393,7 +425,7 @@ export default function Home() {
     if (!index.byId.has(reportId)) return <NotFound />;
     return (
       <DescendantReport
-        people={dataset.people}
+        people={people}
         personId={reportId}
         filename={filename}
         onBack={() => navigate("/")}
@@ -467,12 +499,37 @@ export default function Home() {
               Export CSV
             </button>
             <button
-              className="button primary"
+              className="button secondary"
               onClick={() => setImportOpen(true)}
+              title="Import any single CSV and map its columns"
             >
               <Upload size={16} />
               Import CSV
             </button>
+            <button
+              className="button primary"
+              onClick={() => choosePack("files")}
+              title="Select a pack's files (people.csv, relationships.csv, pack.json…) or one Excel workbook"
+            >
+              <FolderOpen size={16} />
+              Open pack
+            </button>
+            <input
+              ref={packFilesRef}
+              type="file"
+              multiple
+              accept=".csv,.json,.xlsx,text/csv,application/json"
+              hidden
+              onChange={event => void openPack(event.target.files)}
+            />
+            <input
+              ref={packFolderRef}
+              type="file"
+              hidden
+              // Folder selection (desktop browsers).
+              {...({ webkitdirectory: "" } as Record<string, string>)}
+              onChange={event => void openPack(event.target.files)}
+            />
           </div>
         </section>
         {helpOpen && (
@@ -494,10 +551,12 @@ export default function Home() {
                 chart. Explicit marriage metadata is separate from shared
                 parenthood.
               </p>
-              <a href="/data/william-family-excel.csv" download>
-                Download the starter CSV to see the format
-                <ArrowRight size={13} />
-              </a>
+              <p>
+                <strong>Packs</strong> are your own family files (a folder of
+                CSVs or one Excel workbook). Use Open pack and select the files;
+                they are read on this device and never uploaded. Add pack joins
+                another family file to the one already open.
+              </p>
             </div>
             <button
               className="icon-button"
@@ -516,8 +575,8 @@ export default function Home() {
             <div>
               <strong>{filename}</strong>
               <span>
-                {filename === "william-family.csv"
-                  ? "William I & selected descendant branches"
+                {isPack
+                  ? `${packs.length > 1 ? `${packs.length} packs` : "Pack"} · read on this device, not uploaded`
                   : filename === "william-family-marriage-example.csv"
                     ? "William’s family plus Joan of Kent’s marriage example"
                     : "Your imported family data"}
@@ -526,16 +585,31 @@ export default function Home() {
           </div>
           <div className="dataset-stats">
             <span>
-              <strong>{dataset.people.length}</strong> people
+              <strong>{people.length}</strong> people
             </span>
             <span>
               <strong>{relationships}</strong> parent links
             </span>
-            <span className="dataset-origin">
-              {filename === "william-family.csv"
-                ? "From your monarch chart"
-                : "Imported locally"}
-            </span>
+            {hiddenYoung > 0 && (
+              <label className="dataset-origin" title="People recorded as dying in infancy or childhood">
+                <input
+                  type="checkbox"
+                  checked={hideYoung}
+                  onChange={event => setHideYoung(event.target.checked)}
+                />{" "}
+                Hide {hiddenYoung} who died young
+              </label>
+            )}
+            {isPack && (
+              <span className="dataset-pack-actions">
+                <button className="text-button" onClick={() => choosePack("files", true)}>
+                  <Plus size={13} /> Add pack
+                </button>
+                <button className="text-button" onClick={() => choosePack("folder")}>
+                  Open folder
+                </button>
+              </span>
+            )}
           </div>
           <button
             className="text-button"
@@ -841,6 +915,7 @@ export default function Home() {
           {detailsOpen && (
             <PersonDetails
               person={focused}
+              people={index.byId}
               parents={focused ? index.parentsOf(focused.id) : []}
               children={focused ? index.childrenOf(focused.id) : []}
               siblings={focused ? index.siblingsOf(focused.id) : []}
