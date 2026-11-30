@@ -1,0 +1,49 @@
+{
+  "id": "edward-iii",
+  "name": "Edward III of England",
+  "parent_ids": [
+    "edward-ii"
+  ],
+  "birth": "1312",
+  "death": "1377",
+  "type": "monarch",
+  "aliases": [
+    "Edward of Windsor",
+    "King of England",
+    "Duke of Aquitaine",
+    "Lord of Ireland"
+  ],
+  "notes": "Edward III was King of England from 1327 to 1377 and founded the Order of the Garter. Mother: Isabella of France (also called Isabel in Westminster Abbey's account); her record is not included in this selective extension. He was also styled duke of Aquitaine and lord of Ireland; Britannica notes that he never received the title Prince of Wales.",
+  "sources": [
+    "https://www.westminster-abbey.org/abbey-commemorations/royals/edward-iii-and-philippa-of-hainault",
+    "https://www.britannica.com/biography/Edward-III-king-of-England",
+    "https://academic.oup.com/oxford-dictionary-of-national-biography/reference/63486/reference-article/580297051",
+    "https://www.royal.uk/edward-iii"
+  ],
+  "children_status": "unknown",
+  "uncertainty": "Birth day is inconsistent across authoritative references: Westminster Abbey gives 13 November 1312, while the Oxford Dictionary of National Biography gives 12 November 1312; year-only birth is retained. Death year 1377 is supported by Britannica, Westminster Abbey, and the ODNB; Westminster Abbey and Royal.uk give 21 June, with Westminster Abbey recording death by stroke.",
+  "mother_name": "Isabella of France",
+  "evidence": [
+    {
+      "url": "https://www.westminster-abbey.org/abbey-commemorations/royals/edward-iii-and-philippa-of-hainault",
+      "title": "Edward III and Philippa of Hainault",
+      "support": "Westminster Abbey identifies Edward as the son of Edward II and Isabel, daughter of the king of France, gives his birth at Windsor on 13 November 1312, and records his death on 21 June 1377."
+    },
+    {
+      "url": "https://www.britannica.com/biography/Edward-III-king-of-England",
+      "title": "Edward III | King of England, Plantagenet Dynasty, Hundred Years' War",
+      "support": "Britannica identifies Edward III as born 13 November 1312 and dead 21 June 1377, the eldest son of Edward II and Isabella of France; it lists the byname Edward of Windsor and titles including king of England and duke of Aquitaine."
+    },
+    {
+      "url": "https://academic.oup.com/oxford-dictionary-of-national-biography/reference/63486/reference-article/580297051",
+      "title": "Edward III (1312–1377), king of England and lord of Ireland, and duke of Aquitaine",
+      "support": "The Oxford Dictionary of National Biography identifies Edward III (1312–1377) as the first child of Edward II and Isabella of France and describes him as king of England, lord of Ireland, and duke of Aquitaine; its entry gives a 12 November 1312 birth date."
+    },
+    {
+      "url": "https://www.royal.uk/edward-iii",
+      "title": "Edward III (r. 1327-1377)",
+      "support": "The Royal Household identifies Edward III's reign as 1327–1377, records his accession at age 14, his founding of the Order of the Garter, and his death on 21 June from a stroke."
+    }
+  ],
+  "verified": true
+}

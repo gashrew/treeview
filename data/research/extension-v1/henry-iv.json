@@ -1,0 +1,56 @@
+{
+  "id": "henry-iv",
+  "name": "Henry IV of England",
+  "parent_ids": [
+    "john-of-gaunt"
+  ],
+  "birth": "1366 or 1367; born at Bolingbroke Castle in Lincolnshire (spring 1367 is supported, but the exact date is disputed)",
+  "death": "20 March 1413, London/Westminster Abbey; died while praying in the Jerusalem Chamber",
+  "type": "monarch",
+  "aliases": [
+    "Henry Bolingbroke",
+    "Henry of Lancaster",
+    "Earl of Derby",
+    "Duke of Hereford",
+    "King of England"
+  ],
+  "notes": "King of England, 1399–1413, and first Lancastrian king of England. Mother: Blanche of Lancaster (John of Gaunt’s first wife); her record is not included in this selective extension. Mary de Bohun was Henry’s first wife, not his mother.",
+  "sources": [
+    "https://academic.oup.com/oxford-dictionary-of-national-biography/reference/63486/reference-article/580663152",
+    "https://www.britannica.com/biography/Henry-IV-king-of-England",
+    "https://www.westminster-abbey.org/abbey-commemorations/royals/henry-iv",
+    "https://ehistory.osu.edu/biographies/henry-iv",
+    "https://en.wikisource.org/wiki/1911_Encyclop%C3%A6dia_Britannica/Henry_IV._of_England"
+  ],
+  "children_status": "unknown",
+  "uncertainty": "Birth year is variously given as 1366 or 1367; Oxford DNB supports spring 1367 and says 15 April is possible, while Westminster Abbey gives April 1366 or 1367. Exact birth date is not treated as settled. Death year and date are consistently reported as 1413 and 20 March.",
+  "mother_name": "Blanche of Lancaster",
+  "evidence": [
+    {
+      "url": "https://academic.oup.com/oxford-dictionary-of-national-biography/reference/63486/reference-article/580663152",
+      "title": "Oxford Dictionary of National Biography: Henry IV",
+      "support": "Identifies Henry IV (1367–1413), known as Henry Bolingbroke, as the only son of John of Gaunt by his first wife Blanche, born at Bolingbroke in Lincolnshire in spring 1367."
+    },
+    {
+      "url": "https://www.britannica.com/biography/Henry-IV-king-of-England",
+      "title": "Encyclopaedia Britannica: Henry IV",
+      "support": "Lists Henry Bolingbroke and Henry of Lancaster as bynames; gives birth as April 1366, death as 20 March 1413, father as John of Gaunt, and titles Earl of Derby and Duke of Hereford before kingship."
+    },
+    {
+      "url": "https://www.westminster-abbey.org/abbey-commemorations/royals/henry-iv",
+      "title": "Westminster Abbey: Henry IV",
+      "support": "States Henry was a son of John of Gaunt, born at Bolingbroke Castle, gives the 1366 or 1367 birth uncertainty, records his 1399 accession and 20 March 1413 death, and identifies Mary de Bohun as his first wife."
+    },
+    {
+      "url": "https://ehistory.osu.edu/biographies/henry-iv",
+      "title": "Ohio State University eHistory: Henry IV",
+      "support": "States that Henry was the son of John of Gaunt and Blanche of Lancaster, gives birth 1366 and death 1413, and explains the Bolingbroke byname and 1399–1413 reign."
+    },
+    {
+      "url": "https://en.wikisource.org/wiki/1911_Encyclop%C3%A6dia_Britannica/Henry_IV._of_England",
+      "title": "1911 Encyclopaedia Britannica: Henry IV of England",
+      "support": "Corroborates 1367–1413, son of John of Gaunt by Blanche, the Bolingbroke birthplace, and the Earl of Derby and Duke of Hereford titles; separately identifies Mary de Bohun as his wife."
+    }
+  ],
+  "verified": true
+}

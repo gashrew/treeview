@@ -1,0 +1,60 @@
+{
+  "id": "thomas-of-brotherton",
+  "name": "Thomas of Brotherton, son of Edward I and Margaret of France, Earl of Norfolk",
+  "birth": "1 June 1300",
+  "death": "August 1338",
+  "type": "relative",
+  "notes": "Thomas of Brotherton was the fifth son of Edward I and the first child of Edward's second marriage, to Margaret of France. He was born at Brotherton, Yorkshire, and became first Earl of Norfolk. The opened sources do not establish a more precise death day; no reign date has been substituted.",
+  "children_status": "unknown",
+  "uncertainty": "Identity and the two proposed parent links are securely supported by the opened Oxford DNB and Westminster Abbey accounts. Britannica gives death only as August 1338; the exact day is therefore left unspecified. No child links were proposed or assessed, and this is not a complete offspring census.",
+  "father_name": "Edward I of England",
+  "mother_name": "Margaret of France, queen consort of England",
+  "coverage_note": "Reviewed identity, birth, death-month, title, and both proposed parent links. No existing child IDs were supplied for this candidate, so no child-link verification was required. Offspring coverage was not pursued and should not be inferred from this record.",
+  "research_path": "/home/ubuntu/kinwindow/data/research/extension-v2/thomas-of-brotherton.json",
+  "parent_ids": [
+    "edward-i",
+    "margaret-of-france"
+  ],
+  "aliases": [
+    "Thomas Plantagenet",
+    "Thomas of Brotherton"
+  ],
+  "sources": [
+    "https://www.oxforddnb.com/view/10.1093/ref:odnb/9780198614128.001.0001/odnb-9780198614128-e-27196",
+    "https://www.britannica.com/biography/Thomas-of-Brotherton-earl-of-Norfolk",
+    "https://www.westminster-abbey.org/abbey-commemorations/royals/edward-i-and-eleanor-of-castile"
+  ],
+  "verified": true,
+  "evidence": [
+    {
+      "url": "https://www.oxforddnb.com/view/10.1093/ref:odnb/9780198614128.001.0001/odnb-9780198614128-e-27196",
+      "title": "Thomas [Thomas of Brotherton], first earl of Norfolk: (1300–1338), magnate — Oxford Dictionary of National Biography",
+      "support": "The opened extract identifies Thomas as the fifth son of Edward I and the first child of Edward's second marriage to Margaret, gives his birth at Brotherton, Yorkshire, on 1 June 1300, and identifies him as first Earl of Norfolk; its heading gives the lifespan 1300–1338."
+    },
+    {
+      "url": "https://www.britannica.com/biography/Thomas-of-Brotherton-earl-of-Norfolk",
+      "title": "Thomas of Brotherton, earl of Norfolk — Encyclopaedia Britannica",
+      "support": "The opened article gives birth as June 1, 1300, at Brotherton near Pontefract, and death as August 1338; it identifies him as Earl of Norfolk and half brother of Edward II and Edmund of Woodstock."
+    },
+    {
+      "url": "https://www.westminster-abbey.org/abbey-commemorations/royals/edward-i-and-eleanor-of-castile",
+      "title": "Edward I and Eleanor of Castile — Westminster Abbey",
+      "support": "The opened institutional biography states that Edward I's second wife was Margaret, daughter of Philip III of France, and that they had three children: Thomas (Brotherton), Earl of Norfolk; Edmund, Earl of Kent; and Eleanor, who died young."
+    }
+  ],
+  "parent_links": [
+    {
+      "parent_id": "edward-i",
+      "url": "https://www.oxforddnb.com/view/10.1093/ref:odnb/9780198614128.001.0001/odnb-9780198614128-e-27196",
+      "support": "Oxford DNB explicitly calls Thomas the fifth son of Edward I; this directly supports the proposed Edward I parent link.",
+      "verified": true
+    },
+    {
+      "parent_id": "margaret-of-france",
+      "url": "https://www.oxforddnb.com/view/10.1093/ref:odnb/9780198614128.001.0001/odnb-9780198614128-e-27196",
+      "support": "Oxford DNB explicitly identifies Thomas as the first child of Edward I's second marriage to Margaret; Westminster Abbey independently states that Edward I and Margaret had Thomas (Brotherton), Earl of Norfolk. This supports the proposed Margaret of France parent link.",
+      "verified": true
+    }
+  ],
+  "child_links": []
+}

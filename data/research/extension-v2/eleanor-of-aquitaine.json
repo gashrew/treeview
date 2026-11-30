@@ -1,0 +1,106 @@
+{
+  "id": "eleanor-of-aquitaine",
+  "name": "Eleanor of Aquitaine",
+  "birth": "c. 1122",
+  "death": "1 April 1204",
+  "type": "relative",
+  "notes": "Eleanor of Aquitaine (Aliénor d’Aquitaine), duchess of Aquitaine and queen consort of France and England, was the daughter of William X, Duke of Aquitaine, and Aénor of Châtellerault. Britannica gives her birth as c. 1122 and death as 1 April 1204 at Fontevrault; Columbia’s Epistolae gives a broader 1122/24 birth and 1203/4 death formulation. By Henry II she had five sons and three daughters. This record links only the seven proposed children already present in the supplied dataset; William, Eleanor’s son who died young, is outside the proposed child IDs. Parents are named in notes because neither parent is an included dataset record.",
+  "children_status": "unknown",
+  "uncertainty": "Birth is variously reported as c. 1122 or 1122/24; death is securely reported by Britannica as 1 April 1204, while Columbia summarizes it as 1203/4. The child links are verified for the selected included children, not a complete lifetime offspring census. Columbia uses Joanna for the daughter represented in the dataset as Joan of England.",
+  "father_name": "William X, Duke of Aquitaine",
+  "mother_name": "Aénor of Châtellerault",
+  "coverage_note": "Reviewed identity, parentage, and the seven proposed included children: Henry the Young King, Matilda of England, Richard I, John, Geoffrey of Brittany, Eleanor of England, and Joan of England. Britannica explicitly enumerates these as five sons and three daughters by Henry II, and Columbia independently enumerates the same Henry II offspring (with Joanna for Joan). Oxford DNB independently identifies Henry the Young King as Henry II and Eleanor’s son and lists the other six as his siblings; Westminster Abbey independently confirms Richard I as son of Henry II and Eleanor. Other children and the full offspring record were not exhaustively reviewed.",
+  "research_path": "/home/ubuntu/kinwindow/data/research/extension-v2/eleanor-of-aquitaine.json",
+  "parent_ids": [],
+  "aliases": [
+    "Aliénor d’Aquitaine",
+    "Aliénor de Guyenne",
+    "Eleanor of Guyenne"
+  ],
+  "sources": [
+    "https://www.britannica.com/biography/Eleanor-of-Aquitaine",
+    "https://epistolae.ctl.columbia.edu/woman/24.html",
+    "https://www.oxforddnb.com/view/article/12957/12957?back=,26365,18338,12949,8618",
+    "https://www.westminster-abbey.org/abbey-commemorations/royals/richard-i",
+    "https://www.britannica.com/biography/Henry-II-king-of-England",
+    "https://www.royal.uk/henry-ii"
+  ],
+  "verified": true,
+  "evidence": [
+    {
+      "url": "https://www.britannica.com/biography/Eleanor-of-Aquitaine",
+      "title": "Eleanor of Aquitaine | Encyclopaedia Britannica",
+      "support": "Opened Britannica identifies Eleanor as queen consort of France and England, gives birth c. 1122 and death 1 April 1204, identifies her as daughter of William X, and states that by Henry II she bore five sons—William, Henry, Richard, Geoffrey, John—and three daughters—Matilda, Eleanor, Joan. This directly supports identity, dates, parentage, and all seven proposed child links (the page names Joan as Joanna in its linked biography context)."
+    },
+    {
+      "url": "https://epistolae.ctl.columbia.edu/woman/24.html",
+      "title": "Eleanor of Aquitaine | Epistolae, Columbia University",
+      "support": "Opened Columbia University’s Epistolae record identifies Eleanor as the daughter of Guillaume X of Aquitaine and Aenor of Châtellerault, gives 1122/24 and 1203/4 date ranges, and explicitly lists her five sons and three daughters by Henry: William, Henry, Matilda, Richard, Geoffrey, Eleanor, Joanna. This independently supports each selected child link, with Joanna corresponding to the dataset’s Joan of England."
+    },
+    {
+      "url": "https://www.oxforddnb.com/view/article/12957/12957?back=,26365,18338,12949,8618",
+      "title": "Henry [Henry the Young King] (1155–1183), prince | Oxford Dictionary of National Biography",
+      "support": "Opened Oxford DNB explicitly calls Henry the Young King the second son of Henry II and Eleanor of Aquitaine and lists his younger brothers Richard I, Geoffrey, and John and sisters Matilda, Eleanor, and Joanna. This supports the Henry, Matilda, Richard, John, Geoffrey, Eleanor, and Joan child links as a single sibling enumeration."
+    },
+    {
+      "url": "https://www.westminster-abbey.org/abbey-commemorations/royals/richard-i",
+      "title": "Richard I | Westminster Abbey",
+      "support": "Opened Westminster Abbey’s biography explicitly states that Richard the Lionheart was the son of Henry II and Eleanor of Aquitaine. This independently supports the proposed Richard I child link."
+    },
+    {
+      "url": "https://www.britannica.com/biography/Henry-II-king-of-England",
+      "title": "Henry II | Encyclopaedia Britannica",
+      "support": "Opened Britannica’s Henry II biography identifies Eleanor of Aquitaine as Henry’s wife and identifies Richard, Geoffrey, Henry the Young King, and John as his sons in the family facts, corroborating the relevant family context and selected son links."
+    },
+    {
+      "url": "https://www.royal.uk/henry-ii",
+      "title": "Henry II ‘Curtmantle’ | The Royal Family",
+      "support": "Opened Royal Household material confirms Henry II’s historical identity and family context, including Richard’s succession as Henry’s son; it is used as institutional corroboration of the Henry II/Eleanor family setting, not as a complete child census."
+    }
+  ],
+  "parent_links": [],
+  "child_links": [
+    {
+      "child_id": "henry-the-young-king",
+      "url": "https://www.oxforddnb.com/view/article/12957/12957?back=,26365,18338,12949,8618",
+      "support": "Oxford DNB explicitly states that Henry the Young King was the second son of Henry II and Eleanor of Aquitaine.",
+      "verified": true
+    },
+    {
+      "child_id": "matilda-of-england",
+      "url": "https://epistolae.ctl.columbia.edu/woman/24.html",
+      "support": "Columbia University’s opened Epistolae biography lists Matilda (1156), duchess of Saxony, among Eleanor’s three daughters by the king of England, Henry II; Oxford DNB independently lists Matilda as Henry the Young King’s sister in the same Eleanor/Henry II family.",
+      "verified": true
+    },
+    {
+      "child_id": "richard-i",
+      "url": "https://www.westminster-abbey.org/abbey-commemorations/royals/richard-i",
+      "support": "Westminster Abbey explicitly states that Richard the Lionheart was the son of Henry II and Eleanor of Aquitaine.",
+      "verified": true
+    },
+    {
+      "child_id": "john",
+      "url": "https://epistolae.ctl.columbia.edu/woman/24.html",
+      "support": "Columbia University’s opened biography lists John (1166) among Eleanor’s five sons by the king of England, Henry II; Oxford DNB independently lists John as Henry the Young King’s younger brother in the same family.",
+      "verified": true
+    },
+    {
+      "child_id": "geoffrey-of-brittany",
+      "url": "https://epistolae.ctl.columbia.edu/woman/24.html",
+      "support": "Columbia University’s opened biography lists Geoffrey (1158) among Eleanor’s five sons by Henry II; Oxford DNB independently identifies Geoffrey, duke of Brittany, as Henry the Young King’s younger brother.",
+      "verified": true
+    },
+    {
+      "child_id": "eleanor-of-england",
+      "url": "https://epistolae.ctl.columbia.edu/woman/24.html",
+      "support": "Columbia University’s opened biography lists Eleanor (1161), queen of Castile, among Eleanor’s three daughters by Henry II; Oxford DNB independently lists Eleanor as Henry the Young King’s sister.",
+      "verified": true
+    },
+    {
+      "child_id": "joan-of-england",
+      "url": "https://epistolae.ctl.columbia.edu/woman/24.html",
+      "support": "Columbia University’s opened biography lists Joanna (1165), queen of Sicily and countess of Toulouse, among Eleanor’s three daughters by Henry II; Oxford DNB independently lists Joanna as Henry the Young King’s sister. This is the proposed dataset link to Joan of England.",
+      "verified": true
+    }
+  ]
+}

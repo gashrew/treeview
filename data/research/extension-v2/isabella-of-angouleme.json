@@ -1,0 +1,69 @@
+{
+  "id": "isabella-of-angouleme",
+  "name": "Isabella of Angoulême, wife of John and mother of Henry III",
+  "birth": "c. 1188",
+  "death": "1246",
+  "type": "relative",
+  "notes": "Isabella of Angoulême was the only child of Audemar (Aymer), count of Angoulême, and Adalmues or Alice, according to Oxford DNB. She married John of England on 24 August 1200 and was crowned at Westminster Abbey on 8 October 1200. Oxford DNB dates her c. 1188–1246; Columbia University's Epistolae overview gives birth by 1188 and death in 1245, so the death year remains a source disagreement. She later married Hugh X of Lusignan. No parent record is proposed because her parents are not included in the supplied dataset.",
+  "children_status": "unknown",
+  "uncertainty": "Birth is approximate (c. 1188 / by 1188). Death is given as 1246 by Oxford DNB but 1245 by Columbia Epistolae. This record verifies only the three selected included children requested by the plan; it does not claim complete lifetime offspring coverage. Isabella's five legitimate children by John are identified in the Columbia overview, while the selected links are Henry III, Richard of Cornwall, and Eleanor of England, Countess of Leicester.",
+  "father_name": "Audemar (Aymer), count of Angoulême",
+  "mother_name": "Adalmues or Alice, daughter of Pierre de Courtenay",
+  "coverage_note": "Reviewed Oxford DNB for identity, parentage, marriage, and dates; reviewed Columbia University Epistolae for the five children and the separate Eleanor biography. Verified the three selected child links individually from explicit source statements. Other children are outside this selected-link scope, and no complete lifetime offspring census is claimed.",
+  "research_path": "/home/ubuntu/kinwindow/data/research/extension-v2/isabella-of-angouleme.json",
+  "parent_ids": [],
+  "aliases": [
+    "Isabel of Angoulême",
+    "Isabelle d'Angoulême"
+  ],
+  "sources": [
+    "https://www.oxforddnb.com/display/10.1093/ref:odnb/9780198614128.001.0001/odnb-9780198614128-e-14483?mediaType=Article",
+    "https://epistolae.ctl.columbia.edu/woman/71.html",
+    "https://epistolae.ctl.columbia.edu/woman/25295.html",
+    "https://www.britannica.com/biography/Isabella-of-Angouleme"
+  ],
+  "verified": true,
+  "evidence": [
+    {
+      "url": "https://www.oxforddnb.com/display/10.1093/ref:odnb/9780198614128.001.0001/odnb-9780198614128-e-14483?mediaType=Article",
+      "title": "Isabella [Isabella of Angoulême], suo jure countess of Angoulême (c. 1188–1246), queen of England, second consort of King John",
+      "support": "Opened Oxford Dictionary of National Biography extract identifies Isabella as suo jure countess of Angoulême and queen of England, dates her c. 1188–1246, names her parents as Audemar, count of Angoulême, and Adalmues or Alice, and records her marriage to John on 24 August 1200 and coronation on 8 October 1200."
+    },
+    {
+      "url": "https://epistolae.ctl.columbia.edu/woman/71.html",
+      "title": "Isabel of Angoulême",
+      "support": "Opened Columbia University Libraries / Center for Teaching and Learning Epistolae entry identifies Isabel as daughter and heiress of Audemar, second wife of King John, and explicitly states that they had five children including Henry III, Richard of Cornwall, and Eleanor, who married Simon de Montfort, count of Leicester. It gives birth by 1188 and death in 1245."
+    },
+    {
+      "url": "https://epistolae.ctl.columbia.edu/woman/25295.html",
+      "title": "Eleanor of England",
+      "support": "Opened Columbia University Epistolae biography identifies Eleanor, Countess of Pembroke and Leicester, as the youngest daughter of John Lackland and Isabel of Angoulême, probably born in 1215, and describes her later marriage to Simon de Montfort."
+    },
+    {
+      "url": "https://www.britannica.com/biography/Isabella-of-Angouleme",
+      "title": "Isabella of Angoulême",
+      "support": "Opened Encyclopaedia Britannica entry confirms Isabella as queen of England and identifies John’s August 1200 marriage to Isabella, heiress to Angoulême."
+    }
+  ],
+  "parent_links": [],
+  "child_links": [
+    {
+      "child_id": "henry-iii",
+      "url": "https://epistolae.ctl.columbia.edu/woman/71.html",
+      "support": "The opened Columbia University Epistolae entry for Isabel of Angoulême explicitly states that Isabella and King John had five children, naming Henry III first.",
+      "verified": true
+    },
+    {
+      "child_id": "richard-of-cornwall",
+      "url": "https://epistolae.ctl.columbia.edu/woman/71.html",
+      "support": "The opened Columbia University Epistolae entry explicitly names Richard of Cornwall among the five children of Isabel of Angoulême and King John.",
+      "verified": true
+    },
+    {
+      "child_id": "eleanor-of-england-countess-of-leicester",
+      "url": "https://epistolae.ctl.columbia.edu/woman/71.html",
+      "support": "The opened Columbia University Epistolae entry explicitly names Eleanor among Isabella and John’s five children and identifies her marriage to Simon de Montfort, count of Leicester; the separate opened Eleanor biography explicitly identifies her mother as Isabel of Angoulême.",
+      "verified": true
+    }
+  ]
+}

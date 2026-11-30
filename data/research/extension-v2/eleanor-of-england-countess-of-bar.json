@@ -1,0 +1,72 @@
+{
+  "id": "eleanor-of-england-countess-of-bar",
+  "name": "Eleanor of England, daughter of Edward I and Eleanor of Castile, Countess of Bar",
+  "birth": "June 1269",
+  "death": "August 1298",
+  "type": "relative",
+  "notes": "Eleanor was born at Windsor Castle in June 1269 and was the third daughter and fifth child of Edward I and his first wife, Eleanor of Castile, according to the Oxford Dictionary of National Biography. Westminster Abbey identifies her as their daughter, records her 1293 marriage to Henri III, Count of Bar, and says she died at Ghent in August 1298. A Westminster Abbey family page gives her dates as 1264–1298, conflicting with the Oxford DNB's 1269 and the Abbey's dedicated commemoration's June 1269; the date is therefore retained at the month/year level. The exact day 18 June 1269 and 29 August 1298 appears in the opened secondary Unofficial Royalty article, but is not adopted as the canonical compact date here. The proposed parent links are supported; no external parent records are needed.",
+  "children_status": "unknown",
+  "uncertainty": "Identity and both proposed parent links are well supported. Birth year has a source disagreement: Oxford DNB and the dedicated Westminster Abbey commemoration give 1269, while a separate Westminster Abbey family page states 1264. Death is consistently given as 1298, with the dedicated Abbey page specifying August. No complete lifetime offspring census was attempted; the plan supplied no existing child IDs for this person.",
+  "father_name": "Edward I of England",
+  "mother_name": "Eleanor of Castile",
+  "coverage_note": "Reviewed identity, parentage, birth/death, marriage, and the limited offspring statement in the opened Oxford DNB extract and Westminster Abbey commemoration. No existing child IDs were proposed, so no child links were evaluated. This is selected coverage, not a complete lifetime offspring survey; Westminster Abbey reports a son and possibly two daughters.",
+  "research_path": "/home/ubuntu/kinwindow/data/research/extension-v2/eleanor-of-england-countess-of-bar.json",
+  "parent_ids": [
+    "edward-i",
+    "eleanor-of-castile"
+  ],
+  "aliases": [
+    "Eleanor of England (1269–1298)",
+    "Eleanor, Countess of Bar (1269–1298)"
+  ],
+  "sources": [
+    "https://academic.oup.com/oxford-dictionary-of-national-biography/reference/63486/reference-article-abstract/579358368",
+    "https://repository.lincoln.ac.uk/articles/chapter/Eleanor_Eleanor_of_England_1269-1298_countess_of_Bar_and_princess/24392269",
+    "https://www.westminster-abbey.org/abbey-commemorations/commemorations/eleanor-countess-of-bar",
+    "https://www.westminster-abbey.org/abbey-commemorations/royals/edward-i-and-eleanor-of-castile",
+    "https://www.unofficialroyalty.com/eleanor-of-england-countess-of-bar/"
+  ],
+  "verified": true,
+  "evidence": [
+    {
+      "url": "https://academic.oup.com/oxford-dictionary-of-national-biography/reference/63486/reference-article-abstract/579358368",
+      "title": "Eleanor [Eleanor of England]: (1269–1298), countess of Bar and princess — Oxford Dictionary of National Biography",
+      "support": "Opened Oxford DNB extract by Louise J. Wilkinson. It identifies Eleanor as born at Windsor Castle in June 1269, the third daughter and fifth child of Edward I and his first wife Eleanor of Castile, and gives the lifespan 1269–1298. The opened page states that the full chapter is access-restricted; only the displayed extract was used."
+    },
+    {
+      "url": "https://repository.lincoln.ac.uk/articles/chapter/Eleanor_Eleanor_of_England_1269-1298_countess_of_Bar_and_princess/24392269",
+      "title": "Eleanor [Eleanor of England] (1269–1298), countess of Bar and princess — University of Lincoln repository",
+      "support": "Opened institutional repository record describing the Oxford DNB entry as concerning Eleanor, daughter of Edward I of England and Eleanor of Castile, and countess of Bar; it records the 1269–1298 scope and Oxford University Press publication."
+    },
+    {
+      "url": "https://www.westminster-abbey.org/abbey-commemorations/commemorations/eleanor-countess-of-bar",
+      "title": "Eleanor, Countess of Bar — Westminster Abbey",
+      "support": "Opened the Abbey's dedicated commemoration. It explicitly calls Eleanor the daughter of Edward I and his queen Eleanor of Castile, says she was born in June 1269, married Henri III, Count of Bar in 1293, and died at Ghent in August 1298."
+    },
+    {
+      "url": "https://www.westminster-abbey.org/abbey-commemorations/royals/edward-i-and-eleanor-of-castile",
+      "title": "Edward I and Eleanor of Castile — Westminster Abbey",
+      "support": "Opened the Abbey's family page. It places Eleanor, Countess of Bar among Edward I and Eleanor of Castile's daughters and records her marriage to Henri III, Count of Bar and burial at Westminster Abbey; this page gives a conflicting birth year of 1264, which is noted as a source disagreement rather than silently reconciled."
+    },
+    {
+      "url": "https://www.unofficialroyalty.com/eleanor-of-england-countess-of-bar/",
+      "title": "Eleanor of England, Countess of Bar — Unofficial Royalty",
+      "support": "Opened secondary biographical article. It gives the exact dates 18 June 1269 to 29 August 1298, identifies her as the eldest surviving daughter of Edward I and Eleanor of Castile, and discusses her marriage to Henri III, Count of Bar and two named children. It is used as corroborating secondary evidence, while the canonical fields retain the institutional/scholarly month-year dates."
+    }
+  ],
+  "parent_links": [
+    {
+      "parent_id": "edward-i",
+      "url": "https://academic.oup.com/oxford-dictionary-of-national-biography/reference/63486/reference-article-abstract/579358368",
+      "support": "The opened Oxford DNB extract identifies Eleanor as the third daughter and fifth child of Edward I; this directly supports the parent link to the included Edward I record.",
+      "verified": true
+    },
+    {
+      "parent_id": "eleanor-of-castile",
+      "url": "https://academic.oup.com/oxford-dictionary-of-national-biography/reference/63486/reference-article-abstract/579358368",
+      "support": "The opened Oxford DNB extract explicitly identifies Eleanor's first wife mother as Eleanor of Castile; the dedicated Westminster Abbey commemoration independently calls Eleanor the daughter of Edward I and Eleanor of Castile.",
+      "verified": true
+    }
+  ],
+  "child_links": []
+}

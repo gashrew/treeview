@@ -1,0 +1,80 @@
+{
+  "id": "philippa-of-hainault",
+  "name": "Philippa of Hainault, mother of Edward III's children",
+  "birth": "c. 1314",
+  "death": "14/15 August 1369",
+  "type": "relative",
+  "notes": "Queen consort of Edward III. Britannica identifies her father as William the Good, count of Hainaut and Holland, and her mother as Jeanne de Valois; these parents are outside the current dataset and are named here without invented records. Westminster Abbey states that Edward III and Philippa had seven sons and five daughters and identifies Edward of Woodstock, Lionel of Antwerp, John of Gaunt, Edmund of Langley and Thomas of Woodstock among their children. Westminster Abbey gives Philippa's death as 14 August 1369 at Windsor Castle; Britannica gives 15 August 1369 at Windsor, so the display death preserves the one-day source disagreement.",
+  "children_status": "unknown",
+  "uncertainty": "Birth is approximate (c. 1314). Death date differs by one day between the opened Westminster Abbey and Britannica biographies. The child links are verified only for the three selected existing children in this batch; this is not a complete lifetime offspring census.",
+  "father_name": "William the Good, Count of Hainaut and Holland",
+  "mother_name": "Jeanne de Valois",
+  "coverage_note": "Reviewed identity and selected maternity coverage for Edward of Woodstock (the Black Prince), Lionel of Antwerp, and John of Gaunt, the three existing child IDs specified in the plan. Sources also describe a broader family, but no claim of complete offspring coverage is made; other children and source-level details remain outside this selected review.",
+  "research_path": "/home/ubuntu/kinwindow/data/research/extension-v2/philippa-of-hainault.json",
+  "parent_ids": [],
+  "aliases": [
+    "Philippa of Hainaut"
+  ],
+  "sources": [
+    "https://www.westminster-abbey.org/abbey-commemorations/royals/edward-iii-and-philippa-of-hainault",
+    "https://www.britannica.com/biography/Philippa-of-Hainaut",
+    "https://www.npg.org.uk/collections/search/person/mp03536/philippa-of-hainault",
+    "https://www.westminster-abbey.org/abbey-commemorations/royals/edward-of-woodstock-the-black-prince/",
+    "https://www.westminster-abbey.org/abbey-commemorations/royals/lionel-of-antwerp-duke-of-clarence/",
+    "https://kids.britannica.com/students/article/John-of-Gaunt/327704"
+  ],
+  "verified": true,
+  "evidence": [
+    {
+      "url": "https://www.westminster-abbey.org/abbey-commemorations/royals/edward-iii-and-philippa-of-hainault",
+      "title": "Edward III and Philippa of Hainault — Westminster Abbey",
+      "support": "The Abbey states that Edward III married Philippa, daughter of William III, Count of Holland and Hainault, and that they had seven sons and five daughters. Its account lists Edward of Woodstock, Lionel Duke of Clarence, John of Gaunt, Edmund of Langley and Thomas of Woodstock among Edward's children, and gives Philippa's birth as 1314 and death as 14 August 1369."
+    },
+    {
+      "url": "https://www.britannica.com/biography/Philippa-of-Hainaut",
+      "title": "Philippa Of Hainaut — Encyclopaedia Britannica",
+      "support": "Britannica identifies Philippa as Edward III's queen consort, gives her birth as c. 1314 and death as 15 August 1369 at Windsor, names William the Good of Hainaut and Holland as her father and Jeanne de Valois as her mother, and explicitly names John of Gaunt and Edward the Black Prince among her sons; it also states she bore Edward five daughters and seven sons."
+    },
+    {
+      "url": "https://www.npg.org.uk/collections/search/person/mp03536/philippa-of-hainault",
+      "title": "Philippa of Hainault — National Portrait Gallery",
+      "support": "The National Portrait Gallery identifies Philippa as Queen of Edward III and lists Edward, Prince of Wales, and John (John of Gaunt), Duke of Lancaster, as sons in its related-people section; it also links the Oxford Dictionary of National Biography entry for Philippa."
+    },
+    {
+      "url": "https://www.westminster-abbey.org/abbey-commemorations/royals/edward-of-woodstock-the-black-prince/",
+      "title": "Edward of Woodstock (the Black Prince) — Westminster Abbey",
+      "support": "The opened Westminster Abbey biography explicitly says Edward of Woodstock was the eldest son of Edward III and his queen Philippa of Hainault, and gives his birth and death dates. This directly verifies the child link to existing ID edward-black-prince."
+    },
+    {
+      "url": "https://www.westminster-abbey.org/abbey-commemorations/royals/lionel-of-antwerp-duke-of-clarence/",
+      "title": "Lionel of Antwerp, Duke of Clarence — Westminster Abbey",
+      "support": "The opened Westminster Abbey biography explicitly identifies Philippa of Hainault as Lionel's mother and describes Lionel as a son of Edward III through the family tomb context. This directly verifies the child link to existing ID lionel-of-antwerp."
+    },
+    {
+      "url": "https://kids.britannica.com/students/article/John-of-Gaunt/327704",
+      "title": "John of Gaunt — Britannica Kids",
+      "support": "The opened Britannica reference explicitly says John of Gaunt was one of the sons of English king Edward III and Philippa of Hainaut. This directly verifies the child link to existing ID john-of-gaunt."
+    }
+  ],
+  "parent_links": [],
+  "child_links": [
+    {
+      "child_id": "edward-black-prince",
+      "url": "https://www.westminster-abbey.org/abbey-commemorations/royals/edward-of-woodstock-the-black-prince/",
+      "support": "Westminster Abbey explicitly calls Edward of Woodstock, the Black Prince, the eldest son of Edward III and his queen Philippa of Hainault.",
+      "verified": true
+    },
+    {
+      "child_id": "lionel-of-antwerp",
+      "url": "https://www.westminster-abbey.org/abbey-commemorations/royals/lionel-of-antwerp-duke-of-clarence/",
+      "support": "Westminster Abbey explicitly identifies Philippa of Hainault as Lionel of Antwerp's mother in its biography of Lionel.",
+      "verified": true
+    },
+    {
+      "child_id": "john-of-gaunt",
+      "url": "https://kids.britannica.com/students/article/John-of-Gaunt/327704",
+      "support": "Britannica explicitly says John of Gaunt was one of the sons of Edward III and Philippa of Hainaut.",
+      "verified": true
+    }
+  ]
+}

@@ -1,0 +1,67 @@
+{
+  "id": "margaret-of-england-countess-of-pembroke",
+  "name": "Margaret of England, daughter of Edward III, wife of John Hastings Earl of Pembroke",
+  "birth": "20 July 1346",
+  "death": "after 1 October 1361",
+  "type": "relative",
+  "notes": "Margaret of England, also called Margaret of Windsor and Margaret Hastings, was a daughter of Edward III and Philippa of Hainault. Westminster Abbey’s account of Edward III’s tomb identifies Margaret (or Margery) among his children and specifies that she married John Hastings, Earl of Pembroke. Secondary biographical references place her birth at Windsor on 20 July 1346. Her death is not precisely dated: she was last recorded living on 1 October 1361, and later summaries give an October–December 1361 range; she was buried at Abingdon Abbey. The spouse is included only as identity context; no external spouse record is being added in this sibling record.",
+  "children_status": "unknown",
+  "uncertainty": "Identity and both proposed parent links are well supported. The exact death date is uncertain: the opened sources support after 1 October 1361, while one summary gives October/December 1361. No claim of complete offspring coverage is made; no existing child IDs were proposed for this record, and the reviewed sources do not establish a selected child link.",
+  "father_name": "Edward III of England",
+  "mother_name": "Philippa of Hainault",
+  "coverage_note": "Reviewed identity, parentage, marriage context, birth, and death-window evidence. No existing children were supplied for verification, and this is not a complete survey of possible offspring.",
+  "research_path": "/home/ubuntu/kinwindow/data/research/extension-v2/margaret-of-england-countess-of-pembroke.json",
+  "parent_ids": [
+    "edward-iii",
+    "philippa-of-hainault"
+  ],
+  "aliases": [
+    "Margaret of Windsor",
+    "Margaret Plantagenet",
+    "Margaret Hastings"
+  ],
+  "sources": [
+    "https://www.westminster-abbey.org/abbey-commemorations/royals/edward-iii-and-philippa-of-hainault",
+    "https://www.encyclopedia.com/women/encyclopedias-almanacs-transcripts-and-maps/margaret-1346-1361",
+    "https://www.unofficialroyalty.com/margaret-of-windsor-countess-of-pembroke/",
+    "https://en.wikipedia.org/wiki/Margaret,_Countess_of_Pembroke"
+  ],
+  "verified": true,
+  "evidence": [
+    {
+      "url": "https://www.westminster-abbey.org/abbey-commemorations/royals/edward-iii-and-philippa-of-hainault",
+      "title": "Edward III and Philippa of Hainault — Westminster Abbey",
+      "support": "The institutional Westminster Abbey account says Edward III and Philippa had seven sons and five daughters, and in its description of the children represented around Edward’s tomb identifies Margaret (or Margery) as the child who married John Hastings, Earl of Pembroke. This directly supports Margaret’s identity and the parent links to Edward III and Philippa of Hainault, as well as the marriage used to distinguish her from other Margarets."
+    },
+    {
+      "url": "https://www.encyclopedia.com/women/encyclopedias-almanacs-transcripts-and-maps/margaret-1346-1361",
+      "title": "Margaret (1346–1361) — Women in World History: A Biographical Encyclopedia",
+      "support": "The opened reference entry identifies Margaret as an English princess born 20 July 1346 at Windsor, daughter of Philippa of Hainault and Edward III, and records her 1359 marriage to John Hastings, 2nd Earl of Pembroke. It dates her death only as after 1 October 1361 and states that she was buried at Abingdon Abbey."
+    },
+    {
+      "url": "https://www.unofficialroyalty.com/margaret-of-windsor-countess-of-pembroke/",
+      "title": "Margaret of Windsor, Countess of Pembroke — Unofficial Royalty",
+      "support": "This opened secondary biography names Margaret of Windsor as the daughter of King Edward III and Philippa of Hainault, gives her birth as 20 July 1346 at Windsor Castle, describes her marriage to John Hastings on 19 May 1359, and says she died after 1 October 1361, the last date recorded as living. It also reports burial at Abingdon Abbey."
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Margaret,_Countess_of_Pembroke",
+      "title": "Margaret, Countess of Pembroke — Wikipedia",
+      "support": "Opened as a secondary cross-check: the article identifies Margaret of England as born 20 July 1346, daughter of Edward III and Philippa of Hainault, married to John Hastings, and dead in an October/December 1361 window. It corroborates the qualified date treatment but is not the primary basis for the parent links."
+    }
+  ],
+  "parent_links": [
+    {
+      "parent_id": "edward-iii",
+      "url": "https://www.westminster-abbey.org/abbey-commemorations/royals/edward-iii-and-philippa-of-hainault",
+      "support": "Westminster Abbey’s opened account lists Margaret (or Margery), who married John Hastings, among Edward III’s children; the accompanying text states Edward and Philippa had seven sons and five daughters. The Encyclopedia.com entry independently identifies Margaret as Edward III’s daughter.",
+      "verified": true
+    },
+    {
+      "parent_id": "philippa-of-hainault",
+      "url": "https://www.encyclopedia.com/women/encyclopedias-almanacs-transcripts-and-maps/margaret-1346-1361",
+      "support": "The opened biographical reference explicitly states that Margaret was the daughter of Philippa of Hainault and Edward III. Westminster Abbey independently identifies Margaret (or Margery) among the children of Edward and Philippa and specifies her marriage to John Hastings.",
+      "verified": true
+    }
+  ],
+  "child_links": []
+}

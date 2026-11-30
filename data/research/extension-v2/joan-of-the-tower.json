@@ -1,0 +1,74 @@
+{
+  "id": "joan-of-the-tower",
+  "name": "Joan of the Tower, daughter of Edward II and Isabella of France, wife of David II of Scotland",
+  "birth": "5 July 1321",
+  "death": "1362",
+  "type": "relative",
+  "notes": "English princess also known as Joan of England or Joan Plantagenet; born at the Tower of London and married David II of Scotland in 1328. Encyclopedia.com gives her death as 14 August 1362, while the Oxford DNB gives the secure lifespan only as 1321–1362; the day-level death date is therefore not normalized here. Her marriage was childless according to the opened Encyclopedia.com entry, but no child links were proposed or added in this batch.",
+  "children_status": "unknown",
+  "uncertainty": "Identity and both proposed parent links are explicitly supported. Birth day is given by Encyclopedia.com. The precise death day is conflicting or less securely established in the opened references, so only the year 1362 is retained. This is selected relationship coverage, not a complete lifetime offspring census.",
+  "father_name": "Edward II of England",
+  "mother_name": "Isabella of France",
+  "coverage_note": "Reviewed identity, parentage, marriage, and the selected no-child statement in the opened biographical references. No existing child IDs were supplied for verification; no claim of complete offspring coverage is made.",
+  "research_path": "/home/ubuntu/kinwindow/data/research/extension-v2/joan-of-the-tower.json",
+  "parent_ids": [
+    "edward-ii",
+    "isabella-of-france"
+  ],
+  "aliases": [
+    "Joan of England",
+    "Joan Plantagenet",
+    "Joan Makepeace",
+    "Joanna of the Tower"
+  ],
+  "sources": [
+    "https://www.encyclopedia.com/women/encyclopedias-almanacs-transcripts-and-maps/joan-tower-1321-1362",
+    "https://www.oxforddnb.com/display/10.1093/ref:odnb/9780198614128.001.0001/odnb-9780198614128-e-14484?d=%2F10.1093%2Fref%3Aodnb%2F9780198614128.001.0001%2Fodnb-9780198614128-e-14484&p=emailAigX2%2FmUJ2UGY",
+    "https://www.oxforddnb.com/display/10.1093/ref:odnb/9780198614128.001.0001/odnb-9780198614128-e-8518?d=%2F10.1093%2Fref%3Aodnb%2F9780198614128.001.0001%2Fodnb-9780198614128-e-8518&p=emailAutpMKekrlxhk",
+    "https://www.britannica.com/biography/David-II",
+    "https://www.oxforddnb.com/display/10.1093/ref:odnb/9780198614128.001.0001/odnb-9780198614128-e-3726?p=emailAQ8XdD6Oin8LM&d=/10.1093/ref:odnb/9780198614128.001.0001/odnb-9780198614128-e-3726"
+  ],
+  "verified": true,
+  "evidence": [
+    {
+      "url": "https://www.encyclopedia.com/women/encyclopedias-almanacs-transcripts-and-maps/joan-tower-1321-1362",
+      "title": "Joan of the Tower (1321–1362), Women in World History: A Biographical Encyclopedia",
+      "support": "Opened entry identifies Joan as born 5 July 1321 at the Tower of London, daughter of Isabella of France and Edward II, wife of David II of Scotland, and records her death as 14 August 1362. It explicitly states that she had no children."
+    },
+    {
+      "url": "https://www.oxforddnb.com/display/10.1093/ref:odnb/9780198614128.001.0001/odnb-9780198614128-e-14484?d=%2F10.1093%2Fref%3Aodnb%2F9780198614128.001.0001%2Fodnb-9780198614128-e-14484&p=emailAigX2%2FmUJ2UGY",
+      "title": "Isabella [Isabella of France] (1295–1358), Oxford Dictionary of National Biography",
+      "support": "Opened Oxford DNB entry identifies Isabella as queen consort of Edward II; its indexed family context includes Joan of the Tower (1321–1362) among Isabella’s children."
+    },
+    {
+      "url": "https://www.oxforddnb.com/display/10.1093/ref:odnb/9780198614128.001.0001/odnb-9780198614128-e-8518?d=%2F10.1093%2Fref%3Aodnb%2F9780198614128.001.0001%2Fodnb-9780198614128-e-8518&p=emailAutpMKekrlxhk",
+      "title": "Edward II [Edward of Caernarfon] (1284–1327), Oxford Dictionary of National Biography",
+      "support": "Opened Oxford DNB entry identifies Edward II and its indexed family context includes princess Joan of the Tower (1321–1362), queen of Scots and consort of David II."
+    },
+    {
+      "url": "https://www.britannica.com/biography/David-II",
+      "title": "David II, Encyclopaedia Britannica",
+      "support": "Opened Britannica biography states that on 17 July 1328 David was married to Joanna, sister of Edward III of England, confirming Joan’s identity as the English royal bride and David II’s wife."
+    },
+    {
+      "url": "https://www.oxforddnb.com/display/10.1093/ref:odnb/9780198614128.001.0001/odnb-9780198614128-e-3726?p=emailAQ8XdD6Oin8LM&d=/10.1093/ref:odnb/9780198614128.001.0001/odnb-9780198614128-e-3726",
+      "title": "David II (1324–1371), Oxford Dictionary of National Biography",
+      "support": "Opened Oxford DNB entry identifies David II as king of Scots and provides the scholarly biographical context for the spouse relationship; the entry’s indexed contents list Joan of the Tower (1321–1362) as his queen consort."
+    }
+  ],
+  "parent_links": [
+    {
+      "parent_id": "edward-ii",
+      "url": "https://www.encyclopedia.com/women/encyclopedias-almanacs-transcripts-and-maps/joan-tower-1321-1362",
+      "support": "The opened Joan of the Tower biographical entry explicitly names Edward II (1284–1327), king of England, as her father.",
+      "verified": true
+    },
+    {
+      "parent_id": "isabella-of-france",
+      "url": "https://www.encyclopedia.com/women/encyclopedias-almanacs-transcripts-and-maps/joan-tower-1321-1362",
+      "support": "The opened Joan of the Tower biographical entry explicitly names Isabella of France (1296–1358) as her mother.",
+      "verified": true
+    }
+  ],
+  "child_links": []
+}

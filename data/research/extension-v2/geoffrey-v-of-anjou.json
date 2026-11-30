@@ -1,0 +1,58 @@
+{
+  "id": "geoffrey-v-of-anjou",
+  "name": "Geoffrey V of Anjou, father of Henry II",
+  "birth": "24 August 1113",
+  "death": "7 September 1151",
+  "type": "relative",
+  "notes": "Geoffrey V of Anjou is the same person identified in the opened sources as Geoffrey Plantagenet, Geoffrey the Fair, and Geoffrey le Bel. Britannica's article title uses the count-numbering form Geoffrey IV, while Oxford Reference and the assigned identity use Geoffrey Plantagenet/Geoffrey V; this is a numbering variation, not a separate individual. Britannica identifies Fulk as his father in the family information, but the opened sources did not provide an explicit mother identification, so no mother is asserted here. He married Empress Matilda, daughter of Henry I, in June 1128. No existing dataset parent record is supported or proposed.",
+  "children_status": "unknown",
+  "uncertainty": "Identity and the selected Henry II relationship are securely supported. Count numbering varies between sources: Britannica labels him Geoffrey IV, whereas Oxford Reference and the research assignment use Geoffrey V. Exact dates are supported by Britannica; Oxford Reference gives the compact lifespan 1113–1151. The reviewed evidence covers the selected existing child Henry II and is not a complete census of Geoffrey's offspring.",
+  "father_name": "Fulk V of Anjou",
+  "mother_name": "",
+  "coverage_note": "Reviewed identity, dates, marriage context, and the proposed link to existing child Henry II using Britannica, Oxford DNB, Westminster Abbey, and Oxford Reference. This is selected relationship coverage only, not a complete lifetime offspring review.",
+  "research_path": "/home/ubuntu/kinwindow/data/research/extension-v2/geoffrey-v-of-anjou.json",
+  "parent_ids": [],
+  "aliases": [
+    "Geoffrey Plantagenet",
+    "Geoffrey the Fair",
+    "Geoffrey le Bel"
+  ],
+  "sources": [
+    "https://www.britannica.com/biography/Geoffrey-IV-count-of-Anjou",
+    "https://www.oxforddnb.com/display/10.1093/ref:odnb/9780198614128.001.0001/odnb-9780198614128-e-12949",
+    "https://www.westminster-abbey.org/abbey-commemorations/royals/henry-ii",
+    "https://www.oxfordreference.com/display/10.1093/acref/9780191758027.001.0001/acref-9780191758027-e-1452"
+  ],
+  "verified": true,
+  "evidence": [
+    {
+      "url": "https://www.britannica.com/biography/Geoffrey-IV-count-of-Anjou",
+      "title": "Geoffrey IV | Encyclopaedia Britannica",
+      "support": "The opened Britannica article identifies Geoffrey Plantagenet/Geoffrey the Fair as the count of Anjou, gives his birth as 24 August 1113 and death as 7 September 1151 at Le Mans, identifies Matilda as his spouse and Fulk as his father in the family information, and states that he gave Normandy to his son Henry, later Henry II, in 1150."
+    },
+    {
+      "url": "https://www.oxforddnb.com/display/10.1093/ref:odnb/9780198614128.001.0001/odnb-9780198614128-e-12949",
+      "title": "Henry II (1133–1189), Oxford Dictionary of National Biography",
+      "support": "The opened Oxford DNB extract identifies Henry II as the eldest of three sons born to Empress Matilda and Geoffrey Plantagenet, count of Anjou. This directly supports Geoffrey as Henry II's father and distinguishes the relationship from other Geoffreys."
+    },
+    {
+      "url": "https://www.westminster-abbey.org/abbey-commemorations/royals/henry-ii",
+      "title": "Henry II, Westminster Abbey",
+      "support": "The opened institutional biography states that Henry was the eldest son of Empress Matilda and her second husband Geoffrey Plantagenet, Count of Anjou. It corroborates the father-child link and Henry II's identity."
+    },
+    {
+      "url": "https://www.oxfordreference.com/display/10.1093/acref/9780191758027.001.0001/acref-9780191758027-e-1452",
+      "title": "Geoffrey ‘Plantagenet’, Oxford Reference",
+      "support": "The opened Oxford Reference entry identifies Geoffrey Plantagenet as a historical figure dated 1113–1151, count of Anjou from 1129 to 1151 and duke of Normandy from 1144 to 1151. This independently corroborates the assigned identity and compact lifespan, though the visible entry excerpt is access-limited."
+    }
+  ],
+  "parent_links": [],
+  "child_links": [
+    {
+      "child_id": "henry-ii",
+      "url": "https://www.oxforddnb.com/display/10.1093/ref:odnb/9780198614128.001.0001/odnb-9780198614128-e-12949",
+      "support": "The opened Oxford DNB extract explicitly says Henry II was the eldest of three sons born to Empress Matilda and Geoffrey Plantagenet, count of Anjou, directly verifying Geoffrey as Henry II's father.",
+      "verified": true
+    }
+  ]
+}

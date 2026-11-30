@@ -1,0 +1,9 @@
+[build]
+  command = "pnpm build"
+  publish = "dist"
+
+# Single-page app: /map and /report/... are handled in the browser.
+[[redirects]]
+  from = "/*"
+  to = "/index.html"
+  status = 200

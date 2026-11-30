@@ -1,0 +1,67 @@
+{
+  "id": "isabella-of-castile-duchess-of-york",
+  "name": "Isabella of Castile, Duchess of York (1355–1392)",
+  "parent_ids": [],
+  "birth": "1355",
+  "death": "1392",
+  "type": "relative",
+  "aliases": [
+    "Isabel of Castile",
+    "Isabella of Castile",
+    "Isabel of Castile, first Duchess of York"
+  ],
+  "notes": "Isabel/Isabella of Castile was a Castilian princess, identified by Oxford DNB as the third and youngest daughter of Pedro I of Castile and Maria de Padilla; those parents are outside the supplied candidate-ID roster and therefore are not asserted in parent_ids. An independent biographical reference records her marriage to Edmund of Langley in 1372 and names Edward of Norwich and Richard of Conisburgh among their children; it also names Constance, but that person is not an allowed supplied child ID and is omitted from child_links. Richard’s recorded/legal lineage as Edmund and Isabella’s son is retained, while a later, explicitly gossip-based suggestion that he was fathered by John Holland is noted as speculation rather than asserted paternity.",
+  "sources": [
+    "https://www.oxforddnb.com/view/10.1093/odnb/9780198614128.001.0001/odnb-9780198614128-e-54467/version/0",
+    "https://www.encyclopedia.com/women/encyclopedias-almanacs-transcripts-and-maps/isabel-castile-1355-1392",
+    "https://www.researchgate.net/publication/360870289_The_Bequests_of_Isabel_of_Castile_1st_Duchess_of_York_and_Chaucer's_'Complaint_of_Mars'"
+  ],
+  "children_status": "unknown",
+  "uncertainty": "The exact death day is disputed: the Encyclopedia.com entry gives 23 November 1392, while the supplied lead and other accounts use 23 December 1392; only the year 1392 is retained. Richard of Conisburgh’s recorded/legal parentage as Edmund and Isabella’s son is supported, but a 15th-century gossiping afterword linking Isabella with John Holland has led to a later suggestion of illegitimacy; the scholarly abstract describes that as a suggestion, not established fact. No supplied candidate parent ID is available for her Castilian parents.",
+  "verified": true,
+  "coverage_note": "Identity, approximate birth year, death year, marriage to Edmund of Langley, and the supplied Edward/Richard child links are sourced. Constance is mentioned by a source but omitted because no corresponding supplied candidate ID exists. No parent link is asserted because no candidate parent ID is supplied.",
+  "evidence": [
+    {
+      "url": "https://www.oxforddnb.com/view/10.1093/odnb/9780198614128.001.0001/odnb-9780198614128-e-54467/version/0",
+      "title": "Isabel [Isabella] of Castile, duchess of York: (1355–1392), princess — Oxford Dictionary of National Biography",
+      "support": "The opened ODNB extract identifies Isabel/Isabella of Castile as Duchess of York, dates her 1355–1392, and states that she was the third and youngest daughter of Pedro I of Castile and Maria de Padilla."
+    },
+    {
+      "url": "https://www.encyclopedia.com/women/encyclopedias-almanacs-transcripts-and-maps/isabel-castile-1355-1392",
+      "title": "Isabel of Castile (1355–1392) — Women in World History: A Biographical Encyclopedia",
+      "support": "The opened entry identifies Isabel as Duchess of York, gives birth year 1355 and death date November 23, 1392, states that she married Edmund of Langley in 1372, and explicitly lists Edward, Richard of York/Richard of Conisbrough, and Constance as their children. It identifies her parents as Pedro I and Marie de Padilla."
+    },
+    {
+      "url": "https://www.researchgate.net/publication/360870289_The_Bequests_of_Isabel_of_Castile_1st_Duchess_of_York_and_Chaucer's_'Complaint_of_Mars'",
+      "title": "The Bequests of Isabel of Castile, 1st Duchess of York, and Chaucer’s ‘Complaint of Mars’ — Jenny Stratford",
+      "support": "The opened scholarly chapter abstract identifies Isabel as 1355–1392 and first Duchess of York, says she made her last will on her deathbed in 1392, and explains that a later gossiping afterword linking the lady of York with John Holland has lent colour to the suggestion that her youngest child Richard (1385–1415) was Holland’s illegitimate son. This supports recording the paternity issue as speculation, not as an established correction to the recorded lineage."
+    }
+  ],
+  "parent_links": [],
+  "child_links": [
+    {
+      "child_id": "edward-of-norwich",
+      "url": "https://www.encyclopedia.com/women/encyclopedias-almanacs-transcripts-and-maps/isabel-castile-1355-1392",
+      "support": "The opened biographical entry explicitly lists Edward, 2nd Duke of York, as a child of Isabel/Isabella and Edmund of Langley.",
+      "verified": true
+    },
+    {
+      "child_id": "richard-of-conisburgh",
+      "url": "https://www.encyclopedia.com/women/encyclopedias-almanacs-transcripts-and-maps/isabel-castile-1355-1392",
+      "support": "The opened biographical entry explicitly lists Richard of York, also known as Richard of Conisbrough, as a child of Isabel/Isabella and Edmund of Langley; the Stratford abstract separately records only the later suggestion of alternative paternity.",
+      "verified": true
+    }
+  ],
+  "spouse_links": [
+    {
+      "spouse_id": "edmund-of-langley",
+      "url": "https://www.encyclopedia.com/women/encyclopedias-almanacs-transcripts-and-maps/isabel-castile-1355-1392",
+      "support": "The opened biographical entry explicitly states that Isabel/Isabella married Edmund of Langley in 1372.",
+      "verified": true,
+      "status": "married",
+      "start": "1372",
+      "end": "1392",
+      "notes": "The source gives the marriage year and Isabella’s death year; no separate termination date is asserted."
+    }
+  ]
+}

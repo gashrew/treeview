@@ -1,0 +1,89 @@
+{
+  "id": "philippa-countess-of-ulster",
+  "name": "Philippa of Clarence, Countess of Ulster",
+  "parent_ids": [
+    "lionel-of-antwerp",
+    "elizabeth-de-burgh-countess-of-ulster"
+  ],
+  "birth": "1355-08-16",
+  "death": "c. 1377; 7 January 1378 is also reported",
+  "type": "relative",
+  "aliases": [
+    "Philippa Plantagenet",
+    "Philippa de Burgh",
+    "Philippa of Eltham"
+  ],
+  "notes": "Philippa of Clarence was the suo jure fifth Countess of Ulster and the only child of Lionel of Antwerp, Duke of Clarence, and Elizabeth de Burgh, Countess of Ulster. She married Edmund Mortimer, third Earl of March, in 1369 and was mother of Roger Mortimer, fourth Earl of March. The supplied 1382 death lead is not treated as secure: the University of Victoria gives 7 January 1378, while the biographical page gives c. 1377 and says she was certainly dead by December 1379; a genealogy page gives 5 January 1382, likely reflecting confusion with her mother-in-law's death and not adopted here. Other children are omitted because they are outside the supplied candidate coverage.",
+  "sources": [
+    "https://en.wikipedia.org/wiki/Philippa,_5th_Countess_of_Ulster",
+    "https://mapoflondon.uvic.ca/PHIL11.htm",
+    "https://www.historyofparliamentonline.org/volume/1386-1421/constituencies/weymouth",
+    "https://en.wikipedia.org/wiki/Roger_Mortimer,_4th_Earl_of_March",
+    "https://ourancestraltree.com/genealogy/getperson.php?personID=I190054022081&tree=tree1"
+  ],
+  "children_status": "unknown",
+  "uncertainty": "Death date is disputed: c. 1377, 7 January 1378, and 5 January 1382 appear in opened sources; the 1382 date is not adopted because the biographical source identifies confusion with the mother-in-law's death. The exact marriage date is reported as 1369 by the biographical source but not independently dated in the institutional sources opened.",
+  "verified": true,
+  "coverage_note": "This record verifies only the supplied parent, spouse, and child candidates that are explicitly supported by opened sources. It does not create or assert additional children or relatives.",
+  "evidence": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Philippa,_5th_Countess_of_Ulster",
+      "title": "Philippa, 5th Countess of Ulster",
+      "support": "The page identifies Philippa of Clarence as born 16 August 1355, daughter and only child of Lionel of Antwerp and Elizabeth de Burgh, married to Edmund Mortimer, third Earl of March, in 1369, and mother of Roger Mortimer, fourth Earl of March. It gives her death as around 1377 and says the exact date is unknown, but she had certainly died by December 1379."
+    },
+    {
+      "url": "https://mapoflondon.uvic.ca/PHIL11.htm",
+      "title": "Philippa of Clarence, Map of Early Modern London Personography",
+      "support": "The University of Victoria project identifies Philippa as fifth Countess of Ulster, daughter of Lionel Plantagenet, wife of Edmund Mortimer, and gives 16 August 1355 and 7 January 1378 as birth and death dates."
+    },
+    {
+      "url": "https://www.historyofparliamentonline.org/volume/1386-1421/constituencies/weymouth",
+      "title": "Weymouth, History of Parliament Online",
+      "support": "The institutional constituency history states that the Weymouth estate came to Lionel, Duke of Clarence, through Elizabeth de Burgh, and through their daughter Philippa to the earls of March; it also identifies Roger Mortimer as fourth Earl of March. This corroborates the relevant Clarence-to-Mortimer dynastic connection without supplying an exact death date."
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Roger_Mortimer,_4th_Earl_of_March",
+      "title": "Roger Mortimer, 4th Earl of March",
+      "support": "The page explicitly states that Roger Mortimer was the eldest son of Edmund Mortimer, third Earl of March, by his wife Philippa of Clarence, daughter of Lionel of Antwerp by Elizabeth de Burgh."
+    },
+    {
+      "url": "https://ourancestraltree.com/genealogy/getperson.php?personID=I190054022081&tree=tree1",
+      "title": "Philippa Plantagenet, 5th Countess of Ulster, Our Ancestral Tree",
+      "support": "This genealogy record lists Philippa's birth as 16 August 1355, names Lionel of Antwerp and Elizabeth de Burgh as father and mother, lists Edmund Mortimer as family spouse, and lists Roger Mortimer among the children. It gives 5 January 1382 as death, which is retained only as a documented conflicting report and not adopted as the settled date."
+    }
+  ],
+  "parent_links": [
+    {
+      "parent_id": "lionel-of-antwerp",
+      "url": "https://en.wikipedia.org/wiki/Philippa,_5th_Countess_of_Ulster",
+      "support": "The biography identifies Philippa as the daughter and only child of Lionel of Antwerp, Duke of Clarence.",
+      "verified": true
+    },
+    {
+      "parent_id": "elizabeth-de-burgh-countess-of-ulster",
+      "url": "https://en.wikipedia.org/wiki/Philippa,_5th_Countess_of_Ulster",
+      "support": "The biography identifies Philippa as the daughter and only child of Elizabeth de Burgh, fourth Countess of Ulster.",
+      "verified": true
+    }
+  ],
+  "child_links": [
+    {
+      "child_id": "roger-mortimer-4th-earl-of-march",
+      "url": "https://en.wikipedia.org/wiki/Roger_Mortimer,_4th_Earl_of_March",
+      "support": "The Roger Mortimer biography explicitly identifies him as the son of Edmund Mortimer, third Earl of March, and Philippa of Clarence.",
+      "verified": true
+    }
+  ],
+  "spouse_links": [
+    {
+      "spouse_id": "edmund-mortimer-3rd-earl-of-march",
+      "url": "https://mapoflondon.uvic.ca/PHIL11.htm",
+      "support": "The University of Victoria personography explicitly describes Philippa as the wife of Edmund Mortimer.",
+      "verified": true,
+      "status": "married",
+      "start": "",
+      "end": "",
+      "notes": "A separate biographical source dates the marriage to 1369; no exact day or month is asserted."
+    }
+  ]
+}

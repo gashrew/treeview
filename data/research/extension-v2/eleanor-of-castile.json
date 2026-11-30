@@ -1,0 +1,68 @@
+{
+  "id": "eleanor-of-castile",
+  "name": "Eleanor of Castile, mother of Joan of Acre and Edward II",
+  "birth": "1241",
+  "death": "28 November 1290",
+  "type": "relative",
+  "notes": "Eleanor of Castile was queen consort of England and the first wife of Edward I. Oxford DNB identifies her as the daughter of Ferdinand III of Castile and Jeanne de Dammartin and dates her 1241–1290; Historic Royal Palaces also gives 1241. Britannica gives 1246 as her birth year and 28 November 1290 as her death date, so the birth year is retained as uncertain. Her selected included children are Joan of Acre and Edward II; this record does not claim complete lifetime offspring coverage.",
+  "children_status": "unknown",
+  "uncertainty": "Birth year is disputed between 1241 (Oxford DNB and Historic Royal Palaces) and 1246 (Britannica). The two requested child links are individually supported, but reviewed coverage is limited to Joan of Acre and Edward II rather than a complete offspring census.",
+  "father_name": "Ferdinand III of Castile",
+  "mother_name": "Jeanne de Dammartin, countess of Ponthieu",
+  "coverage_note": "Reviewed identity, dates, parentage, and the two proposed links to existing children: Joan of Acre and Edward II. No claim is made that this is a complete list of Eleanor's children.",
+  "research_path": "/home/ubuntu/kinwindow/data/research/extension-v2/eleanor-of-castile.json",
+  "parent_ids": [],
+  "aliases": [
+    "Leonor de Castilla"
+  ],
+  "sources": [
+    "https://www.oxforddnb.com/display/10.1093/ref:odnb/9780198614128.001.0001/odnb-9780198614128-e-8619?p=emailAUeRIIOxvXfDA&d=%2F10.1093%2Fref%3Aodnb%2F9780198614128.001.0001%2Fodnb-9780198614128-e-8619",
+    "https://www.hrp.org.uk/tower-of-london/history-and-stories/eleanor-of-castile/",
+    "https://www.britannica.com/biography/Eleanor-of-Castile",
+    "https://academic.oup.com/oxford-dictionary-of-national-biography/reference/63486/reference-article/580777379",
+    "https://www.britannica.com/biography/Edward-II-king-of-England"
+  ],
+  "verified": true,
+  "evidence": [
+    {
+      "url": "https://www.oxforddnb.com/display/10.1093/ref:odnb/9780198614128.001.0001/odnb-9780198614128-e-8619?p=emailAUeRIIOxvXfDA&d=%2F10.1093%2Fref%3Aodnb%2F9780198614128.001.0001%2Fodnb-9780198614128-e-8619",
+      "title": "Eleanor [Eleanor of Castile] (1241–1290), queen of England, consort of Edward I — Oxford Dictionary of National Biography",
+      "support": "The opened extract identifies Eleanor of Castile as queen of England and consort of Edward I, dates her 1241–1290, and names her parents as Ferdinand III of Castile and Jeanne de Dammartin."
+    },
+    {
+      "url": "https://www.hrp.org.uk/tower-of-london/history-and-stories/eleanor-of-castile/",
+      "title": "Eleanor of Castile — Historic Royal Palaces",
+      "support": "The opened institutional biography identifies Eleanor as queen of England from 1272 to 1290 and Edward I's first wife, gives her birth as 1241, and states that the couple produced 16 children including the future Edward II."
+    },
+    {
+      "url": "https://www.britannica.com/biography/Eleanor-of-Castile",
+      "title": "Eleanor of Castile — Encyclopaedia Britannica",
+      "support": "The opened biography identifies Eleanor as queen consort of Edward I, gives birth as 1246 and death as 28 November 1290, and names Ferdinand III as her father and Edward II as her son."
+    },
+    {
+      "url": "https://academic.oup.com/oxford-dictionary-of-national-biography/reference/63486/reference-article/580777379",
+      "title": "Joan [Joan of Acre], countess of Hertford and Gloucester (1272–1307) — Oxford Dictionary of National Biography",
+      "support": "The opened extract explicitly identifies Joan of Acre as the second surviving daughter of Edward I and Eleanor of Castile, dates her 1272–1307, and states that the future Edward II was her brother. This verifies Eleanor as Joan's mother and the identity of the included child."
+    },
+    {
+      "url": "https://www.britannica.com/biography/Edward-II-king-of-England",
+      "title": "Edward II — Encyclopaedia Britannica",
+      "support": "The opened biography's family facts explicitly list Eleanor of Castile as Edward II's mother and dates Edward II's life as 25 April 1284 to September 1327, independently verifying the requested mother-child link."
+    }
+  ],
+  "parent_links": [],
+  "child_links": [
+    {
+      "child_id": "joan-of-acre",
+      "url": "https://academic.oup.com/oxford-dictionary-of-national-biography/reference/63486/reference-article/580777379",
+      "support": "The opened Oxford DNB extract explicitly calls Joan of Acre the daughter of Edward I and Eleanor of Castile, so Eleanor's motherhood of this included child is verified.",
+      "verified": true
+    },
+    {
+      "child_id": "edward-ii",
+      "url": "https://www.britannica.com/biography/Edward-II-king-of-England",
+      "support": "The opened Encyclopaedia Britannica biography explicitly lists Eleanor of Castile as Edward II's mother, so this included child link is verified.",
+      "verified": true
+    }
+  ]
+}

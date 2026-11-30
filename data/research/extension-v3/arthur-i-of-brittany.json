@@ -1,0 +1,64 @@
+{
+  "id": "arthur-i-of-brittany",
+  "name": "Arthur I of Brittany",
+  "parent_ids": [
+    "geoffrey-of-brittany",
+    "constance-duchess-of-brittany"
+  ],
+  "birth": "1187-03-29",
+  "death": "1203-04-03?",
+  "type": "relative",
+  "aliases": [
+    "Arthur of Brittany",
+    "Arthur, Duke of Brittany"
+  ],
+  "notes": "Arthur I was the posthumous son of Geoffrey, Duke of Brittany, and Constance, heiress and Duchess of Brittany; he became Duke of Brittany and a Plantagenet claimant in the French territories. He was captured by King John at Mirebeau on 1 August 1202, imprisoned, and disappeared at Rouen in 1203. Contemporary and later accounts commonly attributed his death to John, but the manner and place of death remain uncertain. The supplied lead's parentage is supported; no spouse or child is asserted because no supplied spouse/child candidate is supported by the opened sources. Arthur must not be conflated with other Arthurs or with his uncle John.",
+  "sources": [
+    "https://www.britannica.com/biography/Arthur-I",
+    "https://en.wikisource.org/wiki/1911_Encyclop%C3%A6dia_Britannica/Arthur_I.",
+    "https://en.wikisource.org/wiki/Dictionary_of_National_Biography,_1885-1900/Arthur_(1187-1203)",
+    "https://www.britannica.com/biography/What-happened-when-King-John-captured-Arthur-of-Brittany-at-Mirebeau"
+  ],
+  "children_status": "unknown",
+  "uncertainty": "Britannica gives 29 March 1187 and 3 April 1203? at Rouen or Cherbourg. The older DNB entry's body printed 29 March 1189, but its appended 1904 erratum corrects that year to 1187. The exact circumstances and location of Arthur's death are disputed: sources report disappearance after imprisonment and traditional murder attribution, not a conclusively documented method or body.",
+  "verified": true,
+  "coverage_note": "Identity, supplied parentage, birth year/date disagreement, dukedom, capture, and disappearance/death uncertainty researched. No supplied spouse or child candidate was verified; no additional identities were created.",
+  "evidence": [
+    {
+      "url": "https://www.britannica.com/biography/Arthur-I",
+      "title": "Arthur I | Encyclopaedia Britannica",
+      "support": "Britannica identifies Arthur I as Duke of Brittany, gives 29 March 1187 as his birth date, describes him as the posthumous child of Geoffrey (fourth son of Henry II), and says he was captured by John at Mirebeau on 1 August 1202, imprisoned, and traditionally believed murdered by John or on John's order. Its quick facts give 3 April 1203? and Rouen or Cherbourg for the uncertain death entry."
+    },
+    {
+      "url": "https://en.wikisource.org/wiki/1911_Encyclop%C3%A6dia_Britannica/Arthur_I.",
+      "title": "Arthur I | 1911 Encyclopaedia Britannica",
+      "support": "The article explicitly calls Arthur (1187–1203) the posthumous son of Geoffrey, fourth son of Henry II, and Constance, heiress of Conan IV of Brittany. It says John sent the captured Arthur to Falaise, later transferred him to Rouen, and that he disappeared suddenly in the following year; it reports that John was thought to have killed him, preserving the attribution as belief rather than certainty."
+    },
+    {
+      "url": "https://en.wikisource.org/wiki/Dictionary_of_National_Biography,_1885-1900/Arthur_(1187-1203)",
+      "title": "Arthur (1187–1203) | Dictionary of National Biography",
+      "support": "Sidney Lee's DNB entry identifies Arthur as son and heir of Geoffrey and son of Constance, records Geoffrey's death in 1186 and Arthur's posthumous birth, and narrates capture at Mirabel/Mirebeau on 1 August 1202, custody at Falaise, transfer to Rouen, and disappearance/death in April 1203. It expressly says great uncertainty surrounds the manner of death and reports competing medieval accounts. The page's appended 1904 erratum says to read 1187 instead of the body's printed 1189."
+    },
+    {
+      "url": "https://www.britannica.com/biography/What-happened-when-King-John-captured-Arthur-of-Brittany-at-Mirebeau",
+      "title": "What happened when King John captured Arthur of Brittany at Mirebeau? | Encyclopaedia Britannica",
+      "support": "Britannica's account says John captured his nephew Arthur, Duke of Brittany, at Mirebeau-en-Poitou on 1 August 1202; it says Arthur was imprisoned and that historical tradition attributes his subsequent murder either to John personally or to John's direct orders."
+    }
+  ],
+  "parent_links": [
+    {
+      "parent_id": "geoffrey-of-brittany",
+      "url": "https://www.britannica.com/biography/Arthur-I",
+      "support": "Britannica explicitly describes Arthur as the posthumous child of Geoffrey, fourth of Henry II's sons.",
+      "verified": true
+    },
+    {
+      "parent_id": "constance-duchess-of-brittany",
+      "url": "https://en.wikisource.org/wiki/1911_Encyclop%C3%A6dia_Britannica/Arthur_I.",
+      "support": "The 1911 Encyclopaedia Britannica entry explicitly states that Arthur was the posthumous son of Geoffrey and Constance, heiress of Conan IV of Brittany.",
+      "verified": true
+    }
+  ],
+  "child_links": [],
+  "spouse_links": []
+}

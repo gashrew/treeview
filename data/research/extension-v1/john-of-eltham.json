@@ -1,0 +1,39 @@
+{
+  "id": "john-of-eltham",
+  "name": "John of Eltham",
+  "parent_ids": ["edward-ii"],
+  "birth": "August 1316",
+  "death": "1336",
+  "type": "relative",
+  "aliases": [
+    "John, Earl of Cornwall",
+    "Prince John of Eltham"
+  ],
+  "notes": "Second son of Edward II of England. Created Earl of Cornwall in 1328 by his elder brother Edward III; also styled Prince John of Eltham. Died at Perth while serving in Scotland, with Westminster Abbey noting possible fever. Mother: Isabella of France; her record is not included in this selective extension.",
+  "sources": [
+    "https://www.westminster-abbey.org/abbey-commemorations/royals/john-of-eltham-earl-of-cornwall",
+    "https://en.wikisource.org/wiki/Dictionary_of_National_Biography,_1885-1900/John_of_Eltham",
+    "https://academic.oup.com/oxford-dictionary-of-national-biography/reference/63486/reference-article-abstract/580778532"
+  ],
+  "children_status": "unknown",
+  "uncertainty": "Westminster Abbey gives birth in August 1316 and death on 13 September 1336; the Dictionary of National Biography gives 15 August 1316 and death in October 1336, while Oxford DNB gives 14 August 1316 and lifespan 1316–1336. The year 1336 is secure, but the exact death date is disputed.",
+  "mother_name": "Isabella of France",
+  "evidence": [
+    {
+      "url": "https://www.westminster-abbey.org/abbey-commemorations/royals/john-of-eltham-earl-of-cornwall",
+      "title": "John of Eltham, Earl of Cornwall",
+      "support": "Westminster Abbey identifies him as born at Eltham in August 1316, the second son of Edward II and Queen Isabella of France; says he was created Earl of Cornwall in 1328 and died at Perth on 13 September 1336, possibly of fever."
+    },
+    {
+      "url": "https://en.wikisource.org/wiki/Dictionary_of_National_Biography,_1885-1900/John_of_Eltham",
+      "title": "Dictionary of National Biography: John of Eltham",
+      "support": "The historical DNB calls him John of Eltham, Earl of Cornwall (1316–1336), second son of Edward II by Isabella of France; gives birth at Eltham on 15 August 1316, creation as Earl of Cornwall in 1328, and death at Perth in October 1336."
+    },
+    {
+      "url": "https://academic.oup.com/oxford-dictionary-of-national-biography/reference/63486/reference-article-abstract/580778532",
+      "title": "John [John of Eltham], earl of Cornwall: (1316–1336), prince",
+      "support": "Oxford DNB identifies John as a prince and the second son of Edward II and Queen Isabella, gives birth at Eltham on 14 August 1316, and notes that he became Earl of Cornwall in 1328."
+    }
+  ],
+  "verified": true
+}

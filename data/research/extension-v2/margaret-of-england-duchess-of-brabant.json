@@ -1,0 +1,65 @@
+{
+  "id": "margaret-of-england-duchess-of-brabant",
+  "name": "Margaret of England, daughter of Edward I, Duchess of Brabant",
+  "birth": "15 March 1275",
+  "death": "1318",
+  "type": "relative",
+  "notes": "Margaret was a daughter of Edward I and his first wife Eleanor of Castile. Westminster Abbey identifies her as their daughter, gives Windsor Castle as her birthplace, records her marriage on 8 July 1290 to John, son of the Duke of Brabant, and says she died in 1318 and was buried in Brussels. The same Abbey page has an internal discrepancy: its prose says 11 September 1275 while its date field says 15 March 1275. A secondary account gives 15 March 1275 and reports evidence that she was still alive in 1333; this conflicts with the Abbey's 1318 death date and is retained as uncertainty rather than resolved. The proposed parent links are supported; no children were proposed for this batch.",
+  "children_status": "unknown",
+  "uncertainty": "Birth date is internally inconsistent on the Westminster Abbey page (11 September 1275 in prose versus 15 March 1275 in the date field). The Abbey gives death in 1318, while the opened secondary account says evidence shows she was alive in 1333; the death date is therefore not treated as fully settled.",
+  "father_name": "Edward I of England",
+  "mother_name": "Eleanor of Castile",
+  "coverage_note": "Identity, both proposed parent links, marriage, and selected date evidence were reviewed. No child links were proposed or investigated; this is not a complete offspring census.",
+  "research_path": "/home/ubuntu/kinwindow/data/research/extension-v2/margaret-of-england-duchess-of-brabant.json",
+  "parent_ids": [
+    "edward-i",
+    "eleanor-of-castile"
+  ],
+  "aliases": [
+    "Margaret Plantagenet"
+  ],
+  "sources": [
+    "https://www.westminster-abbey.org/abbey-commemorations/royals/margaret-daughter-of-edward-i",
+    "https://thefreelancehistorywriter.com/2020/06/12/margaret-of-england-duchess-of-brabant/",
+    "https://www.royal.uk/edward-i-longshanks",
+    "https://www.oxforddnb.com/display/10.1093/ref:odnb/9780198614128.001.0001/odnb-9780198614128-e-8518?d=%2F10.1093%2Fref%3Aodnb%2F9780198614128.001.0001%2Fodnb-9780198614128-e-8518&p=emailAutpMKekrlxhk"
+  ],
+  "verified": true,
+  "evidence": [
+    {
+      "url": "https://www.westminster-abbey.org/abbey-commemorations/royals/margaret-daughter-of-edward-i",
+      "title": "Margaret, daughter of Edward I — Westminster Abbey",
+      "support": "Institutional biography explicitly calls Margaret the daughter of Edward I and Eleanor of Castile; records Windsor Castle as birthplace, marriage on 8 July 1290 to John of Brabant, and death in 1318 with burial in Brussels. The page internally gives 11 September 1275 in prose but 15 March 1275 in its date field."
+    },
+    {
+      "url": "https://thefreelancehistorywriter.com/2020/06/12/margaret-of-england-duchess-of-brabant/",
+      "title": "Margaret of England, Duchess of Brabant — The Freelance History Writer",
+      "support": "Opened secondary biographical account identifies Margaret as Edward I's daughter, names Eleanor of Castile as her mother, gives 15 March 1275 at Windsor Castle, describes her 1290 marriage to John of Brabant, and says there is evidence she was alive in 1333. Used as qualified secondary corroboration and for the unresolved date conflict."
+    },
+    {
+      "url": "https://www.royal.uk/edward-i-longshanks",
+      "title": "Edward I 'Longshanks' — The Royal Household",
+      "support": "Institutional context confirms Edward I's marriage to Eleanor of Castile and identifies their son Edward II; it supports the royal family context but does not itself enumerate Margaret."
+    },
+    {
+      "url": "https://www.oxforddnb.com/display/10.1093/ref:odnb/9780198614128.001.0001/odnb-9780198614128-e-8518?d=%2F10.1093%2Fref%3Aodnb%2F9780198614128.001.0001%2Fodnb-9780198614128-e-8518&p=emailAutpMKekrlxhk",
+      "title": "Edward II [Edward of Caernarfon] — Oxford Dictionary of National Biography",
+      "support": "Opened scholarly reference identifies Edward II as the youngest child of Edward I and Eleanor of Castile and discusses Edward I's surviving daughters in 1290, corroborating the family setting; the accessible extract does not itself name Margaret."
+    }
+  ],
+  "parent_links": [
+    {
+      "parent_id": "edward-i",
+      "url": "https://www.westminster-abbey.org/abbey-commemorations/royals/margaret-daughter-of-edward-i",
+      "support": "Westminster Abbey explicitly identifies Margaret as a daughter of Edward I and records her marriage and dates.",
+      "verified": true
+    },
+    {
+      "parent_id": "eleanor-of-castile",
+      "url": "https://www.westminster-abbey.org/abbey-commemorations/royals/margaret-daughter-of-edward-i",
+      "support": "Westminster Abbey explicitly identifies Margaret as a daughter of Edward I and his queen Eleanor of Castile.",
+      "verified": true
+    }
+  ],
+  "child_links": []
+}

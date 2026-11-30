@@ -1,0 +1,68 @@
+{
+  "id": "roger-mortimer-4th-earl-of-march",
+  "name": "Roger Mortimer, fourth Earl of March (1374–1398)",
+  "parent_ids": [
+    "edmund-mortimer-3rd-earl-of-march",
+    "philippa-countess-of-ulster"
+  ],
+  "birth": "11 April 1374",
+  "death": "1398",
+  "type": "relative",
+  "aliases": [
+    "Roger de Mortimer",
+    "Roger VI de Mortimer",
+    "Roger VII Mortimer",
+    "fourth Earl of March",
+    "sixth Earl of Ulster",
+    "seventh Earl of Ulster"
+  ],
+  "notes": "Roger Mortimer was born at Usk on 11 April 1374 and was the eldest son and second child of Edmund (III) Mortimer, third Earl of March, and Philippa of Clarence, daughter of Lionel of Antwerp and granddaughter of Edward III. He inherited the Mortimer estates and titles as a child and died in Ireland in 1398. The supplied roster provides no authorized spouse or child IDs; although opened sources name his wife Eleanor Holland and children, those relationships are omitted here rather than creating or asserting out-of-roster identities.",
+  "sources": [
+    "https://academic.oup.com/oxford-dictionary-of-national-biography/reference/63486/reference-article-abstract/581334393",
+    "https://biography.wales/article/s-MORT-ROG-1374",
+    "https://www.dib.ie/biography/mortimer-roger-a5998",
+    "https://en.wikisource.org/wiki/Dictionary_of_National_Biography,_1885-1900/Mortimer,_Roger_de_(1374-1398)"
+  ],
+  "children_status": "unknown",
+  "uncertainty": "The exact date of death is disputed in the opened sources: the Dictionary of Welsh Biography gives 15 August 1398, the older Dictionary of National Biography gives 15 August 1398 while noting 20 July in other cited accounts, and the Dictionary of Irish Biography gives 20 July 1398. The record therefore retains only 1398. The ordinal for his Ulster earldom also varies by source (sixth or seventh).",
+  "verified": true,
+  "coverage_note": "Identity, birth date, death year, and both supplied parent links are directly supported. No spouse or child link is recorded because the proposed person's spouse and child candidate arrays are empty and no new identities may be created.",
+  "evidence": [
+    {
+      "url": "https://academic.oup.com/oxford-dictionary-of-national-biography/reference/63486/reference-article-abstract/581334393",
+      "title": "Mortimer, Roger, fourth earl of March and sixth earl of Ulster (1374–1398), magnate and soldier",
+      "support": "The Oxford Dictionary of National Biography extract identifies Roger as 1374–1398, the eldest son and second child of Edmund (III) Mortimer, third Earl of March, and Philippa of Clarence, and states that he was born at Usk on 11 April 1374. It also records that by about 1388 he had married Eleanor Holland, which is not asserted here because no authorized spouse ID was supplied."
+    },
+    {
+      "url": "https://biography.wales/article/s-MORT-ROG-1374",
+      "title": "MORTIMER, ROGER de (1374–1398), sixth of that name, 4th earl of March and 4th earl of Ulster",
+      "support": "The Dictionary of Welsh Biography identifies Roger as born at Usk on 11 April 1374, son of Edmund de Mortimer and Philippa, daughter of Lionel Duke of Clarence; it records death in 1398 and says he fell at Kells on 15 August 1398. Its metadata also lists Edmund and Philippa as parents and names children Anne Mortimer and Edmund de Mortimer, which are not asserted because those child IDs were not supplied."
+    },
+    {
+      "url": "https://www.dib.ie/biography/mortimer-roger-a5998",
+      "title": "Mortimer, Roger",
+      "support": "The Dictionary of Irish Biography identifies Roger as 1374–98, fourth Earl of March and seventh Earl of Ulster, eldest son of Edmund, third Earl of March, and Philippa, daughter of Lionel, Duke of Clarence. It reports that he died of wounds sustained in an attack on 20 July 1398."
+    },
+    {
+      "url": "https://en.wikisource.org/wiki/Dictionary_of_National_Biography,_1885-1900/Mortimer,_Roger_de_(1374-1398)",
+      "title": "Dictionary of National Biography, 1885–1900: Mortimer, Roger de (1374–1398)",
+      "support": "The digitized Dictionary of National Biography identifies Roger as fourth Earl of March and Ulster (1374–1398), eldest son and second child of Edmund Mortimer, third Earl of March, and Philippa of Clarence, born at Usk on 11 April 1374. It records his death at Kells on 15 August 1398, while noting 20 July as the date in other cited accounts, and gives the historically sourced marriage to Eleanor Holland and children Edmund, Roger, Anne, and Eleanor; those relationships are omitted here because their candidate IDs are not authorized."
+    }
+  ],
+  "parent_links": [
+    {
+      "parent_id": "edmund-mortimer-3rd-earl-of-march",
+      "url": "https://academic.oup.com/oxford-dictionary-of-national-biography/reference/63486/reference-article-abstract/581334393",
+      "support": "The ODNB extract explicitly says Roger was the eldest son and second child of Edmund (III) Mortimer, third Earl of March.",
+      "verified": true
+    },
+    {
+      "parent_id": "philippa-countess-of-ulster",
+      "url": "https://academic.oup.com/oxford-dictionary-of-national-biography/reference/63486/reference-article-abstract/581334393",
+      "support": "The ODNB extract explicitly identifies Philippa of Clarence as Roger's mother and describes her as daughter of Lionel of Antwerp and granddaughter of Edward III.",
+      "verified": true
+    }
+  ],
+  "child_links": [],
+  "spouse_links": []
+}

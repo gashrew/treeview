@@ -1,0 +1,61 @@
+{
+  "id": "alphonso-earl-of-chester",
+  "name": "Alphonso, Earl of Chester, son of Edward I and Eleanor of Castile",
+  "birth": "24 November 1273",
+  "death": "19 August 1284",
+  "type": "relative",
+  "notes": "Alphonso (also Alfonso) was a son of Edward I of England and Eleanor of Castile. The opened biographical sources place his birth at Bayonne in Gascony and his death at Windsor Castle; he was buried at Westminster Abbey. He was styled Earl of Chester, although Unofficial Royalty notes that there is no evidence he was formally created earl. He died aged ten and left no recorded children. The dataset's parent links are limited to the two proposed existing IDs; no external parent records are added.",
+  "children_status": "unknown",
+  "uncertainty": "Identity and both proposed parent links are explicitly supported. The exact status of the Chester title is qualified: sources describe him as styled Earl of Chester, while one secondary source says formal creation is not evidenced. Spellings vary between Alphonso and Alfonso; the record uses the assigned Alphonso form.",
+  "father_name": "Edward I of England",
+  "mother_name": "Eleanor of Castile",
+  "coverage_note": "Reviewed the selected biographical coverage for identity, dates, parentage, title, death, burial, and the absence of reported issue in these accounts. This is not a complete lifetime offspring census; no included child IDs were proposed for this record.",
+  "research_path": "/home/ubuntu/kinwindow/data/research/extension-v2/alphonso-earl-of-chester.json",
+  "parent_ids": [
+    "edward-i",
+    "eleanor-of-castile"
+  ],
+  "aliases": [
+    "Alfonso of England",
+    "Alphonsus",
+    "Alphonse of England"
+  ],
+  "sources": [
+    "https://en.wikipedia.org/wiki/Alphonso,_Earl_of_Chester",
+    "https://www.unofficialroyalty.com/alfonso-of-england-earl-of-chester/",
+    "https://thehistoryjar.com/2013/04/21/alphonso-earl-of-chester/"
+  ],
+  "verified": true,
+  "evidence": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Alphonso,_Earl_of_Chester",
+      "title": "Alphonso, Earl of Chester",
+      "support": "The opened page identifies Alphonso/Alfonso as born 24 November 1273 at Bayonne and died 19 August 1284 at Windsor Castle; its infobox names Edward I as father and Eleanor of Castile as mother, and its prose calls him the ninth child of the couple and styles him Earl of Chester."
+    },
+    {
+      "url": "https://www.unofficialroyalty.com/alfonso-of-england-earl-of-chester/",
+      "title": "Alfonso of England, Earl of Chester",
+      "support": "The opened article states that Alfonso was born 24 November 1273 at Bayonne, was the third son and ninth child of Edward I and Eleanor of Castile, and died 19 August 1284 at Windsor Castle aged ten. It also reports burial at Westminster Abbey and qualifies that there is no evidence of a formal creation as Earl of Chester, despite his being styled Earl."
+    },
+    {
+      "url": "https://thehistoryjar.com/2013/04/21/alphonso-earl-of-chester/",
+      "title": "Alphonso, Earl of Chester",
+      "support": "The opened historical article independently identifies Alphonso as a son of Edward I and Eleanor of Castile, gives his birth as 24 November 1273 at Bayonne, and records his death on 19 August 1284 at Windsor Castle and burial at Westminster Abbey. This is a secondary reference and is used as corroboration rather than sole authority."
+    }
+  ],
+  "parent_links": [
+    {
+      "parent_id": "edward-i",
+      "url": "https://en.wikipedia.org/wiki/Alphonso,_Earl_of_Chester",
+      "support": "The opened biography explicitly names Edward I of England as Alphonso's father in the infobox and states in prose that Alphonso was a child of King Edward I.",
+      "verified": true
+    },
+    {
+      "parent_id": "eleanor-of-castile",
+      "url": "https://en.wikipedia.org/wiki/Alphonso,_Earl_of_Chester",
+      "support": "The opened biography explicitly names Eleanor of Castile as Alphonso's mother in the infobox and states in prose that Alphonso was a child of Edward I and his Castilian wife Eleanor.",
+      "verified": true
+    }
+  ],
+  "child_links": []
+}

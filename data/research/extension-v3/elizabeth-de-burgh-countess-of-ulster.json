@@ -1,0 +1,55 @@
+{
+  "id": "elizabeth-de-burgh-countess-of-ulster",
+  "name": "Elizabeth de Burgh, Countess of Ulster (1332–1363)",
+  "parent_ids": [],
+  "birth": "1332-07-06",
+  "death": "1363",
+  "type": "relative",
+  "aliases": [
+    "Elizabeth de Burgh",
+    "Elizabeth de Burgh, heiress of Ulster",
+    "4th Countess of Ulster"
+  ],
+  "notes": "Elizabeth de Burgh was the heiress and suo jure Countess of Ulster, born 6 July 1332 and died in Dublin in 1363. The opened Dictionary of Irish Biography identifies her as the only child of William de Burgh, earl of Ulster, and Maud, daughter of Henry, earl of Lancaster and Leicester; those parents are outside the supplied candidate roster, so no parent link is asserted here. She was married in the Tower of London to Lionel, Edward III's son, on 9 September 1342. The same source states that their only daughter, Philippa, was born in 1355. A second reference source corroborates the identity, marriage to Lionel of Antwerp, and daughter Philippa, but gives a conflicting exact death date; therefore only the year 1363 is retained.",
+  "sources": [
+    "https://www.dib.ie/biography/burgh-elizabeth-de-a1127",
+    "https://www.encyclopedia.com/women/encyclopedias-almanacs-transcripts-and-maps/elizabeth-de-burgh-1332-1363"
+  ],
+  "children_status": "unknown",
+  "uncertainty": "The exact day of death is disputed in the opened sources: the Dictionary of Irish Biography gives only 1363, while the Encyclopedia.com reference gives 25 April 1363. The marriage date is 9 September 1342 in the Dictionary of Irish Biography, whereas the Encyclopedia.com entry gives 1352; the former is preferred because it is the more detailed institutional biography. No supplied candidate parent IDs are supported for Elizabeth; the sources instead name William de Burgh and Maud.",
+  "verified": true,
+  "coverage_note": "Identity, birth date, death year, marriage to supplied spouse candidate Lionel of Antwerp, and daughter Philippa relationship are supported. No additional supplied-candidate parent relationship was established.",
+  "evidence": [
+    {
+      "url": "https://www.dib.ie/biography/burgh-elizabeth-de-a1127",
+      "title": "Dictionary of Irish Biography: Burgh, Elizabeth de",
+      "support": "The entry identifies Elizabeth de Burgh (1332–63) as heiress of Ulster, gives her birth as 6 July 1332, names William de Burgh and Maud as her parents, records that she married Lionel in the Tower of London on 9 September 1342, states that she died in Dublin in 1363, and says her only daughter Philippa was born on 16 August 1355."
+    },
+    {
+      "url": "https://www.encyclopedia.com/women/encyclopedias-almanacs-transcripts-and-maps/elizabeth-de-burgh-1332-1363",
+      "title": "Women in World History: Elizabeth de Burgh (1332–1363)",
+      "support": "The reference identifies Elizabeth de Burgh as Countess of Ulster, gives 1332–1363, records her marriage to Lionel of Antwerp, Duke of Clarence, and lists their child as Philippa Mortimer, Countess of Ulster and March; it gives a conflicting exact death date of 25 April 1363 and a conflicting marriage year of 1352."
+    }
+  ],
+  "parent_links": [],
+  "child_links": [
+    {
+      "child_id": "philippa-countess-of-ulster",
+      "url": "https://www.dib.ie/biography/burgh-elizabeth-de-a1127",
+      "support": "The Dictionary of Irish Biography explicitly states that Elizabeth's only daughter, Philippa, was born at Eltham on 16 August 1355.",
+      "verified": true
+    }
+  ],
+  "spouse_links": [
+    {
+      "spouse_id": "lionel-of-antwerp",
+      "url": "https://www.dib.ie/biography/burgh-elizabeth-de-a1127",
+      "support": "The Dictionary of Irish Biography records that Elizabeth was married in the Tower of London to Lionel, Edward III's son, on 9 September 1342.",
+      "verified": true,
+      "status": "married",
+      "start": "1342-09-09",
+      "end": "1363",
+      "notes": "The marriage ended with Elizabeth's death in 1363. Encyclopedia.com corroborates the marriage to Lionel of Antwerp but gives 1352 rather than 1342; the detailed institutional biography is preferred for the date."
+    }
+  ]
+}

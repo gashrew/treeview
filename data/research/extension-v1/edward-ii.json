@@ -1,0 +1,45 @@
+{
+  "id": "edward-ii",
+  "name": "Edward II of England",
+  "parent_ids": ["edward-i"],
+  "birth": "25 April 1284 (Caernarvon, Wales)",
+  "death": "September 1327 (Berkeley, Gloucestershire, England)",
+  "type": "monarch",
+  "aliases": [
+    "Edward of Caernarvon",
+    "Edward II, King of England"
+  ],
+  "notes": "English king, 1307-1327, of the House of Plantagenet. Mother: Eleanor of Castile; her record is not included in this selective extension. Britannica notes that the traditional account places his death in September 1327 and says he probably died by violence, while some later historians have suggested his death may have been staged; the death year remains 1327 in the cited references.",
+  "sources": [
+    "https://www.britannica.com/biography/Edward-II-king-of-England",
+    "https://kids.britannica.com/students/article/Edward-II/603617",
+    "https://www.scottish-places.info/people/famousfirst912.html",
+    "https://www.oxfordreference.com/display/10.1093/oi/authority.20110803100011948"
+  ],
+  "children_status": "unknown",
+  "uncertainty": "Birth and death are well-attested to the year; Britannica gives 25 April 1284 and September 1327. The precise circumstances of death are disputed, but this does not make the death year unknown.",
+  "mother_name": "Eleanor of Castile",
+  "evidence": [
+    {
+      "url": "https://www.britannica.com/biography/Edward-II-king-of-England",
+      "title": "Edward II | Encyclopaedia Britannica",
+      "support": "Identifies Edward II, also known as Edward of Caernarvon, as born 25 April 1284 and dead in September 1327; lists father Edward I, mother Eleanor of Castile, king of England 1307-1327, and House of Plantagenet."
+    },
+    {
+      "url": "https://kids.britannica.com/students/article/Edward-II/603617",
+      "title": "Edward II | Britannica Student Encyclopedia",
+      "support": "States that Edward II (1284-1327) was the son of Edward I, ruled England 1307-1327, was born 25 April 1284, and was almost certainly murdered in September 1327."
+    },
+    {
+      "url": "https://www.scottish-places.info/people/famousfirst912.html",
+      "title": "King Edward II | Gazetteer for Scotland",
+      "support": "University of Edinburgh-supported reference identifies King Edward II as 1284-1327, born at Caernarvon Castle, and the son of King Edward I and Eleanor of Castile."
+    },
+    {
+      "url": "https://www.oxfordreference.com/display/10.1093/oi/authority.20110803100011948",
+      "title": "Isabella of France | Oxford Reference",
+      "support": "Identifies Isabella of France as queen of England and consort of Edward II, independently corroborating Edward II's royal title and identity."
+    }
+  ],
+  "verified": true
+}

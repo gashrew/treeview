@@ -1,0 +1,48 @@
+{
+  "id": "joan-of-acre",
+  "name": "Joan of Acre",
+  "parent_ids": [
+    "edward-i"
+  ],
+  "birth": "spring 1272, Acre",
+  "death": "23 April 1307",
+  "type": "relative",
+  "aliases": [
+    "Joanna",
+    "Joan, Countess of Hertford and Gloucester",
+    "English princess"
+  ],
+  "notes": "English princess born at Acre while her parents were on crusade; later Countess of Hertford and Gloucester. Mother: Eleanor of Castile, verified; her record is not included in this selective extension. Death circumstances are uncertain, but the 23 April 1307 death date is supported.",
+  "sources": [
+    "https://www.westminster-abbey.org/abbey-commemorations/royals/joan-of-acre-daughter-of-edward-i",
+    "https://academic.oup.com/oxford-dictionary-of-national-biography/reference/63486/reference-article/580777379",
+    "https://www.westminster-abbey.org/abbey-commemorations/royals/edward-i-and-eleanor-of-castile",
+    "https://www.unofficialroyalty.com/joan-of-acre-countess-of-hertford-and-gloucester/"
+  ],
+  "children_status": "unknown",
+  "uncertainty": "The exact birth day is not established in the opened sources; death date is supported. Cause of death is unclear.",
+  "mother_name": "Eleanor of Castile",
+  "evidence": [
+    {
+      "url": "https://www.westminster-abbey.org/abbey-commemorations/royals/joan-of-acre-daughter-of-edward-i",
+      "title": "Joan of Acre, daughter of Edward I",
+      "support": "Westminster Abbey identifies Joan as a daughter of Edward I and Queen Eleanor of Castile, born at Acre in spring 1272, and records her death on 23 April 1307."
+    },
+    {
+      "url": "https://academic.oup.com/oxford-dictionary-of-national-biography/reference/63486/reference-article/580777379",
+      "title": "Joan [Joan of Acre], countess of Hertford and Gloucester: (1272–1307), princess",
+      "support": "Oxford DNB identifies Joan of Acre as a princess and the second surviving daughter of Edward I and Eleanor of Castile, born at Acre early in 1272; the title gives her lifespan as 1272–1307."
+    },
+    {
+      "url": "https://www.westminster-abbey.org/abbey-commemorations/royals/edward-i-and-eleanor-of-castile",
+      "title": "Edward I and Eleanor of Castile",
+      "support": "Westminster Abbey names Joan among the children of Edward I and Eleanor and separately links Joan of Acre to the couple and her 1290 marriage."
+    },
+    {
+      "url": "https://www.unofficialroyalty.com/joan-of-acre-countess-of-hertford-and-gloucester/",
+      "title": "Joan of Acre, Countess of Hertford and Gloucester",
+      "support": "The reference uses the alternate form Joanna, identifies her as Countess of Hertford and Gloucester, and records April 1272 birth and 23 April 1307 death."
+    }
+  ],
+  "verified": true
+}

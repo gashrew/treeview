@@ -1,0 +1,51 @@
+{
+  "id": "katherine-of-england",
+  "name": "Katherine of England, daughter of Henry III and Eleanor of Provence, born 1253",
+  "birth": "25 November 1253",
+  "death": "3 May 1257",
+  "type": "relative",
+  "notes": "Katherine was a young English princess, daughter of Henry III of England and Eleanor of Provence. Westminster Abbey records that she was born at Westminster Palace on 25 November 1253 and died at Windsor Castle on 3 May 1257; it also records that her parents erected a tomb for her at the Abbey. The scholarly Antiquaries Journal article identifies her as an English princess and discusses the tomb monument commissioned by her father, Henry III. No external parent records are needed because both proposed parents are included in the dataset.",
+  "children_status": "unknown",
+  "uncertainty": "Identity and both proposed parent links are well supported. Her short life and tomb are documented, but this record does not attempt a complete lifetime offspring assessment; no proposed children were supplied for this sibling record.",
+  "father_name": "Henry III of England",
+  "mother_name": "Eleanor of Provence",
+  "coverage_note": "Reviewed identity, exact birth and death dates, burial/tomb context, and both proposed parent links. The plan supplied no existing child IDs, so no child links were reviewed; absence of child links is not a claim about complete historical offspring coverage.",
+  "research_path": "/home/ubuntu/kinwindow/data/research/extension-v2/katherine-of-england.json",
+  "parent_ids": [
+    "henry-iii",
+    "eleanor-of-provence"
+  ],
+  "aliases": [],
+  "sources": [
+    "https://www.westminster-abbey.org/abbey-commemorations/royals/katherine-daughter-of-henry-iii",
+    "https://www.cambridge.org/core/journals/antiquaries-journal/article/tomb-monument-of-katherine-daughter-of-henry-iii-and-eleanor-of-provence-12537/99A8452AF0B32246C612A306C23DA533"
+  ],
+  "verified": true,
+  "evidence": [
+    {
+      "url": "https://www.westminster-abbey.org/abbey-commemorations/royals/katherine-daughter-of-henry-iii",
+      "title": "Katherine Daughter of Henry III",
+      "support": "Westminster Abbey explicitly identifies Princess Katherine as the daughter of King Henry III and Eleanor of Provence, and gives her birth at Westminster Palace on 25 November 1253 and death at Windsor Castle on 3 May 1257. It also records that her parents erected a tomb for her in the Abbey."
+    },
+    {
+      "url": "https://www.cambridge.org/core/journals/antiquaries-journal/article/tomb-monument-of-katherine-daughter-of-henry-iii-and-eleanor-of-provence-12537/99A8452AF0B32246C612A306C23DA533",
+      "title": "The Tomb Monument of Katherine, Daughter of Henry III and Eleanor of Provence (1253–7)",
+      "support": "The Society of Antiquaries of London’s Antiquaries Journal article identifies Katherine as an English princess of the mid-thirteenth century, describes her as dead by age three and a half, and discusses the tomb monument commissioned by her father Henry III. The article title explicitly identifies her as the daughter of Henry III and Eleanor of Provence."
+    }
+  ],
+  "parent_links": [
+    {
+      "parent_id": "henry-iii",
+      "url": "https://www.westminster-abbey.org/abbey-commemorations/royals/katherine-daughter-of-henry-iii",
+      "support": "Westminster Abbey explicitly states that Princess Katherine was the daughter of King Henry III; this verifies the proposed parent link to the included record henry-iii.",
+      "verified": true
+    },
+    {
+      "parent_id": "eleanor-of-provence",
+      "url": "https://www.westminster-abbey.org/abbey-commemorations/royals/katherine-daughter-of-henry-iii",
+      "support": "Westminster Abbey explicitly states that Princess Katherine was the daughter of Eleanor of Provence; this verifies the proposed parent link to the included record eleanor-of-provence.",
+      "verified": true
+    }
+  ],
+  "child_links": []
+}

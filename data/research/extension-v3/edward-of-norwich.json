@@ -1,0 +1,65 @@
+{
+  "id": "edward-of-norwich",
+  "name": "Edward of Norwich, second Duke of York",
+  "parent_ids": [
+    "edmund-of-langley",
+    "isabella-of-castile-duchess-of-york"
+  ],
+  "birth": "c. 1373",
+  "death": "1415-10-25",
+  "type": "relative",
+  "aliases": [
+    "Edward of Langley",
+    "Edward of York",
+    "Edward Plantagenet"
+  ],
+  "notes": "Edward (also styled Edward of Langley or Edward of York) was the eldest son of Edmund of Langley and Isabella of Castile and became the second Duke of York. Oxford DNB explains that ‘Edward of Norwich’ probably arose from a misreading of d'everwick (‘of York’), while the exact birth year is disputed between c. 1373 and c. 1375; c. 1373 is retained here. He was killed at Agincourt on 25 October 1415. Britannica says he died childless, but children_status remains unknown as required and no child assertion is added because no supplied child IDs are supported for this record. Westminster Abbey records his marriage to Philippa Mohun; she is not one of the supplied spouse candidates, so no spouse_link is asserted. No other spouse or child is added.",
+  "sources": [
+    "https://www.oxforddnb.com/display/10.1093/ref:odnb/9780198614128.001.0001/odnb-9780198614128-e-22356?p=emailAY5EW9EGG6xJU&d=/10.1093/ref:odnb/9780198614128.001.0001/odnb-9780198614128-e-22356",
+    "https://www.britannica.com/biography/Edward-of-Norwich-2nd-duke-of-York",
+    "https://www.westminster-abbey.org/abbey-commemorations/commemorations/philippa-mohun-duchess-of-york",
+    "https://www.persee.fr/doc/bamed_0240-8805_2016_num_88_1_1139"
+  ],
+  "children_status": "unknown",
+  "uncertainty": "Oxford DNB gives c. 1373 as the preferred birth date but notes evidence for c. 1375; it also says the ‘Edward of Norwich’ designation probably reflects a misreading of ‘of York’. The birthplace is uncertain (probably Langley, Hertfordshire; Britannica gives Norwich? as a possibility).",
+  "verified": true,
+  "coverage_note": "Identity, supplied-parent relationships, approximate birth, and death are documented. Marriage context is documented but Philippa Mohun is outside the supplied spouse-ID roster; no spouse link is therefore asserted. No supplied child candidate is supported, and no child link is asserted.",
+  "evidence": [
+    {
+      "url": "https://www.oxforddnb.com/display/10.1093/ref:odnb/9780198614128.001.0001/odnb-9780198614128-e-22356?p=emailAY5EW9EGG6xJU&d=/10.1093/ref:odnb/9780198614128.001.0001/odnb-9780198614128-e-22356",
+      "title": "Edward [Edward of Langley, Edward of York], second duke of York: (c. 1373–1415), magnate",
+      "support": "The Oxford Dictionary of National Biography identifies Edward as the second Duke of York, c. 1373–1415, eldest son of Edmund (fifth son of Edward III) and Isabel/Isabella of Castile. It says he was probably born at Langley, notes that an inquisition suggests c. 1375 while most authorities prefer c. 1373, and explains that ‘Edward of Norwich’ probably resulted from a misreading of ‘d'everwick’ (‘of York’)."
+    },
+    {
+      "url": "https://www.britannica.com/biography/Edward-of-Norwich-2nd-duke-of-York",
+      "title": "Edward of Norwich, 2nd duke of York",
+      "support": "Encyclopaedia Britannica gives the birth as c. 1373 and the death as 25 October 1415 at Agincourt. Its biography identifies him as son of the first Duke of York, describes his career, states that he was killed at the Battle of Agincourt, and says he died childless."
+    },
+    {
+      "url": "https://www.westminster-abbey.org/abbey-commemorations/commemorations/philippa-mohun-duchess-of-york",
+      "title": "Philippa Mohun, Duchess of York",
+      "support": "The Westminster Abbey institutional commemoration says Philippa Mohun married thirdly Edward, 2nd Duke of York, and that after Edward was killed at Agincourt she received a life grant previously held by him. This supports the marriage context, but Philippa is not a supplied spouse candidate and is not asserted as a spouse link."
+    },
+    {
+      "url": "https://www.persee.fr/doc/bamed_0240-8805_2016_num_88_1_1139",
+      "title": "Huntsmen at Agincourt: Edward, 2nd duke of York, and the Master of Game",
+      "support": "This 2016 scholarly article by Leo Carruthers, published in Études Médiévales Anglaises, identifies Edward Plantagenet as the 2nd Duke of York, explains his close royal-family relationship through Edmund of Langley and John of Gaunt, and records that he lost his life at Agincourt on 25 October 1415."
+    }
+  ],
+  "parent_links": [
+    {
+      "parent_id": "edmund-of-langley",
+      "url": "https://www.oxforddnb.com/display/10.1093/ref:odnb/9780198614128.001.0001/odnb-9780198614128-e-22356?p=emailAY5EW9EGG6xJU&d=/10.1093/ref:odnb/9780198614128.001.0001/odnb-9780198614128-e-22356",
+      "support": "Oxford DNB explicitly identifies Edward as the eldest son of Edmund (1341–1402), the fifth son of Edward III.",
+      "verified": true
+    },
+    {
+      "parent_id": "isabella-of-castile-duchess-of-york",
+      "url": "https://www.oxforddnb.com/display/10.1093/ref:odnb/9780198614128.001.0001/odnb-9780198614128-e-22356?p=emailAY5EW9EGG6xJU&d=/10.1093/ref:odnb/9780198614128.001.0001/odnb-9780198614128-e-22356",
+      "support": "Oxford DNB explicitly identifies Edward as the eldest son of Isabel (Isabella) of Castile (1355–1392).",
+      "verified": true
+    }
+  ],
+  "child_links": [],
+  "spouse_links": []
+}

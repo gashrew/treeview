@@ -1,0 +1,66 @@
+{
+  "id": "richard-of-conisburgh",
+  "name": "Richard of Conisburgh, Earl of Cambridge",
+  "parent_ids": [
+    "edmund-of-langley",
+    "isabella-of-castile-duchess-of-york"
+  ],
+  "birth": "1385",
+  "death": "5 August 1415",
+  "type": "relative",
+  "aliases": [
+    "Richard of Conisbrough",
+    "Richard of Conisburgh",
+    "Richard, Earl of Cambridge",
+    "Richard of Conisbrough, 3rd Earl of Cambridge"
+  ],
+  "notes": "Richard was the recorded and legally recognized second son of Edmund of Langley, first Duke of York, and his first wife Isabella (Isabel) of Castile. The Oxford DNB extract places his birth at Conisbrough Castle in 1385 and says he was baptized about 20 July; the exact birth day is therefore not asserted here. He was executed in 1415 after involvement in the Southampton Plot. A paternity tradition alleges that Isabella had an illicit liaison with John Holland, Earl of Huntingdon, but the Oxford DNB says this suggestion relies on one late source. The opened specialist discussion likewise treats the allegation as speculation rather than proof and notes that Edmund did not repudiate Richard; Richard is therefore represented here under the recorded/legal Langley lineage, with biological paternity unresolved. No spouse or child link is asserted because no supplied spouse or child candidate was available for verification in this record.",
+  "sources": [
+    "https://academic.oup.com/oxford-dictionary-of-national-biography/reference/63486/reference-article-abstract/581909122?login=false",
+    "https://www.oxforddnb.com/display/10.1093/ref:odnb/9780198614128.001.0001/odnb-9780198614128-e-23502",
+    "https://www.conisbroughcastle.org.uk/about-richard-of-conisbrough-the-3rd-earl-of-cambridge/",
+    "https://murreyandblue.wordpress.com/2024/11/21/was-richard-of-conisbrough-earl-of-cambridge-illegitimate/"
+  ],
+  "children_status": "unknown",
+  "uncertainty": "The exact birth date is not secure; 1385 is the DNB date and about 20 July is the baptism date reported in its extract. Biological paternity has been questioned in a late tradition linking Isabella to John Holland, but the evidence is insufficient to displace Edmund of Langley as Richard's recorded/legal father.",
+  "verified": true,
+  "coverage_note": "Identity, 1385 birth year, 1415 death, and the two supplied parent links are covered. No supplied spouse or child IDs were available to verify, so those fields remain unasserted.",
+  "evidence": [
+    {
+      "url": "https://academic.oup.com/oxford-dictionary-of-national-biography/reference/63486/reference-article-abstract/581909122?login=false",
+      "title": "Richard [Richard of Conisbrough], earl of Cambridge: (1385–1415), magnate — Oxford Dictionary of National Biography extract",
+      "support": "The extract explicitly calls Richard the second son of Edmund of Langley and his first wife Isabel/Isabella of Castile, gives the life dates 1385–1415, places his birth at Conisbrough Castle, and says he was baptized about 20 July 1385. It also states that the suggestion of an illicit liaison with John Holland is reliant on one late source."
+    },
+    {
+      "url": "https://www.oxforddnb.com/display/10.1093/ref:odnb/9780198614128.001.0001/odnb-9780198614128-e-23502",
+      "title": "Richard [Richard of Conisbrough], earl of Cambridge (1385–1415), magnate — Oxford DNB",
+      "support": "The opened Oxford DNB page identifies the subject as Richard of Conisbrough, earl of Cambridge, with the life dates 1385–1415, and attributes the entry to G. L. Harriss."
+    },
+    {
+      "url": "https://www.conisbroughcastle.org.uk/about-richard-of-conisbrough-the-3rd-earl-of-cambridge/",
+      "title": "About Richard of Conisbrough: The 3rd Earl of Cambridge — Conisbrough Castle",
+      "support": "The biography states that Richard was born in 1385 and died in 1415, and that he was beheaded on 5 August 1415 after the Southampton Plot. Its section on the legitimacy story reports the tradition that he was said to result from an affair between Isabella of Castile and John Holland, while presenting the surrounding claims as rumor and speculation."
+    },
+    {
+      "url": "https://murreyandblue.wordpress.com/2024/11/21/was-richard-of-conisbrough-earl-of-cambridge-illegitimate/",
+      "title": "Was Richard of Conisbrough, Earl of Cambridge, Illegitimate? — Murrey and Blue",
+      "support": "This specialist discussion says the paternity case rests on a tradition associated with Shirley and an interpretation of Chaucer, argues that an alleged affair would not itself prove non-paternity, and concludes that Richard was unquestionably Edmund of Langley’s son in English law because Edmund did not repudiate him. It also cautions that the DNA evidence cannot identify where a later false-paternity event occurred."
+    }
+  ],
+  "parent_links": [
+    {
+      "parent_id": "edmund-of-langley",
+      "url": "https://academic.oup.com/oxford-dictionary-of-national-biography/reference/63486/reference-article-abstract/581909122?login=false",
+      "support": "The Oxford DNB extract explicitly identifies Richard as the second son in the family of Edmund of Langley, first Duke of York.",
+      "verified": true
+    },
+    {
+      "parent_id": "isabella-of-castile-duchess-of-york",
+      "url": "https://academic.oup.com/oxford-dictionary-of-national-biography/reference/63486/reference-article-abstract/581909122?login=false",
+      "support": "The Oxford DNB extract explicitly identifies Richard as the son of Edmund of Langley and his first wife Isabel/Isabella of Castile.",
+      "verified": true
+    }
+  ],
+  "child_links": [],
+  "spouse_links": []
+}

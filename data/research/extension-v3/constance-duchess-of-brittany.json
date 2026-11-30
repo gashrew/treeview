@@ -1,0 +1,67 @@
+{
+  "id": "constance-duchess-of-brittany",
+  "name": "Constance, Duchess of Brittany",
+  "parent_ids": [],
+  "birth": "c. 1161",
+  "death": "1201-09-05",
+  "type": "relative",
+  "aliases": [
+    "Constance of Brittany",
+    "Constance, Duchess of Brittany",
+    "Constance, Countess of Richmond"
+  ],
+  "notes": "Constance was Duchess of Brittany and Countess of Richmond, and is securely identified as the daughter and heir of Conan IV, Duke of Brittany, and Margaret of Huntingdon. Those parents are retained only in notes because they are not supplied candidate IDs. She married Geoffrey Plantagenet (Geoffrey II of Brittany) in 1181. Britannica records that the couple had a daughter, Eleanor, and a posthumous son, Arthur I; a specialist historical account also reports another daughter, Matilda, who is outside the supplied candidate set and is therefore omitted from child_links. The supplied lead describing her only as Geoffrey's wife and Arthur's mother is supported, but it omits Eleanor and the reported additional child. Constance later had other marriages and children, which are outside this record's permitted spouse and child IDs.",
+  "sources": [
+    "https://www.oxforddnb.com/display/10.1093/ref:odnb/9780198614128.001.0001/odnb-9780198614128-e-46701",
+    "https://www.britannica.com/biography/Geoffrey-IV-duke-of-Brittany",
+    "https://www.monstrousregimentofwomen.com/2023/09/constance-duchess-of-brittany-and.html"
+  ],
+  "children_status": "unknown",
+  "uncertainty": "The Oxford DNB gives c. 1161–1201; the specialist account gives 5 September 1201 and notes that some sources give 12 June 1161. Geoffrey's death is variously dated 19 or 27 August 1186 in the opened sources. The exact birth dates of Eleanor and Arthur are not established here; Arthur was posthumous. The specialist account reports a daughter Matilda, but she is not a permitted candidate ID.",
+  "verified": true,
+  "coverage_note": "Identity, approximate birth, death, parentage context, marriage to the supplied Geoffrey ID, and supplied-child links to Arthur and Eleanor are covered. No unsupported parent IDs or unpermitted spouse/child IDs were added.",
+  "evidence": [
+    {
+      "url": "https://www.oxforddnb.com/display/10.1093/ref:odnb/9780198614128.001.0001/odnb-9780198614128-e-46701",
+      "title": "Constance, duchess of Brittany (c. 1161–1201), Oxford Dictionary of National Biography",
+      "support": "The opened Oxford DNB entry identifies Constance, Duchess of Brittany, with the date range c. 1161–1201. Its accessible summary identifies her as the only daughter and sole heir of Conan IV, Duke of Brittany, and Margaret, and records her betrothal to Geoffrey, Henry II's son."
+    },
+    {
+      "url": "https://www.britannica.com/biography/Geoffrey-IV-duke-of-Brittany",
+      "title": "Geoffrey IV, Encyclopaedia Britannica",
+      "support": "Britannica states that Geoffrey was betrothed to Constance, daughter and heir of Conan IV, in 1166; that Geoffrey and Constance married in 1181; and that Geoffrey died in 1186 leaving a daughter, Eleanor, and a posthumous son, Arthur I."
+    },
+    {
+      "url": "https://www.monstrousregimentofwomen.com/2023/09/constance-duchess-of-brittany-and.html",
+      "title": "Constance, duchess of Brittany and countess of Richmond: 'comitis Conani filia'",
+      "support": "The opened specialist historical account dates Constance's birth approximately to 1161 and her death to 5 September 1201, identifies her as Conan IV's daughter, describes her 1181 marriage to Geoffrey, and says she was mother of Eleanor, Matilda, and the posthumous Arthur. It also describes the later captivity of Eleanor and Arthur's disappearance, while noting date and source variation."
+    }
+  ],
+  "parent_links": [],
+  "child_links": [
+    {
+      "child_id": "arthur-i-of-brittany",
+      "url": "https://www.britannica.com/biography/Geoffrey-IV-duke-of-Brittany",
+      "support": "Britannica says Geoffrey and Constance left a posthumous son, Arthur I, explicitly supporting Constance as Arthur's mother.",
+      "verified": true
+    },
+    {
+      "child_id": "eleanor-fair-maid-of-brittany",
+      "url": "https://www.britannica.com/biography/Geoffrey-IV-duke-of-Brittany",
+      "support": "Britannica says Geoffrey and Constance left a daughter, Eleanor, explicitly supporting Constance as Eleanor's mother.",
+      "verified": true
+    }
+  ],
+  "spouse_links": [
+    {
+      "spouse_id": "geoffrey-of-brittany",
+      "url": "https://www.britannica.com/biography/Geoffrey-IV-duke-of-Brittany",
+      "support": "Britannica states that Geoffrey and Constance were married in 1181 and identifies Geoffrey as the Duke of Brittany and son of Henry II and Eleanor of Aquitaine.",
+      "verified": true,
+      "status": "married",
+      "start": "1181",
+      "end": "1186",
+      "notes": "The marriage ended with Geoffrey's death in 1186; the opened sources disagree on the exact August date (19 versus 27 August)."
+    }
+  ]
+}

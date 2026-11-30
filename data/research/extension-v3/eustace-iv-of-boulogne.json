@@ -1,0 +1,59 @@
+{
+  "id": "eustace-iv-of-boulogne",
+  "name": "Eustace IV, Count of Boulogne",
+  "parent_ids": [
+    "stephen",
+    "matilda-of-boulogne"
+  ],
+  "birth": "c. 1129",
+  "death": "August 17?, 1153",
+  "type": "relative",
+  "aliases": [
+    "Eustace IV",
+    "Eustache",
+    "Eustace of Blois"
+  ],
+  "notes": "Eustace IV was the eldest surviving son of King Stephen of England and Matilda of Boulogne, and became Count of Boulogne from 1150. The opened sources identify his marriage to Constance of France in 1140, but Constance is not one of the supplied spouse IDs, so no spouse link is added. Columbia University states that Eustace and Constance had no children; this does not establish that he had no children by any other relationship, so children remain unknown. His death date is retained with Britannica's uncertainty marker; another opened account gives 17 August 1153.",
+  "sources": [
+    "https://www.britannica.com/biography/Eustace-IV",
+    "https://epistolae.ctl.columbia.edu/woman/3.html",
+    "https://www.unofficialroyalty.com/eustace-iv-count-of-boulogne/"
+  ],
+  "children_status": "unknown",
+  "uncertainty": "Birth is reported approximately as c. 1129. Britannica gives the death as August 17?, 1153, while the specialist account gives 17 August 1153; the exact day is therefore not treated as fully secure. The sources establish no children with Constance of France, but do not warrant a universal childless assertion.",
+  "verified": true,
+  "coverage_note": "Identity, the two supplied parents, title, approximate birth, death, and documented marriage context were checked. No additional identities or unsupported spouse/child links were created.",
+  "evidence": [
+    {
+      "url": "https://www.britannica.com/biography/Eustace-IV",
+      "title": "Eustace IV — Encyclopaedia Britannica",
+      "support": "Britannica identifies Eustace IV as the Count of Boulogne from 1150 and the eldest son of King Stephen of England and his wife Matilda, daughter and heiress of the previous count of Boulogne. It records his marriage to Constance, sister of Louis VII, in 1140, and gives his death as August 17?, 1153, near Bury St. Edmunds."
+    },
+    {
+      "url": "https://epistolae.ctl.columbia.edu/woman/3.html",
+      "title": "Constance of France, countess of Toulouse — Epistolae, Columbia University",
+      "support": "The Columbia University biography says Constance was married first to Eustace, count of Boulogne, son of King Stephen of England; it says he died before succeeding to the throne and that she remarried a year after his death in 1153."
+    },
+    {
+      "url": "https://www.unofficialroyalty.com/eustace-iv-count-of-boulogne/",
+      "title": "Eustace (of Blois) IV, Count of Boulogne — Unofficial Royalty",
+      "support": "This specialist account gives Eustace's birth as circa 1129, identifies him as the eldest surviving son of Stephen I and Matilda I, records his succession as Count of Boulogne after Matilda's death, states that he married Constance of France in 1140 and had no children with her, and dates his death to 17 August 1153 while noting uncertainty in contemporary explanations of the cause."
+    }
+  ],
+  "parent_links": [
+    {
+      "parent_id": "stephen",
+      "url": "https://www.britannica.com/biography/Eustace-IV",
+      "support": "Britannica explicitly calls Eustace IV the eldest son of King Stephen of England.",
+      "verified": true
+    },
+    {
+      "parent_id": "matilda-of-boulogne",
+      "url": "https://www.britannica.com/biography/Eustace-IV",
+      "support": "Britannica explicitly identifies Eustace's mother as Matilda, wife of King Stephen and daughter and heiress of the previous count of Boulogne; this is Matilda of Boulogne in the supplied roster.",
+      "verified": true
+    }
+  ],
+  "child_links": [],
+  "spouse_links": []
+}

@@ -1,0 +1,72 @@
+{
+  "id": "thomas-of-woodstock",
+  "name": "Thomas of Woodstock, Duke of Gloucester",
+  "birth": "7 January 1355",
+  "death": "probably 8 September 1397",
+  "type": "relative",
+  "notes": "Thomas of Woodstock was the seventh and youngest son of Edward III and Philippa of Hainault. Westminster Abbey states that he was born at Woodstock on 7 January 1355 and was later created Duke of Gloucester; its account says he was probably smothered at Calais on the night of 8 September 1397. He is distinct from Edmund of Langley, another son of Edward III and Philippa, and from Thomas of Woodstock's later namesakes. Westminster also mentions his wife Eleanor de Bohun and children, but this record adds no child links because none were proposed in the batch. Parents named in this record are the included dataset identities Edward III (edward-iii) and Philippa of Hainault (philippa-of-hainault).",
+  "children_status": "unknown",
+  "uncertainty": "Identity and both proposed parent links are directly supported. The exact death date has some variation: Westminster Abbey says probably the night of 8 September 1397, while Britannica gives probably September 1397 and Oxford DNB gives 1355–1397 without a day. Birth is consistently given as 7 January 1355 by Westminster Abbey and Britannica; the older Dictionary of National Biography phrases the year as 1354–5.",
+  "father_name": "Edward III of England",
+  "mother_name": "Philippa of Hainault",
+  "coverage_note": "No existing child IDs were proposed for this sibling record, so no child links were assessed. Westminster Abbey mentions children of Thomas and Eleanor de Bohun, but this is not a complete lifetime offspring census and no offspring are recorded here.",
+  "research_path": "/home/ubuntu/kinwindow/data/research/extension-v2/thomas-of-woodstock.json",
+  "parent_ids": [
+    "edward-iii",
+    "philippa-of-hainault"
+  ],
+  "aliases": [
+    "Thomas of Woodstock",
+    "Thomas Plantagenet"
+  ],
+  "sources": [
+    "https://www.westminster-abbey.org/abbey-commemorations/royals/thomas-of-woodstock-duke-of-gloucester",
+    "https://www.westminster-abbey.org/abbey-commemorations/royals/edward-iii-and-philippa-of-hainault",
+    "https://www.britannica.com/biography/Thomas-of-Woodstock-Duke-of-Gloucester",
+    "https://www.oxforddnb.com/view/10.1093/ref:odnb/9780198614128.001.0001/odnb-9780198614128-e-27197",
+    "https://en.wikisource.org/wiki/Dictionary_of_National_Biography,_1885-1900/Thomas_of_Woodstock"
+  ],
+  "verified": true,
+  "evidence": [
+    {
+      "url": "https://www.westminster-abbey.org/abbey-commemorations/royals/thomas-of-woodstock-duke-of-gloucester",
+      "title": "Thomas of Woodstock, Duke of Gloucester — Westminster Abbey",
+      "support": "The opened Westminster Abbey biography states that Thomas was born on 7 January 1355 at Woodstock, was the seventh son of King Edward III and Queen Philippa of Hainault, and was created Duke of Gloucester. It says he was probably smothered at Calais on the night of 8 September 1397."
+    },
+    {
+      "url": "https://www.westminster-abbey.org/abbey-commemorations/royals/edward-iii-and-philippa-of-hainault",
+      "title": "Edward III and Philippa of Hainault — Westminster Abbey",
+      "support": "The opened Westminster Abbey account identifies Edward III and Philippa as married, says they had seven sons and five daughters, and explicitly lists Thomas of Woodstock among Edward's children as Duke of Gloucester. This supports both proposed parent links."
+    },
+    {
+      "url": "https://www.britannica.com/biography/Thomas-of-Woodstock-Duke-of-Gloucester",
+      "title": "Thomas of Woodstock, duke of Gloucester — Encyclopaedia Britannica",
+      "support": "The opened Britannica article identifies Thomas of Woodstock, duke of Gloucester, as born 7 January 1355 at Woodstock and probably dying in September 1397; it describes him as the seventh son of King Edward III and a leading political figure under Richard II."
+    },
+    {
+      "url": "https://www.oxforddnb.com/view/10.1093/ref:odnb/9780198614128.001.0001/odnb-9780198614128-e-27197",
+      "title": "Thomas [Thomas of Woodstock], duke of Gloucester — Oxford Dictionary of National Biography",
+      "support": "The opened Oxford DNB entry is headed Thomas of Woodstock, duke of Gloucester (1355–1397), with article sections covering his early life, marriage, political career, and death. The accessible landing page supports the identity and year chronology, though the substantive article is access-controlled."
+    },
+    {
+      "url": "https://en.wikisource.org/wiki/Dictionary_of_National_Biography,_1885-1900/Thomas_of_Woodstock",
+      "title": "Thomas of Woodstock — Dictionary of National Biography, 1885–1900",
+      "support": "The opened historical DNB text describes Thomas of Woodstock, Earl of Buckingham and Duke of Gloucester (1355–1397), as the seventh and youngest son of Edward III and Philippa of Hainault, born at Woodstock on 7 January 1354–5. It provides an independent scholarly-era confirmation of identity and parentage, with an older year notation."
+    }
+  ],
+  "parent_links": [
+    {
+      "parent_id": "edward-iii",
+      "url": "https://www.westminster-abbey.org/abbey-commemorations/royals/thomas-of-woodstock-duke-of-gloucester",
+      "support": "Westminster Abbey explicitly states that Thomas was the seventh son of King Edward III.",
+      "verified": true
+    },
+    {
+      "parent_id": "philippa-of-hainault",
+      "url": "https://www.westminster-abbey.org/abbey-commemorations/royals/thomas-of-woodstock-duke-of-gloucester",
+      "support": "The same Westminster Abbey biography explicitly states that Thomas was the seventh son of Edward III and his queen Philippa of Hainault.",
+      "verified": true
+    }
+  ],
+  "child_links": []
+}

@@ -1,0 +1,7 @@
+# Third family-data batch
+
+Backfill four underdeveloped branches already represented in the accepted 75-person dataset: Adela of Normandy and the Blois family; Geoffrey of Brittany and Constance's children; Lionel of Antwerp and the Ulster–Mortimer descendants; Edmund of Langley and his York children. Research seventeen proposed additions individually and omit any unsupported assertion. This is selected coverage over a few further generations, not a complete genealogy.
+
+Preserve `seed-v3-75.csv` exactly, and preserve all earlier identity/date/alias/type/uncertainty fields. Existing records may gain only evidenced parent links, citations, additive coverage notes and derived child status. Use the viewer's existing optional `spouse_ids` and JSON `spouse_details` extra columns for sourced marriages; parenthood alone never creates marriage. Keep the original eleven canonical fields in their existing order before these optional fields. The new batch must remain deterministically reproducible without network calls.
+
+Keep the separately sourced 77-person Joan marriage example as its own historical dataset, now based on the preserved 75-person snapshot rather than a mutable master. Its bytes and earlier tests must remain meaningful. Historical graph/router tests that assert exact 75-person coverage should use the immutable snapshot, while new batch tests exercise the expanded live master. Do not alter the accepted map rendering, original application, or publication/automation settings.

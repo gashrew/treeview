@@ -1,0 +1,66 @@
+{
+  "id": "theobald-ii-of-champagne",
+  "name": "Theobald II of Champagne (Theobald IV of Blois)",
+  "parent_ids": [
+    "adela-of-normandy",
+    "stephen-count-of-blois"
+  ],
+  "birth": "c. 1090–1095",
+  "death": "c. 10 January 1152",
+  "type": "relative",
+  "aliases": [
+    "Theobald IV of Blois",
+    "Theobald the Great",
+    "Thibaud le Grand",
+    "Thibaut II of Champagne"
+  ],
+  "notes": "Theobald was the same person who held Blois and Chartres as Theobald IV from 1102 and Champagne as Theobald II from 1125. The opened biographical source explicitly identifies him as the son of Stephen II of Blois and Adela of Normandy. Britannica independently gives his approximate birth and death and confirms the dual numbering and title sequence. A specialist MedLands account places his son Henry I in the Blois-Champagne succession and records Mathilde as Theobald IV's wife, but that spouse is not added because no eligible spouse ID was supplied. Children are not asserted because no eligible child IDs were supplied in the research roster.",
+  "sources": [
+    "https://www.britannica.com/biography/Theobald-IV",
+    "https://en.wikipedia.org/wiki/Theobald_II_of_Champagne",
+    "https://fmg.ac/Projects/MedLands/CHAMPAGNE%20NOBILITY.htm",
+    "https://www.encyclopedia.com/women/encyclopedias-almanacs-transcripts-and-maps/adele-champagne-1145-1206"
+  ],
+  "children_status": "unknown",
+  "uncertainty": "Britannica gives c. 1090–1095 for birth and c. 10 January 1152 for death, while the opened biographical page gives 1090 and 10 January 1152; the record retains an approximate birth range and approximate death date rather than treating either precision as certain.",
+  "verified": true,
+  "coverage_note": "Identity, title equivalence, approximate dates, and the two supplied parent links were researched. No spouse or child link is asserted because the proposed roster supplied no eligible spouse or child IDs for this person.",
+  "evidence": [
+    {
+      "url": "https://www.britannica.com/biography/Theobald-IV",
+      "title": "Theobald IV, Encyclopaedia Britannica",
+      "support": "Britannica identifies Theobald IV as count of Blois and Chartres from 1102 and count of Champagne from 1125 as Theobald II; it gives birth c. 1090–95 and death c. 10 January 1152, and calls him Theobald the Great."
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Theobald_II_of_Champagne",
+      "title": "Theobald II of Champagne",
+      "support": "The opened article explicitly lists father Stephen, Count of Blois, and mother Adela of Normandy, and describes Theobald as count of Blois and Chartres as Theobald IV from 1102 and count of Champagne as Theobald II from 1125; it gives 1090–10 January 1152."
+    },
+    {
+      "url": "https://fmg.ac/Projects/MedLands/CHAMPAGNE%20NOBILITY.htm",
+      "title": "MedLands: Champagne Nobility, Comtes de Champagne",
+      "support": "The specialist account identifies Henry de Blois as son of Thibaut IV, records a 1139 charter naming Mathilde as wife and Henry as son, and states that Henry succeeded his father in 1152 as count of Champagne; this independently anchors Theobald IV in the Blois-Champagne succession and the family context."
+    },
+    {
+      "url": "https://www.encyclopedia.com/women/encyclopedias-almanacs-transcripts-and-maps/adele-champagne-1145-1206",
+      "title": "Adele of Champagne (1145–1206), Women in World History: A Biographical Encyclopedia",
+      "support": "The opened reference identifies Adele of Champagne as daughter of Count Theobald II of Champagne, also called Thibaut of Blois, and separately describes Maud of Carinthia as wife of Theobald II, count of Champagne and Blois; this corroborates the person’s dual Blois-Champagne identity and naming."
+    }
+  ],
+  "parent_links": [
+    {
+      "parent_id": "adela-of-normandy",
+      "url": "https://en.wikipedia.org/wiki/Theobald_II_of_Champagne",
+      "support": "The opened article explicitly states that Theobald was the son of Stephen II of Blois and his wife Adela of Normandy.",
+      "verified": true
+    },
+    {
+      "parent_id": "stephen-count-of-blois",
+      "url": "https://en.wikipedia.org/wiki/Theobald_II_of_Champagne",
+      "support": "The opened article explicitly states that Theobald was the son of Stephen II of Blois and his wife Adela of Normandy; this is the distinct Stephen, Count of Blois, not his son King Stephen.",
+      "verified": true
+    }
+  ],
+  "child_links": [],
+  "spouse_links": []
+}

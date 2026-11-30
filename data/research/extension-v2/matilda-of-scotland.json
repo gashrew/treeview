@@ -1,0 +1,60 @@
+{
+  "id": "matilda-of-scotland",
+  "name": "Matilda of Scotland, queen consort of England",
+  "birth": "c. 1080",
+  "death": "1118",
+  "type": "relative",
+  "notes": "Matilda (baptized Edith; also styled Edith of Scotland in modern reference) was the first wife of Henry I of England. The Oxford DNB identifies her as a daughter of Malcolm III of Scotland and Margaret, and dates her c. 1080–1118. The opened sources support her as the mother of the included Empress Matilda and William Adelin. Her exact birth date is not known: ODNB places it probably in late summer or autumn 1080. The conventional exact death date is often given as 1 May 1118, but the opened ODNB extract establishes the year rather than that day.",
+  "children_status": "unknown",
+  "uncertainty": "Identity and the two proposed included-child links are securely supported. Birth is approximate. The record covers the two selected children in this batch, not a complete lifetime offspring census; the sources reviewed do not establish whether there were additional pregnancies or children beyond the surviving children named here.",
+  "father_name": "Malcolm III, king of Scots",
+  "mother_name": "Margaret of Scotland (Saint Margaret)",
+  "coverage_note": "Reviewed the selected links to Empress Matilda and William Adelin, plus identity, parentage, marriage, and dates. This is selected relationship coverage for the batch, not a complete census of Matilda's offspring.",
+  "research_path": "/home/ubuntu/kinwindow/data/research/extension-v2/matilda-of-scotland.json",
+  "parent_ids": [],
+  "aliases": [],
+  "sources": [
+    "https://www.oxforddnb.com/display/10.1093/ref:odnb/9780198614128.001.0001/odnb-9780198614128-e-18336",
+    "https://www.oxforddnb.com/view/article/29453",
+    "https://www.bl.uk/stories/blogs/posts/900-years-since-the-white-ship-disaster",
+    "https://museumofoxford.org/empress-matilda-lady-of-the-english/"
+  ],
+  "verified": true,
+  "evidence": [
+    {
+      "url": "https://www.oxforddnb.com/display/10.1093/ref:odnb/9780198614128.001.0001/odnb-9780198614128-e-18336",
+      "title": "Matilda [Edith, Mold, Matilda of Scotland]: (1080–1118), queen of England, first consort of Henry I",
+      "support": "Opened Oxford DNB extract identifies Matilda as queen of England and Henry I's first consort; says she was a daughter of Malcolm III, king of Scots, and Margaret, and was probably born in late summer or autumn 1080. The article title supplies the 1080–1118 date range and the extract confirms her Edith/Matilda identity."
+    },
+    {
+      "url": "https://www.oxforddnb.com/view/article/29453",
+      "title": "William [William Ætheling, William Adelinus, William Adelingus]: (1103–1120), prince",
+      "support": "Opened Oxford DNB extract explicitly identifies William Adelin as the only son of Henry I and his first wife, Matilda of Scotland, and dates him 1103–1120. This directly verifies the Matilda-of-Scotland to William-Adelin child link."
+    },
+    {
+      "url": "https://www.bl.uk/stories/blogs/posts/900-years-since-the-white-ship-disaster",
+      "title": "900 years since the White Ship disaster",
+      "support": "Opened British Library article identifies William Adelin as Henry I's only legitimate son, discusses his half-sister Matilda, and displays/describes a royal family tree showing Henry I, Matilda of Scotland, William Adelin, and Matilda. This independently supports the selected family links and distinguishes the two children."
+    },
+    {
+      "url": "https://museumofoxford.org/empress-matilda-lady-of-the-english/",
+      "title": "Empress Matilda: Lady of the English",
+      "support": "Opened Museum of Oxford article explicitly states that Empress Matilda was the daughter of Matilda of Scotland and King Henry I of England. This directly verifies the Matilda-of-Scotland to Empress-Matilda child link."
+    }
+  ],
+  "parent_links": [],
+  "child_links": [
+    {
+      "child_id": "empress-matilda",
+      "url": "https://museumofoxford.org/empress-matilda-lady-of-the-english/",
+      "support": "The opened Museum of Oxford biography explicitly states that Empress Matilda was the daughter of Matilda of Scotland and King Henry I of England.",
+      "verified": true
+    },
+    {
+      "child_id": "william-adelin",
+      "url": "https://www.oxforddnb.com/view/article/29453",
+      "support": "The opened Oxford DNB entry explicitly states that William Adelin was the only son of Henry I and his first wife, Matilda of Scotland, and dates him 1103–1120.",
+      "verified": true
+    }
+  ]
+}

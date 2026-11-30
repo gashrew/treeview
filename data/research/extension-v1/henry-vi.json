@@ -1,0 +1,48 @@
+{
+  "id": "henry-vi",
+  "name": "Henry VI of England",
+  "parent_ids": [
+    "henry-v"
+  ],
+  "birth": "6 December 1421",
+  "death": "21/22 May 1471",
+  "type": "monarch",
+  "aliases": [
+    "Henry II of France",
+    "England's Youngest Monarch",
+    "the Infant King"
+  ],
+  "notes": "King of England (1422-1461 and 1470-1471) and crowned King of France in 1431. Mother: Catherine of Valois, verified; her record is not included in this selective extension. He was imprisoned in the Tower of London and died there; the exact death date is reported as 21 or 22 May 1471 by Britannica.",
+  "sources": [
+    "https://www.royal.uk/henry-vi",
+    "https://www.westminster-abbey.org/abbey-commemorations/royals/henry-vi",
+    "https://www.britannica.com/biography/Henry-VI-king-of-England",
+    "https://www.hrp.org.uk/tower-of-london/history-and-stories/henry-vi/"
+  ],
+  "children_status": "unknown",
+  "uncertainty": "Death date is reported as 21/22 May 1471 in Britannica; Westminster Abbey gives 21 May 1471. Parentage and identity are well supported.",
+  "mother_name": "Catherine of Valois",
+  "evidence": [
+    {
+      "url": "https://www.westminster-abbey.org/abbey-commemorations/royals/henry-vi",
+      "title": "Henry VI - Westminster Abbey",
+      "support": "States that Henry was the only child of Henry V and Catherine de Valois, born at Windsor Castle on 6 December 1421; records his 21 May 1471 death and reign disruptions."
+    },
+    {
+      "url": "https://www.hrp.org.uk/tower-of-london/history-and-stories/henry-vi/",
+      "title": "Henry VI: England's Youngest Monarch - Historic Royal Palaces",
+      "support": "Identifies Henry as the only child of Henry V and Catherine of Valois, born 6 December 1421; calls him England's youngest monarch and notes his French coronation as Henry II."
+    },
+    {
+      "url": "https://www.royal.uk/henry-vi",
+      "title": "Henry VI (r.1422-1461 and 1470-1471) - The Royal Family",
+      "support": "Identifies his two periods as King of England, explains his succession before age one after Henry V's death, and records that he was put to death in the Tower soon after the 1471 battles."
+    },
+    {
+      "url": "https://www.britannica.com/biography/Henry-VI-king-of-England",
+      "title": "Henry VI - Encyclopaedia Britannica",
+      "support": "Lists birth 6 December 1421, death 21/22 May 1471, English kingship in 1422-1461 and 1470-1471, and father Henry V and mother Catherine of Valois; describes him as king of England."
+    }
+  ],
+  "verified": true
+}

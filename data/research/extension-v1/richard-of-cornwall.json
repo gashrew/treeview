@@ -1,0 +1,41 @@
+{
+  "id": "richard-of-cornwall",
+  "name": "Richard of Cornwall",
+  "parent_ids": [
+    "john"
+  ],
+  "birth": "1209 (5 January per Westminster Abbey; 6 January per Britannica)",
+  "death": "2 April 1272",
+  "type": "relative",
+  "aliases": [
+    "Richard, Earl of Cornwall",
+    "King of the Romans"
+  ],
+  "notes": "English prince and second son of John, King of England; created Earl of Cornwall and elected/crowned King of the Romans, an imperial title rather than an English reigning-king succession. Mother: Isabella of Angoulême (Isabella); her record is not included in this selective extension.",
+  "sources": [
+    "https://www.britannica.com/biography/Richard",
+    "https://www.westminster-abbey.org/abbey-commemorations/royals/richard-earl-of-cornwall-later-king-of-germany",
+    "https://en.wikisource.org/wiki/1911_Encyclop%C3%A6dia_Britannica/Richard,_Earl_of_Cornwall"
+  ],
+  "children_status": "unknown",
+  "uncertainty": "Birth day differs between accessible sources (5 January at Westminster Abbey; 6 January at Britannica); year 1209 is consistent. Death date is given as 2 April 1272.",
+  "mother_name": "Isabella of Angoulême",
+  "evidence": [
+    {
+      "url": "https://www.britannica.com/biography/Richard",
+      "title": "Richard | Encyclopaedia Britannica",
+      "support": "Identifies Richard as born in 1209 and died 2 April 1272; calls him the second son of King John of England, also known as Richard, Earl of Cornwall, and describes his election and coronation as king of the Romans."
+    },
+    {
+      "url": "https://www.westminster-abbey.org/abbey-commemorations/royals/richard-earl-of-cornwall-later-king-of-germany",
+      "title": "Richard, Earl of Cornwall (later King of Germany) | Westminster Abbey",
+      "support": "States that Richard was the second son of King John and Isabella, born at Winchester Castle on 5 January 1209, crowned King of the Romans at Aachen in 1257, and died at Berkhamsted on 2 April 1272."
+    },
+    {
+      "url": "https://en.wikisource.org/wiki/1911_Encyclop%C3%A6dia_Britannica/Richard,_Earl_of_Cornwall",
+      "title": "Richard, Earl of Cornwall | 1911 Encyclopaedia Britannica",
+      "support": "Names him Earl of Cornwall and king of the Romans, born in 1209, second son of King John by Isabella of Angoulême, and records his death on 2 April 1272."
+    }
+  ],
+  "verified": true
+}

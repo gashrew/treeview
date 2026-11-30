@@ -1,0 +1,44 @@
+{
+  "id": "eleanor-of-england-countess-of-leicester",
+  "name": "Eleanor of England, Countess of Leicester",
+  "parent_ids": [
+    "john"
+  ],
+  "birth": "c.1215",
+  "death": "13 April 1275",
+  "type": "relative",
+  "aliases": [
+    "Eleanor Plantagenet",
+    "Eleanor of Leicester",
+    "Eleanor de Montfort",
+    "Countess of Pembroke",
+    "Countess of Leicester"
+  ],
+  "notes": "Mother: Isabella of Angoulême, verified name; her record is not included in this selective extension. Eleanor was also styled Countess of Pembroke and Countess of Leicester and was the wife of Simon de Montfort, Earl of Leicester.",
+  "sources": [
+    "https://historyofparliament.com/2015/04/07/eleanor-de-montfort/",
+    "https://epistolae.ctl.columbia.edu/woman/25295.html",
+    "https://en.wikipedia.org/wiki/Eleanor_of_England,_Countess_of_Leicester"
+  ],
+  "children_status": "unknown",
+  "uncertainty": "Birth is approximate (c.1215); the death date is given as 13 April 1275 by Columbia University’s Epistolae. Identity and father link are supported by the institutional sources.",
+  "mother_name": "Isabella of Angoulême",
+  "evidence": [
+    {
+      "url": "https://historyofparliament.com/2015/04/07/eleanor-de-montfort/",
+      "title": "Eleanor de Montfort, countess of Leicester (b. c. 1215-d. c. 1275): A countess and a rebel",
+      "support": "History of Parliament identifies Eleanor as born around 1215 and as the daughter of King John; it records her as countess and discusses her marriages to William Marshal and Simon de Montfort."
+    },
+    {
+      "url": "https://epistolae.ctl.columbia.edu/woman/25295.html",
+      "title": "Eleanor of England",
+      "support": "Columbia University’s Epistolae identifies her as the youngest daughter of John Lackland, king of England, and Isabel of Angoulême, gives birth c.1215 and death 13 April 1275, and lists the social status Countess of Pembroke and Leicester."
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Eleanor_of_England,_Countess_of_Leicester",
+      "title": "Eleanor of England, Countess of Leicester",
+      "support": "The reference article corroborates the names Eleanor Plantagenet and Eleanor of Leicester, the 1215–1275 lifespan, and the parents John, King of England and Isabella of Angoulême."
+    }
+  ],
+  "verified": true
+}

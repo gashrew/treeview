@@ -1,0 +1,84 @@
+{
+  "id": "matilda-of-boulogne",
+  "name": "Matilda of Boulogne, queen consort of King Stephen",
+  "parent_ids": [],
+  "birth": "c. 1103",
+  "death": "3 May 1152",
+  "type": "relative",
+  "aliases": [
+    "Mahaut de Boulogne",
+    "Matilda I, Countess of Boulogne"
+  ],
+  "notes": "Matilda of Boulogne was countess of Boulogne in her own right and queen consort of England through her marriage to Stephen, later King of England. The Oxford DNB identifies her as the only legitimate child and heir of Eustace III, count of Boulogne, and gives c. 1103–1152; Encyclopedia.com names her parents as Eustace III and Mary of Atholl and lists her marriage and children. Those parents are not supplied candidate IDs, so no parent assertion is added to parent_ids. The opened family source also lists Baldwin and a daughter named Matilda, but no supplied IDs exist for those people; they are therefore omitted from child_links rather than creating identities. Marie of Boulogne is distinct from Matilda and is supported as their daughter by a separate entry.",
+  "sources": [
+    "https://academic.oup.com/oxford-dictionary-of-national-biography/reference/63486/reference-article-abstract/581148625",
+    "https://www.encyclopedia.com/women/encyclopedias-almanacs-transcripts-and-maps/matilda-boulogne-c-1103-1152",
+    "https://www.encyclopedia.com/women/encyclopedias-almanacs-transcripts-and-maps/marie-boulogne-d-1182",
+    "https://www.encyclopedia.com/people/history/british-and-irish-history-biographies/stephen",
+    "https://ora.ox.ac.uk/objects/uuid:657eea03-9328-4b08-b8ab-1a15e1cc7849"
+  ],
+  "children_status": "unknown",
+  "uncertainty": "Birth is approximate (c. 1103). The opened Encyclopedia.com biography gives 3 May 1152 but notes that some sources cite 1151; the Oxford DNB gives only 1152. The exact marriage year varies by source: Oxford DNB and the Stephen entry give 1125, while the Matilda biography says around 1120.",
+  "verified": true,
+  "coverage_note": "Identity, approximate dates, marriage to the supplied King Stephen identity, and the supplied children Eustace IV, William I, and Marie I are covered. Parents are documented by name but cannot be linked because their IDs were not supplied. Other children named by a source are omitted because no corresponding supplied IDs exist.",
+  "evidence": [
+    {
+      "url": "https://academic.oup.com/oxford-dictionary-of-national-biography/reference/63486/reference-article-abstract/581148625",
+      "title": "Matilda [Matilda of Boulogne]: (c. 1103–1152), queen of England, consort of King Stephen — Oxford Dictionary of National Biography",
+      "support": "The opened Oxford DNB extract identifies Matilda as queen of England and consort of King Stephen, dates her to c. 1103–1152, identifies her as the only legitimate child and heir of Eustace III, count of Boulogne, and states that Henry approved her union with his nephew Stephen; it says that after the marriage in 1125 she became countess of Boulogne in her own right."
+    },
+    {
+      "url": "https://www.encyclopedia.com/women/encyclopedias-almanacs-transcripts-and-maps/matilda-boulogne-c-1103-1152",
+      "title": "Matilda of Boulogne (c. 1103–1152) — Encyclopedia.com",
+      "support": "The opened biography identifies her as queen of England and countess of Boulogne, born around 1103 in Boulogne and died 3 May 1152, daughter of Eustace III and Mary of Atholl, and married to Stephen of Blois around 1120. Its explicit child list includes Eustace IV, William, and Marie of Boulogne, as well as additional children without supplied IDs. It notes that some sources cite 1151 for her death."
+    },
+    {
+      "url": "https://www.encyclopedia.com/women/encyclopedias-almanacs-transcripts-and-maps/marie-boulogne-d-1182",
+      "title": "Marie of Boulogne (d. 1182) — Encyclopedia.com",
+      "support": "The opened biography explicitly calls Marie of Boulogne the daughter of Matilda of Boulogne and Stephen of Blois, later king of England, and says she succeeded her brothers Eustace IV and William II as ruler of Boulogne in 1159."
+    },
+    {
+      "url": "https://www.encyclopedia.com/people/history/british-and-irish-history-biographies/stephen",
+      "title": "Stephen — Encyclopedia.com",
+      "support": "The opened Oxford reference biography states that in 1125 Henry I arranged Stephen’s marriage to Matilda, heiress of the count of Boulogne, and describes her as Stephen’s queen. It also explicitly refers to Stephen’s son Eustace."
+    },
+    {
+      "url": "https://ora.ox.ac.uk/objects/uuid:657eea03-9328-4b08-b8ab-1a15e1cc7849",
+      "title": "The career of Matilda of Boulogne as countess and queen in England, 1135–1152 — University of Oxford thesis record",
+      "support": "The opened Oxford record identifies the work as a doctoral thesis on King Stephen’s wife Matilda of Boulogne, covering her early life, children, career as countess and queen, and primary chronicles and charters; it provides scholarly context for the subject and its source base but does not itself establish an additional parent or child link in the extracted record."
+    }
+  ],
+  "parent_links": [],
+  "child_links": [
+    {
+      "child_id": "eustace-iv-of-boulogne",
+      "url": "https://www.encyclopedia.com/women/encyclopedias-almanacs-transcripts-and-maps/matilda-boulogne-c-1103-1152",
+      "support": "The opened Matilda biography explicitly lists Eustace IV (c. 1130–1153), count of Boulogne, among the children of Matilda of Boulogne and Stephen of Blois.",
+      "verified": true
+    },
+    {
+      "child_id": "william-i-of-boulogne",
+      "url": "https://www.encyclopedia.com/women/encyclopedias-almanacs-transcripts-and-maps/matilda-boulogne-c-1103-1152",
+      "support": "The opened Matilda biography explicitly lists William (1134–1159), earl of Warrenne and Surrey, among the children of Matilda of Boulogne and Stephen of Blois.",
+      "verified": true
+    },
+    {
+      "child_id": "marie-i-of-boulogne",
+      "url": "https://www.encyclopedia.com/women/encyclopedias-almanacs-transcripts-and-maps/matilda-boulogne-c-1103-1152",
+      "support": "The opened Matilda biography explicitly lists Marie of Boulogne among the children of Matilda of Boulogne and Stephen of Blois; the separate Marie biography also explicitly identifies her as their daughter.",
+      "verified": true
+    }
+  ],
+  "spouse_links": [
+    {
+      "spouse_id": "stephen",
+      "url": "https://academic.oup.com/oxford-dictionary-of-national-biography/reference/63486/reference-article-abstract/581148625",
+      "support": "The opened Oxford DNB extract identifies Matilda as consort of King Stephen and says Henry approved her union with Stephen; it dates the marriage to 1125.",
+      "verified": true,
+      "status": "married",
+      "start": "1125",
+      "end": "",
+      "notes": "The Encyclopedia.com Matilda biography says around 1120, so the marriage year is recorded as uncertain in the general uncertainty field; no end date is asserted."
+    }
+  ]
+}

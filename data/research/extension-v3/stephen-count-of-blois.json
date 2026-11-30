@@ -1,0 +1,107 @@
+{
+  "id": "stephen-count-of-blois",
+  "name": "Stephen, Count of Blois and Chartres",
+  "parent_ids": [],
+  "birth": "",
+  "death": "1102",
+  "type": "relative",
+  "aliases": [
+    "Stephen of Blois",
+    "Stephen, Count of Meaux and Brie",
+    "Stephen Henry of Blois"
+  ],
+  "notes": "Stephen was the husband of Adela of Normandy and succeeded his father Theobald as count of Blois and Chartres in 1090. He went on crusade, returned in 1099, and was killed at Ramula in the Holy Land after joining the expedition of 1101; the Columbia University account gives his death as 1102. The opened sources explicitly identify Stephen, King of England, Theobald IV of Blois/II of Champagne, and Henry of Blois as sons of Adela and Stephen. They also name additional children, including William, Odo, and Matilda; those people are outside this record's supplied candidate coverage and are not asserted as links here.",
+  "sources": [
+    "https://epistolae.ctl.columbia.edu/woman/21.html",
+    "https://www.britannica.com/biography/Adela",
+    "https://www.britannica.com/biography/Stephen-king-of-England",
+    "https://en.wikisource.org/wiki/Dictionary_of_National_Biography,_1885-1900/Adela"
+  ],
+  "children_status": "unknown",
+  "uncertainty": "The exact birth date is not established in the opened sources. The opened accounts differ in how they frame the campaign chronology: Columbia gives death in 1102, while the DNB account describes the 1101 expedition and death at Ramula. The year 1102 is retained because it is explicitly stated by Columbia and is the requested identity's conventional date.",
+  "verified": true,
+  "coverage_note": "Identity, marriage to supplied spouse adela-of-normandy, death year, and links to supplied children stephen, theobald-ii-of-champagne, and henry-of-blois are covered. Other children named by sources are omitted because no other identities may be created and only supplied candidate IDs may be linked.",
+  "evidence": [
+    {
+      "url": "https://epistolae.ctl.columbia.edu/woman/21.html",
+      "title": "Adela of England, Countess of Blois — Columbia University Epistolae",
+      "support": "The Columbia University biography identifies Adela as wife of and regent for Stephen of Blois, says he died in 1102 after returning to the Holy Land, and lists her five sons as William, Thibaud IV of Blois (II of Champagne), Odo, Stephen (king of England), and Henry (bishop of Winchester), plus at least one daughter."
+    },
+    {
+      "url": "https://www.britannica.com/biography/Adela",
+      "title": "Adela — Encyclopaedia Britannica",
+      "support": "Britannica states that Adela married Stephen, count of Meaux and Brie, in 1080 at Breteuil; that he succeeded to Blois and Chartres in 1090; and that he was killed in battle at Ramula after joining the crusade."
+    },
+    {
+      "url": "https://www.britannica.com/biography/Stephen-king-of-England",
+      "title": "Stephen — Encyclopaedia Britannica",
+      "support": "Britannica identifies King Stephen as the third son of Stephen, Count of Blois and Chartres, and Adela, explicitly distinguishing the father from the son and supporting the father-child link to supplied ID stephen. The page also names Theobald IV as Stephen's brother, supporting the supplied Theobald candidate as a child of the same couple."
+    },
+    {
+      "url": "https://en.wikisource.org/wiki/Dictionary_of_National_Biography,_1885-1900/Adela",
+      "title": "Adela — Dictionary of National Biography, 1885–1900",
+      "support": "The transcribed DNB entry says Adela was demanded in marriage by Stephen, earl of Meaux and Brie, son and heir of Theobald of Blois and Chartres; records their marriage in 1080; says Stephen succeeded in 1090; and reports that he was slain at Ramula on the second expedition to the Holy Land. It further identifies Theobald as the second son, Stephen as the third son, and Henry as a son devoted to the church who became bishop of Winchester."
+    }
+  ],
+  "parent_links": [],
+  "child_links": [
+    {
+      "child_id": "stephen",
+      "url": "https://epistolae.ctl.columbia.edu/woman/21.html",
+      "support": "The Columbia University biography lists Stephen (king of England) among Adela's five sons; Britannica identifies King Stephen as the third son of Stephen, Count of Blois and Chartres, and Adela.",
+      "verified": true
+    },
+    {
+      "child_id": "stephen",
+      "url": "https://www.britannica.com/biography/Stephen-king-of-England",
+      "support": "Britannica explicitly states that Stephen, king of England, was the third son of Stephen, Count of Blois and Chartres, and Adela.",
+      "verified": true
+    },
+    {
+      "child_id": "theobald-ii-of-champagne",
+      "url": "https://epistolae.ctl.columbia.edu/woman/21.html",
+      "support": "The Columbia University biography lists Thibaud IV count of Blois (II of Champagne) among Adela's five sons.",
+      "verified": true
+    },
+    {
+      "child_id": "theobald-ii-of-champagne",
+      "url": "https://en.wikisource.org/wiki/Dictionary_of_National_Biography,_1885-1900/Adela",
+      "support": "The DNB entry identifies Theobald as Adela's second son and successor in the Blois inheritance.",
+      "verified": true
+    },
+    {
+      "child_id": "henry-of-blois",
+      "url": "https://epistolae.ctl.columbia.edu/woman/21.html",
+      "support": "The Columbia University biography lists Henry, abbot of Glastonbury and bishop of Winchester, among Adela's five sons.",
+      "verified": true
+    },
+    {
+      "child_id": "henry-of-blois",
+      "url": "https://en.wikisource.org/wiki/Dictionary_of_National_Biography,_1885-1900/Adela",
+      "support": "The DNB entry says Adela's son Henry was devoted to the church and became an eminent bishop of Winchester.",
+      "verified": true
+    }
+  ],
+  "spouse_links": [
+    {
+      "spouse_id": "adela-of-normandy",
+      "url": "https://www.britannica.com/biography/Adela",
+      "support": "Britannica explicitly states that Adela married Stephen, count of Meaux and Brie, in 1080 at Breteuil.",
+      "verified": true,
+      "status": "married",
+      "start": "1080",
+      "end": "1102",
+      "notes": "The marriage date is given as 1080; Stephen's death is given elsewhere in the record as 1102."
+    },
+    {
+      "spouse_id": "adela-of-normandy",
+      "url": "https://en.wikisource.org/wiki/Dictionary_of_National_Biography,_1885-1900/Adela",
+      "support": "The DNB entry states that Stephen's suit was accepted and that Adela was married to him in 1080 at Breteuil, with a second ceremony at Chartres.",
+      "verified": true,
+      "status": "married",
+      "start": "1080",
+      "end": "1102",
+      "notes": "The source describes a second ceremonial celebration at Chartres; it is not treated as a second marriage."
+    }
+  ]
+}

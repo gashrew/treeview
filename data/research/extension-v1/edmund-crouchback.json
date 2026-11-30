@@ -1,0 +1,43 @@
+{
+  "id": "edmund-crouchback",
+  "name": "Edmund Crouchback",
+  "parent_ids": ["henry-iii"],
+  "birth": "16 January 1245",
+  "death": "5 June 1296",
+  "type": "relative",
+  "aliases": [
+    "Edmund, 1st Earl of Lancaster",
+    "Edmund, 1st Earl of Leicester",
+    "Prince Edmund",
+    "Crouchback",
+    "titular King of Sicily",
+    "Count Palatine of Champagne and Brie"
+  ],
+  "notes": "Fourth son and second surviving son of King Henry III of England; Earl of Leicester from 1265 and Earl of Lancaster from 1267. Mother: Eleanor of Provence, verified; her record is not included in this selective extension. Edmund was nominated King of Sicily in 1255 but never took possession, and later assumed the title Count Palatine of Champagne and Brie.",
+  "sources": [
+    "https://www.britannica.com/biography/Edmund-1st-Earl-of-Lancaster",
+    "https://www.westminster-abbey.org/abbey-commemorations/royals/edmund-earl-of-lancaster-and-aveline-de-forz",
+    "https://academic.oup.com/oxford-dictionary-of-national-biography/reference/63486/reference-article/580297891"
+  ],
+  "children_status": "unknown",
+  "uncertainty": "Birth and parentage are consistently supported. Westminster Abbey gives death on 5 June 1296 at Bayonne, while Britannica gives c. 5 June 1296; the year and date are retained without claiming greater precision than the sources support.",
+  "mother_name": "Eleanor of Provence",
+  "evidence": [
+    {
+      "url": "https://www.britannica.com/biography/Edmund-1st-Earl-of-Lancaster",
+      "title": "Edmund, 1st earl of Lancaster",
+      "support": "Britannica identifies Edmund as born 16 January 1245 in London, died c. 5 June 1296 at Bayonne, and the fourth but second surviving son of King Henry III and Eleanor of Provence; it also records Crouchback, the earldoms of Leicester and Lancaster, titular Sicily, and Count Palatine of Champagne and Brie."
+    },
+    {
+      "url": "https://www.westminster-abbey.org/abbey-commemorations/royals/edmund-earl-of-lancaster-and-aveline-de-forz",
+      "title": "Edmund, Earl of Lancaster and Aveline de Forz",
+      "support": "Westminster Abbey identifies Prince Edmund called Crouchback as the second son of Henry III and Eleanor of Provence, born 16 January 1245; it records his creation as Earl of Leicester and then Earl of Lancaster, nomination as King of Sicily, and death at Bayonne on 5 June 1296."
+    },
+    {
+      "url": "https://academic.oup.com/oxford-dictionary-of-national-biography/reference/63486/reference-article/580297891",
+      "title": "Edmund [called Edmund Crouchback], first earl of Lancaster and first earl of Leicester",
+      "support": "The Oxford Dictionary of National Biography identifies Edmund Crouchback as first Earl of Lancaster and first Earl of Leicester, a prince born 16 January 1245, and the second son of Henry III and Eleanor of Provence; its heading gives the lifespan 1245–1296."
+    }
+  ],
+  "verified": true
+}

@@ -1,0 +1,370 @@
+{
+  "version": 3,
+  "research_date": "2026-11-29",
+  "base_csv": "seed-v3-75.csv",
+  "records_directory": "research/extension-v3",
+  "scope": "Saved-evidence backfill of the Blois–Boulogne, Brittany, Clarence–Mortimer, and Langley–York branches: 17 supplied relatives only. Retains explicitly supported candidate parent links, six explicitly attested marriages, and one new father link for existing King Stephen. Dates remain qualified where saved evidence differs; Richard of Conisburgh's Langley parentage is recorded/legal, not a determination of biological paternity. No additional identities, inferred marriages, or other changes to existing people are authorized by this manifest.",
+  "records": [
+    {
+      "id": "stephen-count-of-blois",
+      "type": "relative",
+      "parent_ids": [],
+      "sources": [
+        "https://epistolae.ctl.columbia.edu/woman/21.html",
+        "https://www.britannica.com/biography/Adela",
+        "https://www.britannica.com/biography/Stephen-king-of-England"
+      ],
+      "display_overrides": {
+        "name": "Stephen, Count of Blois and Chartres",
+        "birth": "",
+        "death": "1102"
+      },
+      "curation_note": "Accepted as Adela of Normandy's husband, distinct from their son King Stephen. Britannica's Adela entry explicitly supports marriage in 1080; Columbia explicitly gives death in 1102. Birth is unknown. Saved child_links support King Stephen, Theobald II of Champagne/IV of Blois, and Henry of Blois; Britannica's King Stephen entry directly supports the new father link to existing stephen. Other named children and Stephen's own father are outside the supplied roster and are not linked. The historical DNB frames his final campaign as the expedition of 1101; that is not substituted for Columbia's explicit death year."
+    },
+    {
+      "id": "theobald-ii-of-champagne",
+      "type": "relative",
+      "parent_ids": ["adela-of-normandy", "stephen-count-of-blois"],
+      "sources": [
+        "https://www.britannica.com/biography/Theobald-IV",
+        "https://en.wikipedia.org/wiki/Theobald_II_of_Champagne"
+      ],
+      "display_overrides": {
+        "name": "Theobald II of Champagne (Theobald IV of Blois)",
+        "birth": "c. 1090–1095",
+        "death": "c. 10 January 1152"
+      },
+      "curation_note": "Accepted as the single person holding Blois and Chartres as Theobald IV and Champagne as Theobald II. Both retained parents are explicitly supported by saved parent_links, with corroborating family context in Stephen of Blois's saved child_links. Britannica supplies the approximate dates; neither birth nor death is made more precise. No eligible spouse or child IDs were supplied; source-named wife and descendants remain unlinked."
+    },
+    {
+      "id": "henry-of-blois",
+      "type": "relative",
+      "parent_ids": ["adela-of-normandy", "stephen-count-of-blois"],
+      "sources": [
+        "https://academic.oup.com/oxford-dictionary-of-national-biography/reference/63486/reference-article/579645189",
+        "https://www.britannica.com/biography/Henry-of-Blois",
+        "https://en.wikisource.org/wiki/Dictionary_of_National_Biography,_1885-1900/Henry_of_Blois"
+      ],
+      "display_overrides": {
+        "name": "Henry of Blois, Bishop of Winchester",
+        "birth": "c. 1096–c. 1100",
+        "death": "8 August 1171"
+      },
+      "curation_note": "Accepted as Bishop of Winchester and a son of Stephen of Blois and Adela, both explicitly supported by Oxford DNB parent_links. Birth is a range of estimates, not a known interval: Oxford DNB suggests about 1096 or possibly about 1100, while Britannica gives about 1099. Britannica and historical DNB support 8 August 1171. His abbacy of Glastonbury from 1126 and Winchester bishopric from 1129 are supported. No supplied spouse or child relationship is supported or asserted."
+    },
+    {
+      "id": "matilda-of-boulogne",
+      "type": "relative",
+      "parent_ids": [],
+      "sources": [
+        "https://academic.oup.com/oxford-dictionary-of-national-biography/reference/63486/reference-article-abstract/581148625",
+        "https://www.encyclopedia.com/women/encyclopedias-almanacs-transcripts-and-maps/matilda-boulogne-c-1103-1152",
+        "https://www.encyclopedia.com/women/encyclopedias-almanacs-transcripts-and-maps/marie-boulogne-d-1182",
+        "https://www.encyclopedia.com/people/history/british-and-irish-history-biographies/stephen"
+      ],
+      "display_overrides": {
+        "name": "Matilda of Boulogne, queen consort of King Stephen",
+        "birth": "c. 1103",
+        "death": "1152 (1151 also reported)"
+      },
+      "curation_note": "Accepted as King Stephen's queen and Countess of Boulogne. Saved spouse_links explicitly establish the marriage; saved child_links support Eustace IV, William I, and Marie I, whose own parent_links corroborate these relationships. Oxford DNB gives c. 1103–1152; Encyclopedia.com gives 3 May 1152 but notes a 1151 variant, so the display does not settle the exact day. Marriage year is not settled: Oxford DNB and the Stephen reference give 1125, whereas the Matilda reference gives around 1120. Named parents and additional children lack supplied IDs and are omitted."
+    },
+    {
+      "id": "eustace-iv-of-boulogne",
+      "type": "relative",
+      "parent_ids": ["stephen", "matilda-of-boulogne"],
+      "sources": [
+        "https://www.britannica.com/biography/Eustace-IV",
+        "https://epistolae.ctl.columbia.edu/woman/3.html",
+        "https://www.unofficialroyalty.com/eustace-iv-count-of-boulogne/"
+      ],
+      "display_overrides": {
+        "name": "Eustace IV, Count of Boulogne",
+        "birth": "c. 1129",
+        "death": "1153 (17 August?)"
+      },
+      "curation_note": "Accepted as the Count of Boulogne and eldest surviving son of King Stephen and Matilda; both parent_links are explicit in Britannica. Birth is approximate, with c. 1129 in the saved specialist account and c. 1130 in the saved Matilda family entry. Britannica marks 17 August 1153 uncertain, so the question mark is retained. His documented wife Constance of France has no eligible spouse ID. Absence of children from that marriage is not expanded into a universal childlessness assertion."
+    },
+    {
+      "id": "william-i-of-boulogne",
+      "type": "relative",
+      "parent_ids": ["stephen", "matilda-of-boulogne"],
+      "sources": [
+        "https://www.oxforddnb.com/display/10.1093/ref:odnb/9780198614128.001.0001/odnb-9780198614128-e-46707",
+        "https://www.unofficialroyalty.com/william-of-blois-count-of-boulogne/"
+      ],
+      "display_overrides": {
+        "name": "William I, Count of Boulogne (William of Blois)",
+        "birth": "c. 1135",
+        "death": "1159"
+      },
+      "curation_note": "Accepted as William of Blois, the youngest son of King Stephen and Matilda, both explicitly supported by Oxford DNB parent_links. Oxford DNB's c. 1135 is retained as an estimate; a saved independent account gives c. 1137, and the saved Matilda family entry gives 1134. Only the secure death year 1159 is adopted. Isabel de Warenne is documented as his wife but has no eligible spouse ID; marriage dates and exact death details remain unasserted. Marie's succession is not encoded as a child relationship."
+    },
+    {
+      "id": "marie-i-of-boulogne",
+      "type": "relative",
+      "parent_ids": ["stephen", "matilda-of-boulogne"],
+      "sources": [
+        "https://epistolae.ctl.columbia.edu/woman/15.html",
+        "https://www.encyclopedia.com/women/encyclopedias-almanacs-transcripts-and-maps/marie-boulogne-d-1182"
+      ],
+      "display_overrides": {
+        "name": "Marie I, Countess of Boulogne",
+        "birth": "c. 1136",
+        "death": "1182 (1181 also reported)"
+      },
+      "curation_note": "Accepted as Countess of Boulogne in her own right from 1159 and daughter of King Stephen and Queen Matilda, both explicitly supported by Columbia parent_links. Birth is approximate; Encyclopedia.com notes the 1181 death variant alongside 1182. The saved sources describe marriage to Matthew of Alsace and its dissolution or annulment around 1169–70, but Matthew and daughters Ida and Matilda have no supplied IDs, so no marriage or child edge is added."
+    },
+    {
+      "id": "constance-duchess-of-brittany",
+      "type": "relative",
+      "parent_ids": [],
+      "sources": [
+        "https://www.oxforddnb.com/display/10.1093/ref:odnb/9780198614128.001.0001/odnb-9780198614128-e-46701",
+        "https://www.britannica.com/biography/Geoffrey-IV-duke-of-Brittany",
+        "https://www.monstrousregimentofwomen.com/2023/09/constance-duchess-of-brittany-and.html"
+      ],
+      "display_overrides": {
+        "name": "Constance, Duchess of Brittany",
+        "birth": "c. 1161",
+        "death": "1201"
+      },
+      "curation_note": "Accepted as Duchess of Brittany. Oxford DNB supports c. 1161–1201; 5 September 1201 is reported by the saved specialist account but is not required as display precision. Britannica spouse_links explicitly support marriage to existing geoffrey-of-brittany in 1181, ending with Geoffrey's death in 1186; the exact August death day differs in saved accounts. Saved child_links explicitly support Arthur and Eleanor, corroborated by their parent_links. Conan IV and Margaret of Huntingdon, later spouses and children, and the reported daughter Matilda are outside the roster and remain unlinked."
+    },
+    {
+      "id": "arthur-i-of-brittany",
+      "type": "relative",
+      "parent_ids": ["geoffrey-of-brittany", "constance-duchess-of-brittany"],
+      "sources": [
+        "https://www.britannica.com/biography/Arthur-I",
+        "https://en.wikisource.org/wiki/1911_Encyclop%C3%A6dia_Britannica/Arthur_I.",
+        "https://en.wikisource.org/wiki/Dictionary_of_National_Biography,_1885-1900/Arthur_(1187-1203)"
+      ],
+      "display_overrides": {
+        "name": "Arthur I of Brittany",
+        "birth": "1187-03-29",
+        "death": "1203? (disappeared; 3 April reported)"
+      },
+      "curation_note": "Accepted as the posthumous son of Geoffrey and Constance; saved parent_links explicitly establish both. Britannica gives 29 March 1187, and historical DNB's appended erratum corrects its printed 1189 to 1187. After capture at Mirebeau in 1202, Arthur disappeared in 1203. Britannica's 3 April 1203? is not a settled death date; death location, manner, and John's personal involvement remain disputed or traditional attributions. No spouse or child relationship is asserted."
+    },
+    {
+      "id": "eleanor-fair-maid-of-brittany",
+      "type": "relative",
+      "parent_ids": ["geoffrey-of-brittany", "constance-duchess-of-brittany"],
+      "sources": [
+        "https://academic.oup.com/oxford-dictionary-of-national-biography/reference/63486/reference-article/580288933",
+        "https://www.encyclopedia.com/women/encyclopedias-almanacs-transcripts-and-maps/eleanor-maid-brittany-1184-1241",
+        "https://www.englishmonarchs.co.uk/plantagenet_99.html"
+      ],
+      "display_overrides": {
+        "name": "Eleanor of Brittany (Fair Maid)",
+        "birth": "1182–1184",
+        "death": "1241"
+      },
+      "curation_note": "Accepted as Geoffrey and Constance's elder daughter and Arthur's sister; Oxford DNB parent_links explicitly support both parents. Oxford DNB's 1182x4 birth range is preserved as 1182–1184. Death is retained at the secure year 1241; 12 August is a date reported by Encyclopedia.com, not independently established by the saved institutional extract. Saved material records her captivity under John and Henry III and unmarried status. No spouse or child is asserted, and unmarried status is not used to infer universal childlessness."
+    },
+    {
+      "id": "elizabeth-de-burgh-countess-of-ulster",
+      "type": "relative",
+      "parent_ids": [],
+      "sources": [
+        "https://www.dib.ie/biography/burgh-elizabeth-de-a1127",
+        "https://www.encyclopedia.com/women/encyclopedias-almanacs-transcripts-and-maps/elizabeth-de-burgh-1332-1363"
+      ],
+      "display_overrides": {
+        "name": "Elizabeth de Burgh, Countess of Ulster (1332–1363)",
+        "birth": "1332-07-06",
+        "death": "1363"
+      },
+      "curation_note": "Accepted as the Ulster heiress married to Lionel of Antwerp, not another Elizabeth de Burgh. Dictionary of Irish Biography supports 6 July 1332, death in 1363, the explicit spouse_link to Lionel, and the child_link to Philippa. The marriage is secure but its date is left blank in marriages: DIB gives 9 September 1342, while Encyclopedia.com gives 1352. Encyclopedia.com's 25 April death date is not adopted beyond the year corroborated by DIB. Named parents William de Burgh and Maud have no supplied IDs and remain unlinked."
+    },
+    {
+      "id": "philippa-countess-of-ulster",
+      "type": "relative",
+      "parent_ids": ["lionel-of-antwerp", "elizabeth-de-burgh-countess-of-ulster"],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Philippa,_5th_Countess_of_Ulster",
+        "https://mapoflondon.uvic.ca/PHIL11.htm",
+        "https://www.historyofparliamentonline.org/volume/1386-1421/constituencies/weymouth",
+        "https://en.wikipedia.org/wiki/Roger_Mortimer,_4th_Earl_of_March"
+      ],
+      "display_overrides": {
+        "name": "Philippa of Clarence, Countess of Ulster",
+        "birth": "1355-08-16",
+        "death": "c. 1377 (7 January 1378 also reported)"
+      },
+      "curation_note": "Accepted as Lionel and Elizabeth's daughter, Edmund Mortimer's wife, and Roger Mortimer's mother. Saved parent_links explicitly support both parents; Elizabeth's child_link corroborates maternity. The University of Victoria spouse_link independently attests marriage, not merely shared children. The saved biographical source gives c. 1377 and death by December 1379, while Victoria gives 7 January 1378; the 1382 lead is not adopted. Marriage dating conflicts across saved records: 1369 in her biographical page versus 1368 in Edmund's modern and historical DNB evidence, so the canonical marriage start is blank. Additional children have no eligible IDs."
+    },
+    {
+      "id": "edmund-mortimer-3rd-earl-of-march",
+      "type": "relative",
+      "parent_ids": [],
+      "sources": [
+        "https://www.oxforddnb.com/view/article/19342",
+        "https://en.wikisource.org/wiki/Dictionary_of_National_Biography,_1885-1900/Mortimer,_Edmund_de_(1351-1381)",
+        "https://www.britannica.com/topic/Mortimer-family"
+      ],
+      "display_overrides": {
+        "name": "Edmund Mortimer, third Earl of March and Earl of Ulster",
+        "birth": "1 February 1352 (1351 in historical DNB)",
+        "death": "1381-12-27"
+      },
+      "curation_note": "Accepted as the third Earl of March, distinct from his son Roger and other Mortimers. Modern Oxford DNB gives 1 February 1352; historical DNB gives 1 February 1351, so the year discrepancy remains visible. Historical DNB explicitly gives death on 27 December 1381 and a child_link to Roger. His spouse_link explicitly supports marriage to Philippa; its 1368 dating conflicts with 1369 in Philippa's saved biography and is not settled in the canonical edge. His documented parents Roger, second Earl of March, and Philippa Montagu are not supplied candidates; they are not confused with accepted Roger, fourth Earl, or Philippa of Clarence. Other children are omitted."
+    },
+    {
+      "id": "roger-mortimer-4th-earl-of-march",
+      "type": "relative",
+      "parent_ids": ["edmund-mortimer-3rd-earl-of-march", "philippa-countess-of-ulster"],
+      "sources": [
+        "https://academic.oup.com/oxford-dictionary-of-national-biography/reference/63486/reference-article-abstract/581334393",
+        "https://biography.wales/article/s-MORT-ROG-1374",
+        "https://www.dib.ie/biography/mortimer-roger-a5998",
+        "https://en.wikisource.org/wiki/Dictionary_of_National_Biography,_1885-1900/Mortimer,_Roger_de_(1374-1398)"
+      ],
+      "display_overrides": {
+        "name": "Roger Mortimer, fourth Earl of March (1374–1398)",
+        "birth": "11 April 1374",
+        "death": "1398"
+      },
+      "curation_note": "Accepted as the fourth Earl of March, explicitly the son of Edmund, third Earl, and Philippa of Clarence in Oxford DNB parent_links and other saved references. Birth on 11 April 1374 is well supported. Death remains 1398 because Dictionary of Irish Biography gives 20 July, while Welsh Biography and historical DNB give 15 August, the latter acknowledging the alternative. No contested Ulster ordinal is adopted in the display. Wife Eleanor Holland and source-named children lack authorized IDs and are not linked."
+    },
+    {
+      "id": "isabella-of-castile-duchess-of-york",
+      "type": "relative",
+      "parent_ids": [],
+      "sources": [
+        "https://www.oxforddnb.com/view/10.1093/odnb/9780198614128.001.0001/odnb-9780198614128-e-54467/version/0",
+        "https://www.encyclopedia.com/women/encyclopedias-almanacs-transcripts-and-maps/isabel-castile-1355-1392",
+        "https://www.researchgate.net/publication/360870289_The_Bequests_of_Isabel_of_Castile_1st_Duchess_of_York_and_Chaucer's_'Complaint_of_Mars'"
+      ],
+      "display_overrides": {
+        "name": "Isabella of Castile, Duchess of York (1355–1392)",
+        "birth": "1355",
+        "death": "1392"
+      },
+      "curation_note": "Accepted as the first Duchess of York, with 1355–1392 supported by Oxford DNB. Encyclopedia.com spouse_links explicitly support marriage to Edmund of Langley in 1372, and child_links support Edward and Richard. Only death year is adopted: Encyclopedia.com reports 23 November, while a December date appears in the supplied lead, not as an established alternative in the opened evidence. The scholarly abstract characterizes alternative paternity for Richard as a later gossip-based suggestion. Pedro I, Maria de Padilla, and daughter Constance have no eligible IDs and remain unlinked."
+    },
+    {
+      "id": "edward-of-norwich",
+      "type": "relative",
+      "parent_ids": ["edmund-of-langley", "isabella-of-castile-duchess-of-york"],
+      "sources": [
+        "https://www.oxforddnb.com/display/10.1093/ref:odnb/9780198614128.001.0001/odnb-9780198614128-e-22356?p=emailAY5EW9EGG6xJU&d=/10.1093/ref:odnb/9780198614128.001.0001/odnb-9780198614128-e-22356",
+        "https://www.britannica.com/biography/Edward-of-Norwich-2nd-duke-of-York",
+        "https://www.westminster-abbey.org/abbey-commemorations/commemorations/philippa-mohun-duchess-of-york",
+        "https://www.persee.fr/doc/bamed_0240-8805_2016_num_88_1_1139"
+      ],
+      "display_overrides": {
+        "name": "Edward of Norwich, second Duke of York",
+        "birth": "c. 1373",
+        "death": "1415-10-25"
+      },
+      "curation_note": "Accepted as the second Duke of York, explicitly eldest son of Edmund of Langley and Isabella in Oxford DNB parent_links. The supplied identity label is retained, but Oxford DNB says 'Edward of Norwich' probably arose from a misreading of 'of York'. Birth c. 1373 is preferred there, with c. 1375 also possible; birthplace is not settled. Death at Agincourt on 25 October 1415 is supported by Britannica and the saved scholarly article. Westminster Abbey attests wife Philippa Mohun, but no eligible spouse ID exists. Britannica reports childlessness; no child edge is asserted."
+    },
+    {
+      "id": "richard-of-conisburgh",
+      "type": "relative",
+      "parent_ids": ["edmund-of-langley", "isabella-of-castile-duchess-of-york"],
+      "sources": [
+        "https://academic.oup.com/oxford-dictionary-of-national-biography/reference/63486/reference-article-abstract/581909122?login=false",
+        "https://www.conisbroughcastle.org.uk/about-richard-of-conisbrough-the-3rd-earl-of-cambridge/"
+      ],
+      "display_overrides": {
+        "name": "Richard of Conisburgh, Earl of Cambridge",
+        "birth": "1385",
+        "death": "5 August 1415"
+      },
+      "curation_note": "Accepted with Oxford DNB's explicit parent_links to Edmund of Langley and Isabella. These are the recorded/legal lineage; biological paternity is unresolved, not established by the edge. Oxford DNB says the John Holland suggestion relies on one late source, and the saved castle biography treats it as rumor/speculation; no alternative father is asserted. Birth year 1385 is supported, but about 20 July is a baptism date and is not used as a birth day. Conisbrough Castle supports execution on 5 August 1415. No supplied spouse or child relationship is asserted."
+    }
+  ],
+  "existing_parent_links": [
+    {
+      "child_id": "stephen",
+      "parent_id": "stephen-count-of-blois",
+      "research_id": "stephen-count-of-blois",
+      "url": "https://www.britannica.com/biography/Stephen-king-of-England"
+    }
+  ],
+  "marriages": [
+    {
+      "a": "adela-of-normandy",
+      "b": "stephen-count-of-blois",
+      "research_id": "stephen-count-of-blois",
+      "url": "https://www.britannica.com/biography/Adela",
+      "status": "married",
+      "start": "1080",
+      "end": "1102",
+      "notes": "Britannica explicitly attests marriage in 1080 at Breteuil; the end year is Stephen's death, explicitly dated 1102 by Columbia in the same saved research record. A second ceremonial celebration mentioned in historical DNB is not a second marriage."
+    },
+    {
+      "a": "matilda-of-boulogne",
+      "b": "stephen",
+      "research_id": "matilda-of-boulogne",
+      "url": "https://academic.oup.com/oxford-dictionary-of-national-biography/reference/63486/reference-article-abstract/581148625",
+      "status": "married",
+      "start": "",
+      "end": "",
+      "notes": "Marriage is explicit. The start remains blank because Oxford DNB and the saved Stephen reference give 1125, whereas the Matilda reference gives around 1120. No exact end is asserted by the saved spouse_link; Matilda's death is generally dated 1152, with a 1151 variant noted in the saved reference."
+    },
+    {
+      "a": "constance-duchess-of-brittany",
+      "b": "geoffrey-of-brittany",
+      "research_id": "constance-duchess-of-brittany",
+      "url": "https://www.britannica.com/biography/Geoffrey-IV-duke-of-Brittany",
+      "status": "married",
+      "start": "1181",
+      "end": "1186",
+      "notes": "Britannica explicitly attests the 1181 marriage. It ended at Geoffrey's death in 1186; saved accounts differ between 19 and 27 August, so no exact termination day is adopted."
+    },
+    {
+      "a": "elizabeth-de-burgh-countess-of-ulster",
+      "b": "lionel-of-antwerp",
+      "research_id": "elizabeth-de-burgh-countess-of-ulster",
+      "url": "https://www.dib.ie/biography/burgh-elizabeth-de-a1127",
+      "status": "married",
+      "start": "",
+      "end": "1363",
+      "notes": "Marriage to Lionel is explicit. The start remains blank because Dictionary of Irish Biography gives 9 September 1342, while the saved Encyclopedia.com entry gives 1352; the institutional biography is the stronger date source, but this manifest does not settle the disagreement. The end is Elizabeth's supported death year 1363."
+    },
+    {
+      "a": "edmund-mortimer-3rd-earl-of-march",
+      "b": "philippa-countess-of-ulster",
+      "research_id": "edmund-mortimer-3rd-earl-of-march",
+      "url": "https://www.oxforddnb.com/view/article/19342",
+      "status": "married",
+      "start": "",
+      "end": "",
+      "notes": "Deduplicated from explicit spouse_links in both records, including the University of Victoria attestation in Philippa's record. Oxford DNB and historical DNB give 1368; Philippa's saved biographical page gives 1369, so start is blank. End remains blank because Philippa's death date is uncertain: c. 1377 or 7 January 1378 are reported; the supplied 1382 lead is not adopted."
+    },
+    {
+      "a": "edmund-of-langley",
+      "b": "isabella-of-castile-duchess-of-york",
+      "research_id": "isabella-of-castile-duchess-of-york",
+      "url": "https://www.encyclopedia.com/women/encyclopedias-almanacs-transcripts-and-maps/isabel-castile-1355-1392",
+      "status": "married",
+      "start": "1372",
+      "end": "1392",
+      "notes": "The saved spouse_link explicitly attests marriage in 1372. The end is Isabella's death year 1392; no exact end day is settled. Richard's paternity question does not negate the documented marriage."
+    }
+  ],
+  "omitted_candidates": [],
+  "omitted_assertions": [
+    "No out-of-roster identity or relationship edge is added, even where saved sources name relatives. No marriage is inferred from shared children.",
+    "Stephen of Blois: his own father and additional source-named children William, Odo, and Matilda are unlinked; no exact birth date is asserted. Only the explicitly supported father link is added to existing King Stephen; existing Adela maternity is not duplicated.",
+    "Theobald: source-named wife Mathilde/Maud and children, including Henry and Adele, have no eligible IDs. Henry of Blois has no supported supplied spouse or child candidate.",
+    "Matilda of Boulogne: parents Eustace III and Mary, and additional children Baldwin and Matilda, have no supplied IDs. Her disputed marriage year and alternative death year are not settled.",
+    "Eustace: wife Constance of France has no eligible ID. Evidence of no children with her is not treated as proof of universal childlessness; the exact death day remains uncertain.",
+    "William: wife Isabel de Warenne has no eligible ID; exact birth, marriage, death day, and burial details are not settled. Sister Marie's succession is not a parent-child relationship.",
+    "Marie: Matthew of Alsace and daughters Ida and Matilda have no eligible IDs. Their marriage's dissolution/annulment date and characterization are not encoded as an out-of-roster edge.",
+    "Constance: parents Conan IV and Margaret of Huntingdon, the reported daughter Matilda, and later spouses and children are outside the roster. Geoffrey's disputed August 1186 death day is not adopted.",
+    "Arthur: no spouse or child edge is supported. A certain death on 3 April 1203, a settled death location, and a proved murder method or personal killer are not asserted; the saved evidence establishes disappearance and uncertain death traditions.",
+    "Eleanor: no spouse or child edge is added. Exact death day is not treated as settled; unmarried status is not used to infer childlessness.",
+    "Elizabeth de Burgh: William de Burgh and Maud have no supplied IDs. The contradictory marriage years 1342 and 1352 are kept in notes, not a settled edge start; only death year 1363 is adopted.",
+    "Philippa: the supplied 1382 death lead is not adopted; c. 1377 and 7 January 1378 remain qualified alternatives. Marriage years 1368 and 1369 are not settled. Additional children lack eligible IDs.",
+    "Edmund Mortimer: parents Roger, second Earl of March, and Philippa Montagu lack eligible IDs and must not be confused with accepted Roger, fourth Earl, or Philippa of Clarence. Other children are omitted; the 1351/1352 birth-year difference is retained.",
+    "Roger Mortimer: wife Eleanor Holland and source-named children have no eligible IDs. Neither 20 July nor 15 August 1398 is adopted as a settled death day, and inconsistent Ulster earldom ordinals are omitted from display.",
+    "Isabella: parents Pedro I and Maria de Padilla and daughter Constance are outside the roster. An exact death day is not adopted; the December date in the supplied lead is not promoted to verified evidence.",
+    "Edward: wife Philippa Mohun has no eligible ID. Birthplace and exact birth year are not settled; the supplied Norwich label is retained with the saved Oxford DNB naming caution. No child edge is added.",
+    "Richard: John Holland is not asserted as father; the Langley edge records legal/recorded lineage and does not settle biological paternity. About 20 July 1385 is a baptism estimate, not a verified birth day. No supplied spouse or child candidate is asserted."
+  ]
+}

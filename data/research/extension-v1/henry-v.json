@@ -1,0 +1,42 @@
+{
+  "id": "henry-v",
+  "name": "Henry V of England",
+  "parent_ids": [
+    "henry-iv"
+  ],
+  "birth": "1387 (exact date disputed; Westminster Abbey gives 16 September 1386, while Britannica gives September 16?, 1387)",
+  "death": "31 August 1422, Bois de Vincennes, France",
+  "type": "monarch",
+  "aliases": [
+    "Henry V",
+    "Henry, Prince of Wales",
+    "King of England"
+  ],
+  "notes": "English king of the House of Lancaster, reigning 1413–1422; also styled Prince of Wales before accession. Mother: verified Mary de Bohun; her record is not included in this selective extension.",
+  "sources": [
+    "https://www.britannica.com/biography/Henry-V-king-of-England",
+    "https://www.westminster-abbey.org/abbey-commemorations/royals/henry-v-and-catherine-de-valois",
+    "https://en.wikisource.org/wiki/1911_Encyclop%C3%A6dia_Britannica/Henry_V._of_England"
+  ],
+  "children_status": "unknown",
+  "uncertainty": "Birth year is generally given as 1387, but the exact date and even 1386 versus 1387 are disputed in the consulted sources; death date and father-child link are well supported.",
+  "mother_name": "Mary de Bohun",
+  "evidence": [
+    {
+      "url": "https://www.britannica.com/biography/Henry-V-king-of-England",
+      "title": "Henry V | Biography, Facts, Wife, & Significance",
+      "support": "Britannica identifies Henry V as king of England (1413–1422), son of Henry IV; it gives birth as September 16?, 1387, at Monmouth, and death as August 31, 1422, at Bois de Vincennes. Its early-life section names Mary de Bohun as his mother and records his creation as earl of Chester, duke of Cornwall, and prince of Wales in 1399."
+    },
+    {
+      "url": "https://www.westminster-abbey.org/abbey-commemorations/royals/henry-v-and-catherine-de-valois",
+      "title": "Henry V and Catherine de Valois",
+      "support": "Westminster Abbey identifies him as born at Monmouth Castle and the eldest son of Henry IV and Mary de Bohun, notes the disputed birth date tradition, records his succession in 1413, and gives his death at Vincennes on 31 August 1422."
+    },
+    {
+      "url": "https://en.wikisource.org/wiki/1911_Encyclop%C3%A6dia_Britannica/Henry_V._of_England",
+      "title": "1911 Encyclopædia Britannica: Henry V of England",
+      "support": "The historical Britannica entry identifies Henry V (1387–1422) as king of England and son of Henry IV by Mary de Bohun, born at Monmouth; it records his accession in 1413 and death at Bois de Vincennes on 31 August 1422."
+    }
+  ],
+  "verified": true
+}

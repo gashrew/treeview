@@ -1,0 +1,79 @@
+{
+  "id": "margaret-of-england-queen-of-scots",
+  "name": "Margaret of England, Queen of Scots, wife of Alexander III of Scotland",
+  "birth": "1240",
+  "death": "1275",
+  "type": "relative",
+  "notes": "Margaret was the eldest daughter and second child of Henry III of England and Eleanor of Provence. She married Alexander III of Scotland at York in December 1251 and was queen consort of Scotland. Exact dates vary among sources: Oxford Reference gives 5 October 1240 and 27 February 1275; the historical Dictionary of National Biography gives 5 October 1240 and 27 February 1275; Encyclopedia.com gives 29 September 1240 and 26 February 1275. She died at Cupar Castle and was buried at Dunfermline. Her three children are outside this batch and were not added as links.",
+  "children_status": "unknown",
+  "uncertainty": "Identity and both proposed parent links are securely supported. Exact birth and death days are disputed in the opened sources; compact fields retain the agreed years only. The reviewed sources discuss selected family relationships and do not establish complete lifetime offspring coverage.",
+  "father_name": "Henry III of England",
+  "mother_name": "Eleanor of Provence",
+  "coverage_note": "Reviewed Margaret's identity, parentage, marriage to Alexander III, dates, death place, burial, and the Royal Household's mention of her three children. No existing child IDs were proposed for this record; this is not a complete offspring census.",
+  "research_path": "/home/ubuntu/kinwindow/data/research/extension-v2/margaret-of-england-queen-of-scots.json",
+  "parent_ids": [
+    "henry-iii",
+    "eleanor-of-provence"
+  ],
+  "aliases": [
+    "Margaret Plantagenet",
+    "Margaret of Scotland",
+    "Margaret, Queen of Scots"
+  ],
+  "sources": [
+    "https://www.oxfordreference.com/display/10.1093/oi/authority.20110803100133711",
+    "https://www.oxforddnb.com/display/10.1093/ref:odnb/9780198614128.001.0001/odnb-9780198614128-e-18045",
+    "https://en.wikisource.org/wiki/Dictionary_of_National_Biography,_1885-1900/Margaret_(1240-1275)",
+    "https://epistolae.ctl.columbia.edu/woman/76.html",
+    "https://www.royal.uk/alexander-iii-r-1249-1286",
+    "https://www.encyclopedia.com/women/dictionaries-thesauruses-pictures-and-press-releases/margaret-1240-1275"
+  ],
+  "verified": true,
+  "evidence": [
+    {
+      "url": "https://www.oxfordreference.com/display/10.1093/oi/authority.20110803100133711",
+      "title": "Margaret - Oxford Reference, The Kings and Queens of Britain",
+      "support": "The opened Oxford Reference entry identifies Margaret (1240–1275) as queen of Scots and consort of Alexander III; it explicitly states she was born 5 October 1240, the eldest daughter of Henry III of England and Eleanor of Provence, married Alexander III on 26 December 1251, and died at Cupar on 27 February 1275."
+    },
+    {
+      "url": "https://www.oxforddnb.com/display/10.1093/ref:odnb/9780198614128.001.0001/odnb-9780198614128-e-18045",
+      "title": "Margaret (1240–1275), queen of Scots, consort of Alexander III - Oxford Dictionary of National Biography",
+      "support": "The opened search result identifies the Oxford DNB subject as Margaret of England (1240–1275), queen of Scots and consort of Alexander III, and states that she was the eldest daughter and second child of Henry III of England. The page itself exposed only its access/navigation shell, so the detailed entry text was not accessible; no claims beyond the displayed identification are attributed to the page."
+    },
+    {
+      "url": "https://en.wikisource.org/wiki/Dictionary_of_National_Biography,_1885-1900/Margaret_(1240-1275)",
+      "title": "Margaret (1240–1275) - Dictionary of National Biography, 1885–1900",
+      "support": "The opened historical DNB entry identifies Margaret as queen of Scots, eldest daughter and second child of Henry III and Eleanor of Provence; it records birth at Windsor on 5 October 1240, marriage to Alexander III at York on 20 December 1251, death at Cupar Castle on 27 February 1275, and burial at Dunfermline."
+    },
+    {
+      "url": "https://epistolae.ctl.columbia.edu/woman/76.html",
+      "title": "Eleanor of Provence - Epistolae, Columbia University",
+      "support": "The opened Columbia University entry states that Eleanor and Henry had five children, including Margaret (born 1240), who married Alexander III of Scotland in 1251. This directly supports Margaret's mother link to Eleanor of Provence and the parental pair with Henry III."
+    },
+    {
+      "url": "https://www.royal.uk/alexander-iii-r-1249-1286",
+      "title": "Alexander III (r. 1249–1286) - The Royal Family",
+      "support": "The opened Royal Household biography states that Alexander was married to Henry III's eldest daughter, Princess Margaret, on 26 December 1251, and that Margaret attended Edward I's coronation with Alexander in 1274 and died six months later. This independently supports the identity and marriage context of Margaret of England."
+    },
+    {
+      "url": "https://www.encyclopedia.com/women/dictionaries-thesauruses-pictures-and-press-releases/margaret-1240-1275",
+      "title": "Margaret (1240–1275) - Dictionary of Women Worldwide, Encyclopedia.com",
+      "support": "The opened reference entry identifies Margaret as Queen of Scots, born in 1240 and died in 1275; it names Henry III and Eleanor of Provence as her parents, gives 29 September 1240 and 26 February 1275 as alternate exact dates, records her marriage to Alexander III on 26 December 1251, and lists three children."
+    }
+  ],
+  "parent_links": [
+    {
+      "parent_id": "henry-iii",
+      "url": "https://www.oxfordreference.com/display/10.1093/oi/authority.20110803100133711",
+      "support": "Oxford Reference explicitly calls Margaret the eldest daughter of Henry III of England; the historical DNB entry independently calls her Henry III's eldest daughter and second child.",
+      "verified": true
+    },
+    {
+      "parent_id": "eleanor-of-provence",
+      "url": "https://epistolae.ctl.columbia.edu/woman/76.html",
+      "support": "Columbia University's opened Epistolae biography of Eleanor states that Eleanor and Henry had a daughter Margaret, born in 1240, who married Alexander III of Scotland; Oxford Reference also explicitly names Eleanor of Provence as Margaret's mother.",
+      "verified": true
+    }
+  ],
+  "child_links": []
+}

@@ -1,0 +1,54 @@
+{
+  "id": "mary-de-bohun",
+  "name": "Mary de Bohun, mother of Henry V",
+  "birth": "c. 1369–1370",
+  "death": "4 June 1394",
+  "type": "relative",
+  "notes": "Mary de Bohun was the first wife of Henry Bolingbroke, later Henry IV, and died before his accession, so she was never queen. Oxford DNB identifies her as the second daughter and coheir of Humphrey (IX) de Bohun, seventh earl of Hereford; her mother is named here as Joan FitzAlan. The opened sources differ on Henry V's birth year (Westminster Abbey gives 16 September 1386 as the now-agreed date, while Britannica's page displays 16 September 1387); this record uses Mary's date range from Oxford DNB and Westminster Abbey's explicit death date context.",
+  "children_status": "unknown",
+  "uncertainty": "Mary's birth is approximate in the opened Oxford DNB source (c. 1369–1394 lifespan); exact birth day is not established here. Reviewed evidence covers the proposed existing child Henry V, not a complete census of Mary's offspring.",
+  "father_name": "Humphrey (IX) de Bohun, 7th Earl of Hereford",
+  "mother_name": "Joan FitzAlan, Countess of Hereford",
+  "coverage_note": "Verified identity, approximate lifespan, marriage context, and the selected existing child link to Henry V. This is selected relationship coverage only and does not claim complete lifetime offspring coverage.",
+  "research_path": "/home/ubuntu/kinwindow/data/research/extension-v2/mary-de-bohun.json",
+  "parent_ids": [],
+  "aliases": [],
+  "sources": [
+    "https://academic.oup.com/oxford-dictionary-of-national-biography/reference/63486/reference-article-abstract/580667861?redirectedFrom=fulltext",
+    "https://www.westminster-abbey.org/abbey-commemorations/royals/henry-v-and-catherine-de-valois",
+    "https://www.britannica.com/biography/Henry-V-king-of-England",
+    "https://www.westminster-abbey.org/abbey-commemorations/royals/henry-iv"
+  ],
+  "verified": true,
+  "evidence": [
+    {
+      "url": "https://academic.oup.com/oxford-dictionary-of-national-biography/reference/63486/reference-article-abstract/580667861?redirectedFrom=fulltext",
+      "title": "Henry V: (1386–1422), king of England and lord of Ireland, and duke of Aquitaine — Oxford Dictionary of National Biography",
+      "support": "The opened extract identifies Henry V as the eldest son of Henry IV and his first wife Mary (c.1369–1394), identifies Mary as the second daughter and coheir of Humphrey (IX) de Bohun, and gives Henry's birth at Monmouth Castle on 16 September 1386. It also states that Henry's mother died in June 1394."
+    },
+    {
+      "url": "https://www.westminster-abbey.org/abbey-commemorations/royals/henry-v-and-catherine-de-valois",
+      "title": "Henry V and Catherine de Valois — Westminster Abbey",
+      "support": "The opened institutional biography explicitly says Henry was born at Monmouth Castle and was the eldest son of Henry IV and Mary de Bohun; it gives 16 September 1386 as the date historians now agree on and records his death in 1422."
+    },
+    {
+      "url": "https://www.britannica.com/biography/Henry-V-king-of-England",
+      "title": "Henry V — Encyclopaedia Britannica",
+      "support": "The opened Britannica biography explicitly states that Henry was the eldest son of Henry, earl of Derby (later Henry IV), by Mary de Bohun."
+    },
+    {
+      "url": "https://www.westminster-abbey.org/abbey-commemorations/royals/henry-iv",
+      "title": "Henry IV — Westminster Abbey",
+      "support": "The opened institutional biography states that Henry IV married Mary de Bohun at Arundel Castle in about 1380 and distinguishes her from his second wife, Joan of Navarre, confirming the identity and marital context of the mother named by the Henry V sources."
+    }
+  ],
+  "parent_links": [],
+  "child_links": [
+    {
+      "child_id": "henry-v",
+      "url": "https://www.westminster-abbey.org/abbey-commemorations/royals/henry-v-and-catherine-de-valois",
+      "support": "Westminster Abbey explicitly identifies Henry V as the eldest son of Henry IV and Mary de Bohun; this directly supports Mary de Bohun as Henry V's mother.",
+      "verified": true
+    }
+  ]
+}

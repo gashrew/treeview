@@ -1,0 +1,60 @@
+{
+  "id": "isabella-of-england-countess-of-bedford",
+  "name": "Isabella of England, daughter of Edward III and Philippa of Hainault, Countess of Bedford",
+  "birth": "16 June 1332",
+  "death": "1379",
+  "type": "relative",
+  "notes": "Oxford DNB identifies Isabella, Countess of Bedford, as the eldest daughter and second surviving child of Edward III and Philippa of Hainault, born at Woodstock on 16 June 1332. Westminster Abbey independently lists Isabel among Edward III and Philippa's children and identifies her as the child who married Enguerrand, Lord of Coucy. The opened sources support the proposed parent links. The Oxford DNB heading gives her lifespan as 1332–1379, but the opened material does not provide an exact death date; the display therefore retains the sourced year only. Hainault is the spelling used in the principal sources; Hainaut is a variant spelling.",
+  "children_status": "unknown",
+  "uncertainty": "Identity and both proposed parent links are securely supported. Exact death date is not established in the opened sources; Oxford DNB gives 1379 as the death year. This record does not assess a complete list of Isabella's offspring.",
+  "father_name": "Edward III of England",
+  "mother_name": "Philippa of Hainault",
+  "coverage_note": "Reviewed identity, birth, title, marriage evidence, and the two proposed parent links. No existing child IDs were proposed for this sibling record, and no complete lifetime offspring survey was undertaken; other relationships may remain outside this selected batch.",
+  "research_path": "/home/ubuntu/kinwindow/data/research/extension-v2/isabella-of-england-countess-of-bedford.json",
+  "parent_ids": [
+    "edward-iii",
+    "philippa-of-hainault"
+  ],
+  "aliases": [
+    "Isabella, Countess of Bedford",
+    "Isabella de Coucy"
+  ],
+  "sources": [
+    "https://academic.oup.com/oxford-dictionary-of-national-biography/reference/63486/reference-article/580780910",
+    "https://www.oxforddnb.com/display/10.1093/ref:odnb/9780198614128.001.0001/odnb-9780198614128-e-14485",
+    "https://www.westminster-abbey.org/abbey-commemorations/royals/edward-iii-and-philippa-of-hainault"
+  ],
+  "verified": true,
+  "evidence": [
+    {
+      "url": "https://academic.oup.com/oxford-dictionary-of-national-biography/reference/63486/reference-article/580780910",
+      "title": "Isabella, countess of Bedford: (1332–1379), princess — Oxford Dictionary of National Biography",
+      "support": "Opened Oxford DNB article by James L. Gillespie. It explicitly states that Isabella was the eldest daughter and second surviving child of Edward III and Philippa of Hainault, and that she was born at Woodstock on 16 June 1332. The article heading supplies the 1332–1379 lifespan and identifies her as Countess of Bedford."
+    },
+    {
+      "url": "https://www.oxforddnb.com/display/10.1093/ref:odnb/9780198614128.001.0001/odnb-9780198614128-e-14485",
+      "title": "Isabella, countess of Bedford: (1332–1379), princess — Oxford DNB entry",
+      "support": "Opened Oxford DNB access page and extract, which repeats the explicit identification of Isabella as Edward III and Philippa of Hainault's eldest daughter and gives her birth at Woodstock on 16 June 1332. The accessible extract also records Edward III's marriage negotiations involving Isabella."
+    },
+    {
+      "url": "https://www.westminster-abbey.org/abbey-commemorations/royals/edward-iii-and-philippa-of-hainault",
+      "title": "Edward III and Philippa of Hainault — Westminster Abbey",
+      "support": "Opened institutional Westminster Abbey biography. It states that Edward III and Philippa had seven sons and five daughters and, in the description of the children represented around Edward III's tomb, names Isabel as the child who married Enguerrand, Lord of Coucy. This independently supports Isabella's identity within Edward III and Philippa's family and her qualified identification."
+    }
+  ],
+  "parent_links": [
+    {
+      "parent_id": "edward-iii",
+      "url": "https://academic.oup.com/oxford-dictionary-of-national-biography/reference/63486/reference-article/580780910",
+      "support": "Oxford DNB explicitly states that Isabella, Countess of Bedford, was the eldest daughter and second surviving child of Edward III.",
+      "verified": true
+    },
+    {
+      "parent_id": "philippa-of-hainault",
+      "url": "https://academic.oup.com/oxford-dictionary-of-national-biography/reference/63486/reference-article/580780910",
+      "support": "Oxford DNB explicitly states that Isabella, Countess of Bedford, was the eldest daughter and second surviving child of Philippa of Hainault.",
+      "verified": true
+    }
+  ],
+  "child_links": []
+}

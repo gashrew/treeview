@@ -1,0 +1,60 @@
+{
+  "id": "edmund-of-woodstock",
+  "name": "Edmund of Woodstock, 1st Earl of Kent",
+  "birth": "5 Aug 1301",
+  "death": "19 Mar 1330",
+  "type": "relative",
+  "notes": "Edmund of Woodstock was the second son of Edward I by his second wife, Margaret of France, and was created Earl of Kent in 1321. He was executed outside Winchester in March 1330. Westminster Abbey identifies his wife as Margaret Wake and names their daughter Joan, known as the Fair Maid of Kent, but no child link is proposed here because this record's plan supplied no existing child IDs. The supplied parent IDs are retained only for the two explicitly verified parents.",
+  "children_status": "unknown",
+  "uncertainty": "Identity and the two proposed parent links are explicitly supported by Westminster Abbey and the historical Dictionary of National Biography. Britannica independently supports the Edmund of Woodstock identification and exact lifespan. Westminster Abbey gives only year-level birth/death fields on its page, while Britannica and the DNB give exact dates; no material disagreement was found. This is not a complete census of Edmund's offspring.",
+  "father_name": "Edward I of England",
+  "mother_name": "Margaret of France, second wife of Edward I",
+  "coverage_note": "Reviewed the identity, title, lifespan, parentage, and the selected offspring coverage stated in Westminster Abbey's biography, which names Joan and two sons. No existing child IDs were assigned in the plan, so child_links is empty; offspring coverage remains non-exhaustive.",
+  "research_path": "/home/ubuntu/kinwindow/data/research/extension-v2/edmund-of-woodstock.json",
+  "parent_ids": [
+    "edward-i",
+    "margaret-of-france"
+  ],
+  "aliases": [
+    "Edmund Plantagenet, 1st Earl of Kent",
+    "Edmund, 1st Earl of Kent"
+  ],
+  "sources": [
+    "https://www.westminster-abbey.org/abbey-commemorations/commemorations/edmund-1st-earl-of-kent",
+    "https://www.britannica.com/biography/Edmund-Plantagenet-1st-earl-of-Kent",
+    "https://en.wikisource.org/wiki/Dictionary_of_National_Biography,_1885-1900/Edmund_of_Woodstock"
+  ],
+  "verified": true,
+  "evidence": [
+    {
+      "url": "https://www.westminster-abbey.org/abbey-commemorations/commemorations/edmund-1st-earl-of-kent",
+      "title": "Edmund, 1st Earl of Kent — Westminster Abbey",
+      "support": "The opened Westminster Abbey biography identifies Edmund of Woodstock as the 1st Earl of Kent and the second son of Edward I by his second wife Margaret of France; it says he was born at Woodstock in 1301, was created Earl of Kent in 1321, died in March 1330, and names his daughter Joan among his children."
+    },
+    {
+      "url": "https://www.britannica.com/biography/Edmund-Plantagenet-1st-earl-of-Kent",
+      "title": "Edmund Plantagenet, 1st earl of Kent — Encyclopaedia Britannica",
+      "support": "The opened Britannica article gives the byname Edmund of Woodstock and the exact dates 5 August 1301 at Woodstock and 19 March 1330 at Winchester. It independently identifies him as the youngest brother of Edward II and a Plantagenet nobleman, corroborating the identity used here."
+    },
+    {
+      "url": "https://en.wikisource.org/wiki/Dictionary_of_National_Biography,_1885-1900/Edmund_of_Woodstock",
+      "title": "Edmund of Woodstock — Dictionary of National Biography, 1885–1900",
+      "support": "The opened historical DNB entry by Thomas Frederick Tout explicitly states that Edmund of Woodstock, Earl of Kent (1301–1330), was the youngest son of Edward I by his second wife Margaret of France and was born at Woodstock on 5 August 1301; it records his creation as Earl of Kent and execution on 19 March 1330."
+    }
+  ],
+  "parent_links": [
+    {
+      "parent_id": "edward-i",
+      "url": "https://www.westminster-abbey.org/abbey-commemorations/commemorations/edmund-1st-earl-of-kent",
+      "support": "Westminster Abbey explicitly says Edmund of Woodstock was the second son of Edward I.",
+      "verified": true
+    },
+    {
+      "parent_id": "margaret-of-france",
+      "url": "https://www.westminster-abbey.org/abbey-commemorations/commemorations/edmund-1st-earl-of-kent",
+      "support": "Westminster Abbey explicitly says Edmund was the second son of Edward I by his second wife Margaret of France.",
+      "verified": true
+    }
+  ],
+  "child_links": []
+}

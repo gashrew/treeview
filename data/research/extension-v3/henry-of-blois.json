@@ -1,0 +1,59 @@
+{
+  "id": "henry-of-blois",
+  "name": "Henry of Blois, Bishop of Winchester",
+  "parent_ids": [
+    "adela-of-normandy",
+    "stephen-count-of-blois"
+  ],
+  "birth": "c. 1096–c. 1099",
+  "death": "8 August 1171",
+  "type": "relative",
+  "aliases": [
+    "Henry de Blois",
+    "Henry of Winchester",
+    "Henry, Bishop of Winchester"
+  ],
+  "notes": "Henry of Blois was the fourth and youngest son of Stephen, Count of Blois, and Adela, daughter of William I of England; he was also a younger brother of King Stephen. The Oxford Dictionary of National Biography gives an estimated birth around 1096, while Encyclopaedia Britannica gives c. 1099, so the birth year remains approximate. He became abbot of Glastonbury in 1126 and was consecrated Bishop of Winchester on 17 November 1129; he retained both offices until his death. Britannica records his death at Winchester on 8 August 1171, and the older Dictionary of National Biography likewise records death on 8 August 1171. No spouse or child is asserted: the opened sources identify his ecclesiastical career and family of origin but do not establish a supplied spouse or supplied child candidate for this record.",
+  "sources": [
+    "https://academic.oup.com/oxford-dictionary-of-national-biography/reference/63486/reference-article/579645189",
+    "https://www.britannica.com/biography/Henry-of-Blois",
+    "https://en.wikisource.org/wiki/Dictionary_of_National_Biography,_1885-1900/Henry_of_Blois"
+  ],
+  "children_status": "unknown",
+  "uncertainty": "Birth is variously estimated as c. 1096 or c. 1099; exact birth date is unknown. The record is secure as the Bishop of Winchester and son of Stephen and Adela.",
+  "verified": true,
+  "coverage_note": "Identity, parentage, approximate birth, death, and principal offices were checked. No spouse or child link was added because no supplied spouse or child candidate was explicitly supported by the opened sources.",
+  "evidence": [
+    {
+      "url": "https://academic.oup.com/oxford-dictionary-of-national-biography/reference/63486/reference-article/579645189",
+      "title": "Blois, Henry de (c. 1096–1171), bishop of Winchester, Oxford Dictionary of National Biography",
+      "support": "The opened Oxford DNB extract identifies Henry as the fourth and youngest son of Étienne, count of Blois, and Adela, daughter of William I. It explains that the children’s birth dates are uncertain and places Henry’s birth at about 1096 or possibly about 1100. It records his appointment as abbot of Glastonbury in 1126, consecration as Bishop of Winchester on 17 November 1129, and continued plurality of the abbey and bishopric until his death in 1171."
+    },
+    {
+      "url": "https://www.britannica.com/biography/Henry-of-Blois",
+      "title": "Henry of Blois, Encyclopaedia Britannica",
+      "support": "The opened Britannica article gives Henry’s birth as about 1099 and death as 8 August 1171 at Winchester. It identifies him as Bishop of Winchester from 1129 and papal legate in England from 1139 to 1143, and explicitly states that he was the fourth son of Stephen, Count of Blois and Chartres, and Adela, daughter of William I the Conqueror. It also identifies him as a brother of King Stephen and records his abbacy of Glastonbury from 1126."
+    },
+    {
+      "url": "https://en.wikisource.org/wiki/Dictionary_of_National_Biography,_1885-1900/Henry_of_Blois",
+      "title": "Henry of Blois, Dictionary of National Biography 1885–1900",
+      "support": "The opened historical DNB entry identifies Henry as Bishop of Winchester, fourth son of Stephen, Count of Blois, and Adela, daughter of William the Conqueror, and brother of King Stephen. It records his Glastonbury abbacy from 1126, election to Winchester in October 1129, consecration on 17 November, and death on 8 August 1171."
+    }
+  ],
+  "parent_links": [
+    {
+      "parent_id": "adela-of-normandy",
+      "url": "https://academic.oup.com/oxford-dictionary-of-national-biography/reference/63486/reference-article/579645189",
+      "support": "The Oxford DNB explicitly states that Henry was the fourth and youngest son of Adela, daughter of William I.",
+      "verified": true
+    },
+    {
+      "parent_id": "stephen-count-of-blois",
+      "url": "https://academic.oup.com/oxford-dictionary-of-national-biography/reference/63486/reference-article/579645189",
+      "support": "The Oxford DNB explicitly states that Henry was the fourth and youngest son of Étienne, Count of Blois.",
+      "verified": true
+    }
+  ],
+  "child_links": [],
+  "spouse_links": []
+}

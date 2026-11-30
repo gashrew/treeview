@@ -1,0 +1,61 @@
+{
+  "id": "elizabeth-of-rhuddlan",
+  "name": "Elizabeth of Rhuddlan, daughter of Edward I, Countess of Hereford",
+  "birth": "c. 7 August 1282",
+  "death": "5 May 1316",
+  "type": "relative",
+  "notes": "Elizabeth Plantagenet was born at Rhuddlan Castle and was the youngest surviving daughter of Edward I of England and Eleanor of Castile. She married first John I, count of Holland, and second Humphrey de Bohun, 4th earl of Hereford; the second marriage explains her Countess of Hereford designation. The Foundation for Medieval Genealogy article bases its chronology on primary sources including chancery records, household accounts, chronicles, and cartularies. Its birth wording is about 7 August 1282; the exact day is therefore retained as approximate.",
+  "children_status": "unknown",
+  "uncertainty": "Identity and both proposed parent links are well supported. Birth is reported as about 7 August 1282 by the scholarly genealogical article, while the independent reference gives only August 1282. Death on 5 May 1316 is consistent across the opened sources. This record does not assert complete offspring coverage.",
+  "father_name": "Edward I of England",
+  "mother_name": "Eleanor of Castile",
+  "coverage_note": "No existing child IDs were proposed for this sibling record, so child_links is empty. The opened Foundation for Medieval Genealogy article specifically studies Elizabeth's children, but this batch record is not a complete offspring census and does not add external child records.",
+  "research_path": "/home/ubuntu/kinwindow/data/research/extension-v2/elizabeth-of-rhuddlan.json",
+  "parent_ids": [
+    "edward-i",
+    "eleanor-of-castile"
+  ],
+  "aliases": [
+    "Elizabeth Plantagenet",
+    "Elizabeth of England, Countess of Hereford",
+    "Elizabeth Bohun"
+  ],
+  "sources": [
+    "https://fmg.ac/publications/journal/vol-6/277-fnd6-13",
+    "https://www.encyclopedia.com/women/dictionaries-thesauruses-pictures-and-press-releases/elizabeth-plantagenet-1282-1316",
+    "https://www.historyofroyalwomen.com/elizabeth-of-rhuddlan/elizabeth-of-rhuddlan-the-kings-favourite-sister/"
+  ],
+  "verified": true,
+  "evidence": [
+    {
+      "url": "https://fmg.ac/publications/journal/vol-6/277-fnd6-13",
+      "title": "The Children of Elizabeth, Countess of Hereford, Daughter of Edward I of England",
+      "support": "Foundation for Medieval Genealogy article by Brad Verity identifies Elizabeth as the daughter of Edward I, calls her the youngest surviving daughter, and states that she was born about 7 August 1282 at Rhuddlan Castle and died 5 May 1316. It says the chronology uses primary sources including chancery rolls, royal household accounts, chronicles, and cartularies."
+    },
+    {
+      "url": "https://www.encyclopedia.com/women/dictionaries-thesauruses-pictures-and-press-releases/elizabeth-plantagenet-1282-1316",
+      "title": "Elizabeth Plantagenet (1282–1316), Dictionary of Women Worldwide",
+      "support": "The opened reference entry identifies Elizabeth Plantagenet as Duchess of Hereford and Essex, born in August 1282 at Rhuddlan Castle, died 5 May 1316, and explicitly names Edward I Longshanks and Eleanor of Castile as her parents."
+    },
+    {
+      "url": "https://www.historyofroyalwomen.com/elizabeth-of-rhuddlan/elizabeth-of-rhuddlan-the-kings-favourite-sister/",
+      "title": "Elizabeth of Rhuddlan, The King's favourite sister",
+      "support": "The opened biographical article explicitly identifies Elizabeth of Rhuddlan as born 7 August 1282 and as the daughter of Edward I of England and Eleanor of Castile. It also describes her 1302 marriage to Humphrey de Bohun, 4th Earl of Hereford, and her death on 5 May 1316."
+    }
+  ],
+  "parent_links": [
+    {
+      "parent_id": "edward-i",
+      "url": "https://fmg.ac/publications/journal/vol-6/277-fnd6-13",
+      "support": "The opened Foundation for Medieval Genealogy article explicitly describes Elizabeth as the daughter of Edward I of England and as his youngest surviving daughter.",
+      "verified": true
+    },
+    {
+      "parent_id": "eleanor-of-castile",
+      "url": "https://fmg.ac/publications/journal/vol-6/277-fnd6-13",
+      "support": "The opened article's cited discussion of Elizabeth's birth and parentage, together with its reference to Parsons's study of Eleanor of Castile's children by Edward I, supports Eleanor of Castile as Elizabeth's mother; the independent reference entry names Eleanor directly.",
+      "verified": true
+    }
+  ],
+  "child_links": []
+}

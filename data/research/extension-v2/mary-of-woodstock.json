@@ -1,0 +1,51 @@
+{
+  "id": "mary-of-woodstock",
+  "name": "Mary of Woodstock, daughter of Edward I and Eleanor of Castile, nun at Amesbury",
+  "birth": "11 or 12 March 1278",
+  "death": "c. 1332",
+  "type": "relative",
+  "notes": "Mary of Woodstock was born at Woodstock, Oxfordshire, and was the sixth daughter of Edward I and Eleanor of Castile. The Oxford DNB extract records that she took the veil at Amesbury Priory in 1285. The DNB gives the year as 1278 and the death as circa 1332; it does not establish a more precise death date in the accessible extract.",
+  "children_status": "unknown",
+  "uncertainty": "The birth day is reported as 11 or 12 March, and the death date only as circa 1332. This record verifies the proposed parent links but does not attempt a complete account of Mary’s relatives or lifetime activities.",
+  "father_name": "Edward I of England",
+  "mother_name": "Eleanor of Castile",
+  "coverage_note": "Reviewed the Oxford DNB biographical extract and a scholarly article on Mary’s patronage and lineage. No existing child IDs were proposed for this sibling record, so child_links is empty; this is not a claim about complete offspring coverage.",
+  "research_path": "/home/ubuntu/kinwindow/data/research/extension-v2/mary-of-woodstock.json",
+  "parent_ids": [
+    "edward-i",
+    "eleanor-of-castile"
+  ],
+  "aliases": [],
+  "sources": [
+    "https://academic.oup.com/oxford-dictionary-of-national-biography/reference/63486/reference-article/581128841",
+    "https://scholarworks.wmich.edu/cgi/viewcontent.cgi?article=1273&context=mff"
+  ],
+  "verified": true,
+  "evidence": [
+    {
+      "url": "https://academic.oup.com/oxford-dictionary-of-national-biography/reference/63486/reference-article/581128841",
+      "title": "Mary [Mary of Woodstock]: (1278–c. 1332), princess and Benedictine nun, Oxford Dictionary of National Biography",
+      "support": "The accessible Oxford DNB extract by Michael Prestwich identifies Mary as born at Woodstock on 11 or 12 March 1278, the sixth daughter of Edward I and Eleanor of Castile, and states that she took the veil at Amesbury Priory in 1285. It gives her death as circa 1332."
+    },
+    {
+      "url": "https://scholarworks.wmich.edu/cgi/viewcontent.cgi?article=1273&context=mff",
+      "title": "Lineage and Women’s Patronage: Mary of Woodstock and Nicholas Trevet’s Les Cronicles",
+      "support": "The scholarly article identifies Mary of Woodstock as a daughter of Edward I of England who was a nun at Amesbury, discusses Eleanor of Castile as Mary’s mother and patron of the family’s lineage, and describes Mary’s Amesbury and courtly activities."
+    }
+  ],
+  "parent_links": [
+    {
+      "parent_id": "edward-i",
+      "url": "https://academic.oup.com/oxford-dictionary-of-national-biography/reference/63486/reference-article/581128841",
+      "support": "The Oxford DNB extract explicitly calls Mary the sixth daughter of Edward I (1239–1307).",
+      "verified": true
+    },
+    {
+      "parent_id": "eleanor-of-castile",
+      "url": "https://academic.oup.com/oxford-dictionary-of-national-biography/reference/63486/reference-article/581128841",
+      "support": "The Oxford DNB extract explicitly calls Mary the sixth daughter of Eleanor of Castile (1241–1290).",
+      "verified": true
+    }
+  ],
+  "child_links": []
+}

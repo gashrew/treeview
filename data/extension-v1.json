@@ -1,0 +1,75 @@
+{
+  "version": 1,
+  "research_date": "2026-11-29",
+  "base_csv": "seed-v1.csv",
+  "records_directory": "research/extension-v1",
+  "scope": "Selected descendants of John through Henry VI, a Black Prince to Richard II fork, and selected siblings. Mothers are identified in notes where their records are not included. This is not complete offspring coverage.",
+  "records": [
+    { "id": "henry-iii", "parent_id": "john", "type": "monarch" },
+    {
+      "id": "richard-of-cornwall",
+      "parent_id": "john",
+      "type": "relative",
+      "birth": "1209"
+    },
+    {
+      "id": "eleanor-of-england-countess-of-leicester",
+      "parent_id": "john",
+      "type": "relative"
+    },
+    {
+      "id": "edward-i",
+      "parent_id": "henry-iii",
+      "type": "monarch",
+      "birth": "June 1239",
+      "death": "7 July 1307"
+    },
+    { "id": "edmund-crouchback", "parent_id": "henry-iii", "type": "relative" },
+    {
+      "id": "joan-of-acre",
+      "parent_id": "edward-i",
+      "type": "relative",
+      "birth": "spring 1272"
+    },
+    {
+      "id": "edward-ii",
+      "parent_id": "edward-i",
+      "type": "monarch",
+      "birth": "25 April 1284",
+      "death": "September 1327"
+    },
+    { "id": "edward-iii", "parent_id": "edward-ii", "type": "monarch" },
+    { "id": "john-of-eltham", "parent_id": "edward-ii", "type": "relative" },
+    {
+      "id": "edward-black-prince",
+      "parent_id": "edward-iii",
+      "type": "relative"
+    },
+    {
+      "id": "lionel-of-antwerp",
+      "parent_id": "edward-iii",
+      "type": "relative"
+    },
+    { "id": "john-of-gaunt", "parent_id": "edward-iii", "type": "relative" },
+    {
+      "id": "richard-ii",
+      "parent_id": "edward-black-prince",
+      "type": "monarch"
+    },
+    {
+      "id": "henry-iv",
+      "parent_id": "john-of-gaunt",
+      "type": "monarch",
+      "birth": "1366 or 1367",
+      "death": "20 March 1413"
+    },
+    {
+      "id": "henry-v",
+      "parent_id": "henry-iv",
+      "type": "monarch",
+      "birth": "1386 or 1387",
+      "death": "31 August 1422"
+    },
+    { "id": "henry-vi", "parent_id": "henry-v", "type": "monarch" }
+  ]
+}

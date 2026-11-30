@@ -1,0 +1,62 @@
+{
+  "id": "eleanor-fair-maid-of-brittany",
+  "name": "Eleanor of Brittany (Fair Maid)",
+  "parent_ids": [
+    "geoffrey-of-brittany",
+    "constance-duchess-of-brittany"
+  ],
+  "birth": "1182–1184",
+  "death": "1241",
+  "type": "relative",
+  "aliases": [
+    "Eleanor of Brittany",
+    "Eleanor Plantagenet",
+    "Eleanor the Maid of Brittany",
+    "Fair Maid of Brittany",
+    "Damsel of Brittany",
+    "Pearl of Brittany"
+  ],
+  "notes": "Eleanor was the elder daughter of Geoffrey, duke of Brittany, and Constance, duchess of Brittany, and sister of Arthur, duke of Brittany. Oxford DNB dates her birth as 1182x4 and confirms that she was captured at Mirebeau with Arthur in August 1202 by her uncle King John. She remained unmarried and was held in royal custody during John’s and Henry III’s reigns; the opened sources do not establish any spouse or children. The supplied parent candidates are therefore verified; no unlisted parents, spouse, or child is asserted. Sources disagree or differ in precision on dates: Oxford DNB gives 1182x4–1241, while Encyclopedia.com gives 1184 and 12 August 1241; the latter exact death date is retained only as a qualified source-reported date, not as settled fact.",
+  "sources": [
+    "https://academic.oup.com/oxford-dictionary-of-national-biography/reference/63486/reference-article/580288933",
+    "https://www.encyclopedia.com/women/encyclopedias-almanacs-transcripts-and-maps/eleanor-maid-brittany-1184-1241",
+    "https://www.englishmonarchs.co.uk/plantagenet_99.html"
+  ],
+  "children_status": "unknown",
+  "uncertainty": "Birth is given by Oxford DNB as 1182x4 and by Encyclopedia.com/English Monarchs as about 1184. Death is securely in 1241, but the opened sources differ in precision: Encyclopedia.com says 12 August, while Oxford DNB gives only 1241 in the heading. The sources establish that she remained unmarried, but this record does not infer a childlessness claim beyond the absence of documented children in the opened material.",
+  "verified": true,
+  "coverage_note": "Research covers Eleanor’s identity, authorized parentage, date range, unmarried status, and captivity under John with continuation under Henry III. No spouse or child candidate was supplied or supported for assertion.",
+  "evidence": [
+    {
+      "url": "https://academic.oup.com/oxford-dictionary-of-national-biography/reference/63486/reference-article/580288933",
+      "title": "Eleanor [Eleanor of Brittany], suo jure duchess of Brittany (1182x4–1241), princess — Oxford Dictionary of National Biography",
+      "support": "The Oxford DNB entry identifies Eleanor as the elder daughter of Geoffrey, duke of Brittany, and Constance, duchess of Brittany, and sister of Arthur, duke of Brittany. Its heading dates her 1182x4–1241. The entry states that she was captured at Mirebeau with Arthur in August 1202 by her uncle King John."
+    },
+    {
+      "url": "https://www.encyclopedia.com/women/encyclopedias-almanacs-transcripts-and-maps/eleanor-maid-brittany-1184-1241",
+      "title": "Eleanor, the Maid of Brittany (1184–1241) — Women in World History: A Biographical Encyclopedia",
+      "support": "The reference entry identifies Eleanor as born in 1184 and dying on August 12, 1241; names her as the daughter of Geoffrey Plantagenet, duke of Brittany, and Constance of Brittany; and says she was imprisoned by her uncle John because of the succession conflict involving Arthur. It also records the aliases Damsel/Pearl/Maid of Brittany and Eleanor Plantagenet."
+    },
+    {
+      "url": "https://www.englishmonarchs.co.uk/plantagenet_99.html",
+      "title": "A history of Eleanor of Brittany — English Monarchs",
+      "support": "This biographical account calls Eleanor the Fair Maid of Brittany, places her birth circa 1184, and identifies her as the first child of Geoffrey, duke of Brittany, and Constance. It describes her confinement after John captured Arthur at Mirebeau, her imprisonment at Bristol and Corfe, and continued custody under Henry III; it states that she died in 1241 after taking the veil and was initially buried at St James’s Priory, Bristol, before reburial at Amesbury."
+    }
+  ],
+  "parent_links": [
+    {
+      "parent_id": "geoffrey-of-brittany",
+      "url": "https://academic.oup.com/oxford-dictionary-of-national-biography/reference/63486/reference-article/580288933",
+      "support": "Oxford DNB explicitly identifies Eleanor as the elder daughter of Geoffrey, duke of Brittany.",
+      "verified": true
+    },
+    {
+      "parent_id": "constance-duchess-of-brittany",
+      "url": "https://academic.oup.com/oxford-dictionary-of-national-biography/reference/63486/reference-article/580288933",
+      "support": "Oxford DNB explicitly identifies Eleanor as the elder daughter of Constance, duchess of Brittany.",
+      "verified": true
+    }
+  ],
+  "child_links": [],
+  "spouse_links": []
+}

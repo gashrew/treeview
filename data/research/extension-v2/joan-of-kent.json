@@ -1,0 +1,60 @@
+{
+  "id": "joan-of-kent",
+  "name": "Joan of Kent",
+  "birth": "c. 1328",
+  "death": "1385",
+  "type": "relative",
+  "notes": "Joan of Kent was a fourteenth-century English noblewoman, later countess of Kent and wife of Edward the Black Prince. The reviewed sources identify her father as Edmund of Woodstock, 1st Earl of Kent, and her mother as Margaret Wake; Margaret is named here as an external parent because she is not an included dataset record. Dates remain approximate: the Institute of Historical Research gives c. 1328–1385, while the scholarly review gives birth about 1328 and death in 1385. This record distinguishes Edmund of Woodstock from Edmund of Langley.",
+  "children_status": "unknown",
+  "uncertainty": "Identity and the proposed father link are securely supported by the reviewed institutional and scholarly sources. Joan's birth is approximate (about 1328); the reviewed sources support death in 1385. Child coverage is limited to the selected existing child Richard II and is not a complete census of Joan's offspring.",
+  "father_name": "Edmund of Woodstock, 1st Earl of Kent",
+  "mother_name": "Margaret Wake",
+  "coverage_note": "Reviewed identity, parentage, and the selected existing child link to Richard II. The sources also mention Joan's children by Thomas Holland and Edward the Black Prince, but this batch records only the requested included child Richard II. No claim of complete lifetime offspring coverage is made; other children and source-level disagreements remain outside this selected coverage.",
+  "research_path": "/home/ubuntu/kinwindow/data/research/extension-v2/joan-of-kent.json",
+  "parent_ids": [
+    "edmund-of-woodstock"
+  ],
+  "aliases": [
+    "Joan Plantagenet",
+    "Joan Holland"
+  ],
+  "sources": [
+    "https://archives.history.ac.uk/richardII/joan.html",
+    "https://scholarworks.iu.edu/journals/index.php/tmr/article/view/24226",
+    "https://www.britannica.com/biography/Richard-II-king-of-England"
+  ],
+  "verified": true,
+  "evidence": [
+    {
+      "url": "https://archives.history.ac.uk/richardII/joan.html",
+      "title": "Joan of Kent — Institute of Historical Research, Richard II project",
+      "support": "The opened institutional page identifies Joan of Kent as Richard II's mother, dates her to c. 1328–1385, and states that her father was Edmund of Woodstock, earl of Kent. It also describes her marriage to Edward the Black Prince and the birth of Richard of Bordeaux on 6 January 1367, who became his father's heir."
+    },
+    {
+      "url": "https://scholarworks.iu.edu/journals/index.php/tmr/article/view/24226",
+      "title": "17.12.02, Goodman, Joan, the Fair Maid of Kent — The Medieval Review",
+      "support": "The opened scholarly review states that Joan was born about 1328, was the daughter and eventual heiress of Edmund of Woodstock, earl of Kent, and Margaret, and that her second marriage produced Richard, the future Richard II. It gives her death as 1385 and notes that she was the king's mother."
+    },
+    {
+      "url": "https://www.britannica.com/biography/Richard-II-king-of-England",
+      "title": "Richard II — Encyclopaedia Britannica",
+      "support": "The opened Britannica biography explicitly states that Richard II was the younger and only surviving son of Edward the Black Prince and his wife Joan of Kent; it gives Richard's birth as 6 January 1367 and identifies the article as written by medieval historian Nigel Saul and fact-checked by Britannica editors."
+    }
+  ],
+  "parent_links": [
+    {
+      "parent_id": "edmund-of-woodstock",
+      "url": "https://archives.history.ac.uk/richardII/joan.html",
+      "support": "The opened Institute of Historical Research page explicitly says that Joan of Kent's father was Edmund of Woodstock, earl of Kent. The scholarly review independently identifies her as the daughter and eventual heiress of Edmund of Woodstock, earl of Kent.",
+      "verified": true
+    }
+  ],
+  "child_links": [
+    {
+      "child_id": "richard-ii",
+      "url": "https://www.britannica.com/biography/Richard-II-king-of-England",
+      "support": "The opened Britannica biography explicitly states that Richard II was the son of Edward the Black Prince and his wife Joan of Kent. The Institute of Historical Research page independently identifies Joan as Richard II's mother and describes Richard of Bordeaux, born 6 January 1367, as the Black Prince's heir.",
+      "verified": true
+    }
+  ]
+}

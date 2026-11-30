@@ -1,0 +1,70 @@
+{
+  "research_date": "2026-11-29",
+  "scope": "One sourced family example for the first relationship-map view; not a replacement canonical batch.",
+  "identity_note": "Richard II's mother is the existing Joan of Kent record, daughter of Edmund of Woodstock. The user's possible Joan of Woodstock label is not used to create an invented person.",
+  "evidence": [
+    {
+      "url": "https://archives.history.ac.uk/richardII/joan.html",
+      "title": "Joan of Kent — Institute of Historical Research and Royal Holloway, Richard II's treasure",
+      "support": "Opened full institutional page: Joan was Richard II's mother and daughter of Edmund of Woodstock. It describes her first marriage with Sir Thomas Holland in 1340, William Montagu's subsequent marriage to her during Holland's absence, Holland's successful papal petition by 1349, and Holland's death in 1360. It describes her autumn 1361 marriage to the Black Prince, Richard's birth on 6 January 1367, and the prince's death in 1376. It also states that Joan had children by both Holland and the Black Prince; only existing Richard II is linked as a child in this limited example."
+    },
+    {
+      "url": "https://scholarworks.iu.edu/journals/index.php/tmr/article/view/24226",
+      "title": "Nigel Saul, review of Anthony Goodman, Joan, the Fair Maid of Kent — The Medieval Review, 2017",
+      "support": "Opened full scholarly review: clandestine Holland marriage in 1340; ceremonial William Montagu marriage in winter 1340–41; papal case initiated in 1347; Montagu marriage declared null and void in 1349, with Holland union duly solemnised; Holland died in December 1360; Black Prince marriage in 1361 produced Edward and Richard, the future Richard II. The review's Edward birth year differs from the institutional page, so this child is not newly inserted."
+    }
+  ],
+  "new_people": [
+    {
+      "id": "thomas-holland-earl-of-kent",
+      "name": "Thomas Holland, Earl of Kent",
+      "birth": "",
+      "death": "1360",
+      "type": "relative",
+      "aliases": ["Sir Thomas Holland", "Thomas Holand"],
+      "notes": "Joan of Kent's first husband. Their clandestine marriage was contracted in 1340 and upheld in the papal proceedings that ended in 1349. He assumed the courtesy title Earl of Kent after Joan inherited that title, and died in 1360. This example adds no parents or children for him: their omission is missing data, not an assertion of childlessness.",
+      "sources": ["https://archives.history.ac.uk/richardII/joan.html", "https://scholarworks.iu.edu/journals/index.php/tmr/article/view/24226"],
+      "uncertainty": "Birth date and ancestry are not established by the reviewed example sources. Child coverage is intentionally incomplete."
+    },
+    {
+      "id": "william-montagu-earl-of-salisbury",
+      "name": "William Montagu, Earl of Salisbury",
+      "birth": "",
+      "death": "",
+      "type": "relative",
+      "aliases": [],
+      "notes": "William Montagu, the Earl of Salisbury's son at the time of his ceremonial marriage to Joan of Kent in winter 1340–41, subsequently held that title. Their marriage was declared null and void in 1349 when Joan's earlier marriage to Thomas Holland was upheld. This is labelled annulled rather than a settled continuing marriage. Lifespan and parent records are outside this limited example.",
+      "sources": ["https://archives.history.ac.uk/richardII/joan.html", "https://scholarworks.iu.edu/journals/index.php/tmr/article/view/24226"],
+      "uncertainty": "The institutional page uses 1340 broadly, while the scholarly review specifies winter 1340–41. Lifespan dates are left blank rather than invented."
+    }
+  ],
+  "marriages": [
+    {
+      "a": "joan-of-kent",
+      "b": "thomas-holland-earl-of-kent",
+      "start": "1340",
+      "end": "1360",
+      "status": "married",
+      "notes": "Clandestine first marriage in 1340; upheld and solemnised in 1349 after the papal case. Holland died in 1360. Other children by this union are not yet included.",
+      "sources": ["https://archives.history.ac.uk/richardII/joan.html", "https://scholarworks.iu.edu/journals/index.php/tmr/article/view/24226"]
+    },
+    {
+      "a": "joan-of-kent",
+      "b": "william-montagu-earl-of-salisbury",
+      "start": "1340–1341",
+      "end": "1349",
+      "status": "annulled",
+      "notes": "Ceremonial marriage in winter 1340–41 while Holland was abroad. Declared null and void in 1349 because Joan's earlier Holland marriage was upheld. It is not represented as a simple divorce or an unquestioned continuing marriage.",
+      "sources": ["https://scholarworks.iu.edu/journals/index.php/tmr/article/view/24226", "https://archives.history.ac.uk/richardII/joan.html"]
+    },
+    {
+      "a": "joan-of-kent",
+      "b": "edward-black-prince",
+      "start": "1361",
+      "end": "1376",
+      "status": "married",
+      "notes": "Married in autumn 1361. They were Richard II's parents. The Black Prince died in 1376. Their other son is not newly added because the reviewed sources disagree on his birth year.",
+      "sources": ["https://archives.history.ac.uk/richardII/joan.html", "https://scholarworks.iu.edu/journals/index.php/tmr/article/view/24226"]
+    }
+  ]
+}

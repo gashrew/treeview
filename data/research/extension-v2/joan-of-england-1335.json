@@ -1,0 +1,53 @@
+{
+  "id": "joan-of-england-1335",
+  "name": "Joan of England, daughter of Edward III and Philippa of Hainault, died 1348",
+  "birth": "1335",
+  "death": "2 September 1348",
+  "type": "relative",
+  "notes": "Joan was a daughter of Edward III and Philippa of Hainault. Westminster Abbey states that she was born in 1335 and died on 2 September 1348 while en route to Spain to marry Pedro of Castile. The Cambridge University Heraldic & Genealogical Society family group for Edward III and Philippa lists Joan as their third child, born 1335 and died 2 September 1348. No exact birth day or month is supplied by these opened sources.",
+  "children_status": "unknown",
+  "uncertainty": "Identity and both proposed parent links are securely supported by the opened institutional and scholarly-genealogical sources. The exact birth date is not established here beyond 1335. This record does not assert complete offspring coverage; no children were proposed or reviewed for this subject.",
+  "father_name": "Edward III of England",
+  "mother_name": "Philippa of Hainault",
+  "coverage_note": "Reviewed identity, birth/death, and both proposed parent links. There are no existing_child_ids for this candidate, so no child-link research was required. Offspring coverage is not applicable and is not claimed to be complete.",
+  "research_path": "/home/ubuntu/kinwindow/data/research/extension-v2/joan-of-england-1335.json",
+  "parent_ids": [
+    "edward-iii",
+    "philippa-of-hainault"
+  ],
+  "aliases": [
+    "Joan Plantagenet"
+  ],
+  "sources": [
+    "https://www.westminster-abbey.org/abbey-commemorations/royals/joan-daughter-of-edward-iii",
+    "https://www.cuhags.cam/gen/tng/familygroup.php?familyID=F228&tree=tree1"
+  ],
+  "verified": true,
+  "evidence": [
+    {
+      "url": "https://www.westminster-abbey.org/abbey-commemorations/royals/joan-daughter-of-edward-iii",
+      "title": "Joan, daughter of Edward III",
+      "support": "Westminster Abbey explicitly identifies Joan as a daughter of Edward III and Philippa of Hainault, and states that she was born in 1335 and died on 2 September 1348 en route to Spain to marry Pedro of Castile."
+    },
+    {
+      "url": "https://www.cuhags.cam/gen/tng/familygroup.php?familyID=F228&tree=tree1",
+      "title": "Family: Edward III (Plantagenet), King of England / Philippa (Avesnes), of Hainault",
+      "support": "The Cambridge University Heraldic & Genealogical Society family group identifies Edward III as father and Philippa of Hainault as mother, then lists Joan (Plantagenet) as Child 3 with birth year 1335 and death date 2 September 1348. The page cites Charles Cawley’s Medieval Lands as its source."
+    }
+  ],
+  "parent_links": [
+    {
+      "parent_id": "edward-iii",
+      "url": "https://www.westminster-abbey.org/abbey-commemorations/royals/joan-daughter-of-edward-iii",
+      "support": "Westminster Abbey explicitly calls Joan a daughter of Edward III.",
+      "verified": true
+    },
+    {
+      "parent_id": "philippa-of-hainault",
+      "url": "https://www.westminster-abbey.org/abbey-commemorations/royals/joan-daughter-of-edward-iii",
+      "support": "Westminster Abbey explicitly identifies Joan as a daughter of Edward III and Philippa of Hainault.",
+      "verified": true
+    }
+  ],
+  "child_links": []
+}

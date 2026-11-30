@@ -1,0 +1,54 @@
+{
+  "id": "isabella-of-england-empress",
+  "name": "Isabella of England, daughter of John, wife of Emperor Frederick II",
+  "birth": "1214",
+  "death": "1 December 1241",
+  "type": "relative",
+  "notes": "Isabella [Elizabeth, Isabella of England] was the second daughter and fourth child of John, king of England, and Isabella of Angoulême, and became the third wife of Frederick II, Holy Roman Emperor. Oxford DNB gives her lifespan as 1214–1241 and confirms both proposed parents; the secondary biographical reference gives birth in Gloucester and death on 1 December 1241, while reporting the marriage on 15 July 1235 (some sources give 20 July). No external parent records are invented; no selected children are linked in this batch.",
+  "children_status": "unknown",
+  "uncertainty": "Birth and death years are secure in the Oxford DNB identification, but the exact birth date is not supplied there. The secondary reference gives 1 December 1241 for death and notes a disagreement of 15 versus 20 July 1235 for the marriage date. This record does not claim a complete census of Isabella's offspring.",
+  "father_name": "John, King of England",
+  "mother_name": "Isabella of Angoulême",
+  "coverage_note": "Identity, both proposed parent links, and the marriage to Frederick II were reviewed. No existing child IDs were proposed for this person, so no child links were assessed; offspring coverage is intentionally not complete.",
+  "research_path": "/home/ubuntu/kinwindow/data/research/extension-v2/isabella-of-england-empress.json",
+  "parent_ids": [
+    "john",
+    "isabella-of-angouleme"
+  ],
+  "aliases": [
+    "Elizabeth of England",
+    "Isabel Plantagenet"
+  ],
+  "sources": [
+    "https://www.oxforddnb.com/abstract/10.1093/ref:odnb/9780198614128.001.0001/odnb-9780198614128-e-14482",
+    "https://www.encyclopedia.com/women/encyclopedias-almanacs-transcripts-and-maps/isabella-england-1214-1241"
+  ],
+  "verified": true,
+  "evidence": [
+    {
+      "url": "https://www.oxforddnb.com/abstract/10.1093/ref:odnb/9780198614128.001.0001/odnb-9780198614128-e-14482",
+      "title": "Isabella [Elizabeth, Isabella of England]: (1214–1241), empress, consort of Frederick II — Oxford Dictionary of National Biography",
+      "support": "The opened Oxford DNB extract identifies Isabella as an empress and consort of Frederick II, gives 1214–1241, and explicitly states that she was the second daughter and fourth child of John, king of England, and his queen Isabella of Angoulême."
+    },
+    {
+      "url": "https://www.encyclopedia.com/women/encyclopedias-almanacs-transcripts-and-maps/isabella-england-1214-1241",
+      "title": "Isabella of England (1214–1241) — Women in World History, Encyclopedia.com",
+      "support": "The opened entry independently identifies Isabella as born in 1214 at Gloucester and dead on 1 December 1241, daughter of John I Lackland and Isabella of Angoulême, and says she became Frederick II's third wife on 15 July 1235 while noting that some sources give 20 July."
+    }
+  ],
+  "parent_links": [
+    {
+      "parent_id": "john",
+      "url": "https://www.oxforddnb.com/abstract/10.1093/ref:odnb/9780198614128.001.0001/odnb-9780198614128-e-14482",
+      "support": "Oxford DNB explicitly calls Isabella the second daughter and fourth child of John, king of England.",
+      "verified": true
+    },
+    {
+      "parent_id": "isabella-of-angouleme",
+      "url": "https://www.oxforddnb.com/abstract/10.1093/ref:odnb/9780198614128.001.0001/odnb-9780198614128-e-14482",
+      "support": "Oxford DNB explicitly names Isabella of Angoulême as Isabella's mother and John's queen; the secondary entry independently gives the same parentage.",
+      "verified": true
+    }
+  ],
+  "child_links": []
+}

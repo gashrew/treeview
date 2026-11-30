@@ -1,0 +1,67 @@
+{
+  "id": "mary-of-england-duchess-of-brittany",
+  "name": "Mary of England, Duchess of Brittany",
+  "birth": "10 October 1344",
+  "death": "September 1361",
+  "type": "relative",
+  "notes": "Mary of Waltham was the fourth daughter of Edward III of England and Philippa of Hainault. Westminster Abbey records that she was born at Waltham near Winchester in October 1344, married Jean V (John IV) of Brittany at Woodstock in 1361, and died in late 1361 or early 1362. Opened secondary accounts give the day-level birth date as 10 October 1344 and place her death around 13 September 1361; the date fields use the compact reconciled display while preserving the disagreement here. Westminster Abbey states that Mary and John had no children, but this record does not claim complete lifetime offspring coverage.",
+  "children_status": "unknown",
+  "uncertainty": "Identity and parentage are well supported. Birth is reported as 10 October 1344 by opened secondary accounts, while Westminster Abbey gives only October 1344. Death is variously reported as around 13 September 1361, late 1361, or early 1362; the display field uses September 1361 as the best-supported compact date. No complete offspring census was undertaken.",
+  "father_name": "Edward III of England",
+  "mother_name": "Philippa of Hainault",
+  "coverage_note": "Reviewed Westminster Abbey commemorations and two opened secondary biographical accounts for identity, parentage, birth, marriage, death, and the reported absence of children. No existing child IDs were proposed for this sibling record, so child_links is empty. Offspring coverage is selected-source coverage only, not a complete lifetime census.",
+  "research_path": "/home/ubuntu/kinwindow/data/research/extension-v2/mary-of-england-duchess-of-brittany.json",
+  "parent_ids": [
+    "edward-iii",
+    "philippa-of-hainault"
+  ],
+  "aliases": [
+    "Mary of Waltham",
+    "Mary, Duchess of Brittany",
+    "Mary of Brittany"
+  ],
+  "sources": [
+    "https://www.westminster-abbey.org/abbey-commemorations/royals/mary-duchess-of-brittany",
+    "https://www.westminster-abbey.org/abbey-commemorations/royals/edward-iii-and-philippa-of-hainault",
+    "https://www.unofficialroyalty.com/mary-of-waltham-duchess-of-brittany/",
+    "https://www.historyofroyalwomen.com/the-royal-women/mary-of-waltham-the-young-duchess-of-brittany/"
+  ],
+  "verified": true,
+  "evidence": [
+    {
+      "url": "https://www.westminster-abbey.org/abbey-commemorations/royals/mary-duchess-of-brittany",
+      "title": "Mary, Duchess of Brittany | Westminster Abbey",
+      "support": "The opened institutional page identifies Mary of Brittany as the fourth daughter of Edward III and Queen Philippa of Hainault; dates her birth to October 1344 at Waltham; records her 1361 Woodstock marriage to Jean V, Duke of Brittany; and gives her death as late 1361 or early 1362. It also states that the couple had no children."
+    },
+    {
+      "url": "https://www.westminster-abbey.org/abbey-commemorations/royals/edward-iii-and-philippa-of-hainault",
+      "title": "Edward III and Philippa of Hainault | Westminster Abbey",
+      "support": "The opened institutional page states that Edward III and Philippa married and had seven sons and five daughters, and explicitly lists Mary of Brittany among the surviving child statuettes on Edward III's tomb. This independently supports Mary as a child of the Edward-Philippa couple."
+    },
+    {
+      "url": "https://www.unofficialroyalty.com/mary-of-waltham-duchess-of-brittany/",
+      "title": "Mary of Waltham, Duchess of Brittany | Unofficial Royalty",
+      "support": "The opened biographical account identifies Mary as the daughter of Edward III and Philippa of Hainault, gives her birth as 10 October 1344 at Bishop's Waltham, describes her marriage to John IV of Brittany around 3 July 1361, and places her death before 13 September 1361. It reports no children."
+    },
+    {
+      "url": "https://www.historyofroyalwomen.com/the-royal-women/mary-of-waltham-the-young-duchess-of-brittany/",
+      "title": "Mary of Waltham – The young Duchess of Brittany | History of Royal Women",
+      "support": "The opened secondary account identifies Mary as Edward III and Philippa of Hainault's daughter, gives 10 October 1344 as her birth date, records her marriage around 3 July 1361 to John V of Brittany, and places her death around 13 September 1361. It says the couple had no children and notes a historical source behind the account."
+    }
+  ],
+  "parent_links": [
+    {
+      "parent_id": "edward-iii",
+      "url": "https://www.westminster-abbey.org/abbey-commemorations/royals/mary-duchess-of-brittany",
+      "support": "Westminster Abbey explicitly calls Mary of Brittany a daughter of Edward III and identifies her as the fourth daughter in the account of his tomb.",
+      "verified": true
+    },
+    {
+      "parent_id": "philippa-of-hainault",
+      "url": "https://www.westminster-abbey.org/abbey-commemorations/royals/mary-duchess-of-brittany",
+      "support": "The same opened Westminster Abbey account explicitly calls Mary of Brittany a daughter of Edward III and his queen Philippa of Hainault.",
+      "verified": true
+    }
+  ],
+  "child_links": []
+}

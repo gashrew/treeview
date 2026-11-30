@@ -1,0 +1,47 @@
+{
+  "id": "henry-iii",
+  "name": "Henry III of England",
+  "parent_ids": [
+    "john"
+  ],
+  "birth": "1 October 1207",
+  "death": "16 November 1272",
+  "type": "monarch",
+  "aliases": [
+    "Henry of Winchester",
+    "King of England"
+  ],
+  "notes": "Henry III was king of England from 1216 to 1272 and the elder son of John, King of England. Mother: Isabella of Angoulême, verified; her record is not included in this selective extension.",
+  "sources": [
+    "https://www.britannica.com/biography/Henry-III-king-of-England-1207-1272",
+    "https://www.westminster-abbey.org/abbey-commemorations/royals/john",
+    "https://en.wikisource.org/wiki/Dictionary_of_National_Biography,_1885-1900/Henry_III",
+    "https://www.encyclopedia.com/women/encyclopedias-almanacs-transcripts-and-maps/eleanor-provence-c-1222-1291"
+  ],
+  "children_status": "unknown",
+  "uncertainty": "No material uncertainty identified for the recorded birth or death years; the exact dates are supported by Britannica and the Dictionary of National Biography.",
+  "mother_name": "Isabella of Angoulême",
+  "evidence": [
+    {
+      "url": "https://www.britannica.com/biography/Henry-III-king-of-England-1207-1272",
+      "title": "Henry III | Britannica",
+      "support": "Identifies Henry III as king of England, born 1 October 1207 and died 16 November 1272; lists father John and the Plantagenet dynasty."
+    },
+    {
+      "url": "https://www.westminster-abbey.org/abbey-commemorations/royals/john",
+      "title": "John | Westminster Abbey",
+      "support": "States that John married Isabella of Angouleme and that his son Henry III succeeded him; its related commemorations give Henry III as 1207–1272."
+    },
+    {
+      "url": "https://en.wikisource.org/wiki/Dictionary_of_National_Biography,_1885-1900/Henry_III",
+      "title": "Henry III, Dictionary of National Biography",
+      "support": "Calls him Henry III (1207–1272), also Henry of Winchester, king of England, elder son of John by Queen Isabella of Angoulême, born at Winchester on 1 October 1207."
+    },
+    {
+      "url": "https://www.encyclopedia.com/women/encyclopedias-almanacs-transcripts-and-maps/eleanor-provence-c-1222-1291",
+      "title": "Eleanor of Provence (c. 1222–1291) | Encyclopedia.com",
+      "support": "States that Isabella of Angoulême was Henry’s mother and identifies her dates as 1186–1246."
+    }
+  ],
+  "verified": true
+}

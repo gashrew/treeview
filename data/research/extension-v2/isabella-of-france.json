@@ -1,0 +1,62 @@
+{
+  "id": "isabella-of-france",
+  "name": "Isabella of France, mother of Edward III and John of Eltham",
+  "birth": "1295",
+  "death": "1358",
+  "type": "relative",
+  "notes": "Isabella of France was queen consort of England as the wife of Edward II. Her parents were Philip IV of France and Jeanne I of Navarre, both outside the supplied dataset, so no external parent records are invented here. The Oxford DNB entry title gives Isabella's lifespan as 1295–1358; Britannica gives her birth as 1292 and death as 23 August 1358. Display dates use the Oxford DNB year-level identification, with the disagreement retained in uncertainty. The requested child links are supported separately: Edward III by Oxford DNB and Westminster Abbey; John of Eltham by Westminster Abbey. This record does not assert complete offspring coverage.",
+  "children_status": "unknown",
+  "uncertainty": "Isabella's birth year is inconsistent across reliable references: Britannica states 1292, while the Oxford DNB entry title identifies her as 1295–1358. Britannica gives 23 August 1358 for her death, whereas the Oxford DNB title supplies only 1358. The maternity links to Edward III and John of Eltham are explicit in the cited sources and are not inferred from marriage alone.",
+  "father_name": "Philip IV of France",
+  "mother_name": "Jeanne I of Navarre",
+  "coverage_note": "Reviewed identity and the two selected existing-child links in scope: Edward III and John of Eltham. This is selected coverage for the batch, not a complete census of Isabella's lifetime offspring; other children and source/date nuances may remain outside the reviewed subset.",
+  "research_path": "/home/ubuntu/kinwindow/data/research/extension-v2/isabella-of-france.json",
+  "parent_ids": [],
+  "aliases": [
+    "Isabel of France"
+  ],
+  "sources": [
+    "https://www.britannica.com/biography/Isabella-of-France",
+    "https://www.westminster-abbey.org/abbey-commemorations/royals/john-of-eltham-earl-of-cornwall",
+    "https://www.westminster-abbey.org/abbey-commemorations/royals/edward-iii-and-philippa-of-hainault",
+    "https://academic.oup.com/oxford-dictionary-of-national-biography/reference/63486/reference-article/580297051"
+  ],
+  "verified": true,
+  "evidence": [
+    {
+      "url": "https://www.britannica.com/biography/Isabella-of-France",
+      "title": "Isabella of France | Encyclopaedia Britannica",
+      "support": "Britannica identifies Isabella of France as queen consort of Edward II, gives her birth as 1292 and death as 23 August 1358, identifies her as daughter of Philip IV of France, and states that she was joined in France by her son, the future Edward III."
+    },
+    {
+      "url": "https://academic.oup.com/oxford-dictionary-of-national-biography/reference/63486/reference-article/580297051",
+      "title": "Edward III (1312–1377), Oxford Dictionary of National Biography",
+      "support": "The opened Oxford DNB reference explicitly states that Edward III was the first child of Edward II and Isabella of France (1295–1358), directly supporting the Isabella–Edward III link and providing the 1295–1358 lifespan form for Isabella in the article heading/context."
+    },
+    {
+      "url": "https://www.westminster-abbey.org/abbey-commemorations/royals/edward-iii-and-philippa-of-hainault",
+      "title": "Edward III and Philippa of Hainault | Westminster Abbey",
+      "support": "Westminster Abbey identifies Edward as the son of Edward II and Isabel, daughter of Philip of France, gives his birth as 13 November 1312, and names John of Eltham as his brother. In context, this institutional biography corroborates the Edward III identity and the maternal identification of Edward II's French queen as Isabella/Isabel of France."
+    },
+    {
+      "url": "https://www.westminster-abbey.org/abbey-commemorations/royals/john-of-eltham-earl-of-cornwall",
+      "title": "John of Eltham, Earl of Cornwall | Westminster Abbey",
+      "support": "Westminster Abbey explicitly states that John of Eltham was the second son of King Edward II and his wife Queen Isabella of France, and gives his birth in August 1316 and death on 13 September 1336. This directly supports the Isabella–John of Eltham link."
+    }
+  ],
+  "parent_links": [],
+  "child_links": [
+    {
+      "child_id": "edward-iii",
+      "url": "https://academic.oup.com/oxford-dictionary-of-national-biography/reference/63486/reference-article/580297051",
+      "support": "The opened Oxford DNB reference says Edward III was the first child of Edward II and Isabella of France (1295–1358), explicitly verifying Isabella as his mother.",
+      "verified": true
+    },
+    {
+      "child_id": "john-of-eltham",
+      "url": "https://www.westminster-abbey.org/abbey-commemorations/royals/john-of-eltham-earl-of-cornwall",
+      "support": "The opened Westminster Abbey biography explicitly says John of Eltham was the second son of Edward II and his wife Queen Isabella of France, directly verifying Isabella as his mother.",
+      "verified": true
+    }
+  ]
+}

@@ -1,0 +1,57 @@
+{
+  "id": "eleanor-of-england-1306",
+  "name": "Eleanor of England, daughter of Edward I and Margaret of France (born 1306)",
+  "birth": "1306",
+  "death": "1310/1311",
+  "type": "relative",
+  "notes": "A young daughter of Edward I by his second wife Margaret of France. Westminster Abbey identifies Edward and Margaret's three children as Thomas, Edmund and Eleanor, and says Eleanor died young. An opened secondary historical account gives her birth at Winchester on 6 May 1306 and death in 1310. Other genealogical summaries commonly give 4 May 1306 and 1311; those exact alternatives were not used as secure dates here. No external parent records were needed because both proposed parents are included in the dataset.",
+  "children_status": "unknown",
+  "uncertainty": "Identity and parentage are secure in the opened institutional source. Exact birth and death day/year are uncertain or conflicting in secondary summaries; retain 1306 and 1310/1311 rather than asserting a single exact date.",
+  "father_name": "Edward I of England",
+  "mother_name": "Margaret of France, queen consort of England",
+  "coverage_note": "No existing child IDs were proposed for this sibling record, so no child links were reviewed. This is not a complete survey of Eleanor's possible offspring; she is generally described as dying young.",
+  "research_path": "/home/ubuntu/kinwindow/data/research/extension-v2/eleanor-of-england-1306.json",
+  "parent_ids": [
+    "edward-i",
+    "margaret-of-france"
+  ],
+  "aliases": [],
+  "sources": [
+    "https://www.westminster-abbey.org/abbey-commemorations/royals/edward-i-and-eleanor-of-castile",
+    "https://thefreelancehistorywriter.com/2015/07/24/marguerite-of-france-queen-of-england/",
+    "https://www.royal.uk/edward-i-longshanks"
+  ],
+  "verified": true,
+  "evidence": [
+    {
+      "url": "https://www.westminster-abbey.org/abbey-commemorations/royals/edward-i-and-eleanor-of-castile",
+      "title": "Edward I and Eleanor of Castile",
+      "support": "Westminster Abbey states that Edward I's second wife was Margaret, daughter of Philip III of France, and that Edward and Margaret had three children: Thomas, Edmund and Eleanor, who died young. This directly supports Eleanor's identity and both parent links, though it does not give her exact birth or death date."
+    },
+    {
+      "url": "https://thefreelancehistorywriter.com/2015/07/24/marguerite-of-france-queen-of-england/",
+      "title": "Marguerite of France, Queen of England",
+      "support": "This opened secondary historical account identifies Margaret and Edward's daughter as Eleanor, gives a Winchester birth on 6 May 1306, and says the child died in 1310. It supports the proposed identity and parentage and supplies one version of the exact dates; the exact dates are treated as qualified because this is a secondary account and conflict with other summaries."
+    },
+    {
+      "url": "https://www.royal.uk/edward-i-longshanks",
+      "title": "Edward I 'Longshanks' (r. 1272-1307)",
+      "support": "The Royal Household biography confirms Edward I's identity, reign and family context, including his marriage to Eleanor of Castile and the birth of a son by Queen Eleanor in 1284; it provides corroborating context for distinguishing Edward I from other Edwards, but does not name this Eleanor."
+    }
+  ],
+  "parent_links": [
+    {
+      "parent_id": "edward-i",
+      "url": "https://www.westminster-abbey.org/abbey-commemorations/royals/edward-i-and-eleanor-of-castile",
+      "support": "Westminster Abbey's family section says Edward I and his second wife Margaret had three children, including Eleanor who died young; therefore Eleanor is explicitly identified as Edward I's daughter.",
+      "verified": true
+    },
+    {
+      "parent_id": "margaret-of-france",
+      "url": "https://www.westminster-abbey.org/abbey-commemorations/royals/edward-i-and-eleanor-of-castile",
+      "support": "The same institutional account identifies Margaret as Edward I's second wife and states that their three children included Eleanor who died young; therefore Eleanor is explicitly identified as Margaret's daughter.",
+      "verified": true
+    }
+  ],
+  "child_links": []
+}

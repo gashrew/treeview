@@ -1,0 +1,56 @@
+{
+  "id": "catherine-of-valois",
+  "name": "Catherine of Valois, mother of Henry VI",
+  "birth": "27 October 1401",
+  "death": "3 January 1437",
+  "type": "relative",
+  "notes": "French princess, daughter of Charles VI of France and Isabella of Bavaria; wife of Henry V of England and mother of Henry VI. Encyclopaedia Britannica gives 27 October 1401 at Paris and 3 January 1437 at Bermondsey Abbey. Westminster Abbey's memorial inscription instead says born 1400 and died 1438, but the Abbey page explicitly says the memorial death date is incorrect. Catherine later married Owen Tudor; this record does not attempt a complete offspring census.",
+  "children_status": "unknown",
+  "uncertainty": "Identity and motherhood of Henry VI are well supported. Birth and death dates have a source discrepancy: Britannica gives 27 October 1401–3 January 1437, while Westminster Abbey reports that its later memorial inscription gives 1400–1438 and specifically identifies the inscription's death date as incorrect. Historic Royal Palaces states Henry VI was Catherine's only child by Henry V; this record does not treat that statement as a complete lifetime offspring survey.",
+  "father_name": "Charles VI of France",
+  "mother_name": "Isabella of Bavaria",
+  "coverage_note": "Reviewed selected evidence for Catherine's identity, dates, parents, marriage to Henry V, and explicit motherhood of the included child Henry VI. Sources also mention her later children by Owen Tudor, but no complete lifetime offspring coverage was attempted; the selected app link is Henry VI only.",
+  "research_path": "/home/ubuntu/kinwindow/data/research/extension-v2/catherine-of-valois.json",
+  "parent_ids": [],
+  "aliases": [
+    "Catherine de Valois"
+  ],
+  "sources": [
+    "https://www.britannica.com/biography/Catherine-of-Valois",
+    "https://www.westminster-abbey.org/abbey-commemorations/royals/henry-v-and-catherine-de-valois",
+    "https://www.hrp.org.uk/tower-of-london/history-and-stories/henry-vi/",
+    "https://www.britannica.com/biography/Henry-VI-king-of-England"
+  ],
+  "verified": true,
+  "evidence": [
+    {
+      "url": "https://www.britannica.com/biography/Catherine-of-Valois",
+      "title": "Catherine of Valois | Encyclopaedia Britannica",
+      "support": "Opened Britannica biography identifies Catherine as born 27 October 1401 in Paris and died 3 January 1437 at Bermondsey Abbey; names Charles VI as father, Isabella of Bavaria as mother, Henry V as spouse, and Henry VI as son. The article states she gave birth to a son, afterward Henry VI, in December 1421."
+    },
+    {
+      "url": "https://www.westminster-abbey.org/abbey-commemorations/royals/henry-v-and-catherine-de-valois",
+      "title": "Henry V and Catherine de Valois | Westminster Abbey",
+      "support": "Opened Westminster Abbey page states Henry V married Catherine de Valois, daughter of Charles VI of France, at Troyes on 2 June 1420, and that their only son became Henry VI. Its Catherine section and memorial translation identify her as mother of Henry VI; the page notes the memorial's 1400 birth and 1438 death dates are incorrect for death."
+    },
+    {
+      "url": "https://www.hrp.org.uk/tower-of-london/history-and-stories/henry-vi/",
+      "title": "Henry VI | Historic Royal Palaces",
+      "support": "Opened Historic Royal Palaces biography calls Henry VI the son of Henry V and Catherine of Valois, states he was born 6 December 1421 and was the only child of Henry V and Catherine, and separately discusses Catherine as Henry VI's mother."
+    },
+    {
+      "url": "https://www.britannica.com/biography/Henry-VI-king-of-England",
+      "title": "Henry VI | Encyclopaedia Britannica",
+      "support": "Opened Britannica biography gives Henry VI's birth as 6 December 1421 and lists Catherine of Valois as his mother, independently corroborating the existing child link."
+    }
+  ],
+  "parent_links": [],
+  "child_links": [
+    {
+      "child_id": "henry-vi",
+      "url": "https://www.westminster-abbey.org/abbey-commemorations/royals/henry-v-and-catherine-de-valois",
+      "support": "The opened Westminster Abbey page explicitly states that Henry V and Catherine de Valois's only son became Henry VI and identifies Catherine as mother of Henry VI.",
+      "verified": true
+    }
+  ]
+}

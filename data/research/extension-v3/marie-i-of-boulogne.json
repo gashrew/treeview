@@ -1,0 +1,54 @@
+{
+  "id": "marie-i-of-boulogne",
+  "name": "Marie I, Countess of Boulogne",
+  "parent_ids": [
+    "stephen",
+    "matilda-of-boulogne"
+  ],
+  "birth": "c. 1136",
+  "death": "1182 (some sources cite 1181)",
+  "type": "relative",
+  "aliases": [
+    "Marie of Boulogne",
+    "Mary of Blois",
+    "Marie of Blois",
+    "Mary, Countess of Boulogne"
+  ],
+  "notes": "Marie was the daughter of King Stephen of England (Stephen of Blois) and Matilda of Boulogne. She became Countess of Boulogne in her own right in 1159 after the deaths of her brothers Eustace and William, and was taken from the convent of Ramsey to marry Matthew of Alsace in 1161. The marriage was dissolved or annulled in 1169-70 under ecclesiastical pressure, after which Marie returned to religious life. The opened sources report two daughters, Ida and Matilda, but neither has a supplied candidate ID and therefore neither is asserted as a graph link here. Matthew of Alsace likewise is not a supplied spouse ID and is not added to spouse_links.",
+  "sources": [
+    "https://epistolae.ctl.columbia.edu/woman/15.html",
+    "https://www.encyclopedia.com/women/encyclopedias-almanacs-transcripts-and-maps/marie-boulogne-d-1182"
+  ],
+  "children_status": "unknown",
+  "uncertainty": "Birth is reported approximately as 1136. Death is generally given as 1182, while the reference entry notes that some sources give 1181. The precise legal characterization and timing of the end of her marriage varies between dissolution/annulment accounts (1169-70).",
+  "verified": true,
+  "coverage_note": "Identity, parentage, approximate dates, succession, and marriage context are sourced. No spouse or child graph link is added because the only supplied candidates do not include Matthew of Alsace, Ida, or Matilda.",
+  "evidence": [
+    {
+      "url": "https://epistolae.ctl.columbia.edu/woman/15.html",
+      "title": "Marie of Boulogne and Blois — Epistolae, Columbia University",
+      "support": "The biography states that Marie became Countess of Boulogne in her own right in 1159 after both brothers died; identifies her as the daughter of King Stephen of England and Queen Matilda; says she was taken from Ramsey convent to marry Matthew of Alsace in 1161; reports two daughters, Ida and Matilda; and says she returned to convent life in 1169-70."
+    },
+    {
+      "url": "https://www.encyclopedia.com/women/encyclopedias-almanacs-transcripts-and-maps/marie-boulogne-d-1182",
+      "title": "Marie of Boulogne (d. 1182) — Encyclopedia.com",
+      "support": "The entry gives Marie's approximate birth as 1136 and death as 1182, noting that some sources cite 1181; identifies her parents as Matilda of Boulogne and Stephen of Blois, later king of England; reports marriage to Matthew I of Alsace around 1160 with annulment in 1169; and names daughters Ide and Maude."
+    }
+  ],
+  "parent_links": [
+    {
+      "parent_id": "stephen",
+      "url": "https://epistolae.ctl.columbia.edu/woman/15.html",
+      "support": "The Columbia University biography explicitly calls Marie the daughter of King Stephen of England.",
+      "verified": true
+    },
+    {
+      "parent_id": "matilda-of-boulogne",
+      "url": "https://epistolae.ctl.columbia.edu/woman/15.html",
+      "support": "The Columbia University biography explicitly calls Marie the daughter of Queen Matilda, who had inherited Boulogne; its related Matilda biography identifies Marie among Matilda and Stephen's three children.",
+      "verified": true
+    }
+  ],
+  "child_links": [],
+  "spouse_links": []
+}

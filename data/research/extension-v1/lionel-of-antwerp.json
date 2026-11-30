@@ -1,0 +1,42 @@
+{
+  "id": "lionel-of-antwerp",
+  "name": "Lionel of Antwerp",
+  "parent_ids": [
+    "edward-iii"
+  ],
+  "birth": "29 November 1338",
+  "death": "17 October 1368",
+  "type": "relative",
+  "aliases": [
+    "Duke of Clarence",
+    "Earl of Ulster",
+    "Earl of Antwerp"
+  ],
+  "notes": "Lionel of Antwerp was the second surviving son of Edward III of England and was created Duke of Clarence in 1362; he was also Earl of Ulster. Mother: Philippa of Hainault; her record is not included in this selective extension. Children coverage is not assessed here.",
+  "sources": [
+    "https://www.britannica.com/biography/Lionel-of-Antwerp-duke-of-Clarence",
+    "https://www.westminster-abbey.org/abbey-commemorations/royals/lionel-of-antwerp-duke-of-clarence",
+    "https://en.wikisource.org/wiki/Dictionary_of_National_Biography,_1885-1900/Lionel_of_Antwerp"
+  ],
+  "children_status": "unknown",
+  "uncertainty": "Britannica and Westminster Abbey give the death date as 17 October 1368; the older Dictionary of National Biography account gives 7 October 1368. The year 1368 and the identification are well supported.",
+  "mother_name": "Philippa of Hainault",
+  "evidence": [
+    {
+      "url": "https://www.britannica.com/biography/Lionel-of-Antwerp-duke-of-Clarence",
+      "title": "Lionel of Antwerp, duke of Clarence",
+      "support": "Britannica identifies him as the second surviving son of Edward III, gives birth on 29 November 1338 at Antwerp and death on 17 October 1368 at Alba, and records the titles Earl of Ulster and Duke of Clarence."
+    },
+    {
+      "url": "https://www.westminster-abbey.org/abbey-commemorations/royals/lionel-of-antwerp-duke-of-clarence",
+      "title": "Lionel of Antwerp, Duke of Clarence",
+      "support": "Westminster Abbey names his mother as Philippa of Hainault, gives his birth in Antwerp on 29 November 1338 and death in Italy on 17 October 1368, and records his creation as Duke of Clarence in 1362."
+    },
+    {
+      "url": "https://en.wikisource.org/wiki/Dictionary_of_National_Biography,_1885-1900/Lionel_of_Antwerp",
+      "title": "Dictionary of National Biography, 1885-1900: Lionel of Antwerp",
+      "support": "The DNB entry calls him Lionel of Antwerp, Earl of Antwerp and Duke of Clarence, identifies him as a son of Edward III and Philippa of Hainault, and dates him 1338–1368; it records the older 7 October 1368 death date."
+    }
+  ],
+  "verified": true
+}

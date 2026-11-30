@@ -1,0 +1,59 @@
+{
+  "id": "eleanor-of-woodstock",
+  "name": "Eleanor of Woodstock, daughter of Edward II and Isabella of France, Duchess of Guelders",
+  "birth": "18 June 1318",
+  "death": "22 April 1355",
+  "type": "relative",
+  "notes": "English princess, identified by her birthplace as Eleanor of Woodstock; daughter of Edward II, king of England, and Isabella of France. She became Duchess of Guelders by marriage to Reginald II. The name Eleanor Plantagenet is also used in reference works. Her birth is given as 18 June 1318 at Woodstock, Oxfordshire, and her death as 22 April 1355 at Deventer; the opened sources agree on these dates.",
+  "children_status": "unknown",
+  "uncertainty": "Identity and the two proposed parent links are well supported by the opened biographical references. This record does not claim complete lifetime offspring coverage; the reviewed sources mention sons Reinald III and Edward, but no child links are proposed because none are included in the assigned existing-child set. Some secondary summaries vary on details such as the birth year of Reinald III, which does not affect Eleanor's identity or parentage.",
+  "father_name": "Edward II, king of England",
+  "mother_name": "Isabella of France",
+  "coverage_note": "Reviewed identity, lifespan, title by marriage, and both proposed parent links. No existing child IDs were assigned for this person, so child_links is empty. Offspring coverage is selected and not exhaustive; sources mention two sons but this record does not infer complete issue coverage.",
+  "research_path": "/home/ubuntu/kinwindow/data/research/extension-v2/eleanor-of-woodstock.json",
+  "parent_ids": [
+    "edward-ii",
+    "isabella-of-france"
+  ],
+  "aliases": [
+    "Eleanor Plantagenet"
+  ],
+  "sources": [
+    "https://www.encyclopedia.com/women/encyclopedias-almanacs-transcripts-and-maps/eleanor-woodstock-1318-1355",
+    "https://thefreelancehistorywriter.com/2022/03/04/eleanor-of-woodstock-duchess-of-guelders/",
+    "https://www.unofficialroyalty.com/eleanor-of-woodstock-duchess-of-guelders/"
+  ],
+  "verified": true,
+  "evidence": [
+    {
+      "url": "https://www.encyclopedia.com/women/encyclopedias-almanacs-transcripts-and-maps/eleanor-woodstock-1318-1355",
+      "title": "Eleanor of Woodstock (1318–1355), Women in World History: A Biographical Encyclopedia",
+      "support": "The opened encyclopedia entry explicitly identifies Eleanor of Woodstock as an English princess and duchess of Guelders; gives her birth as 18 June 1318 in Woodstock, Oxfordshire, death as 22 April 1355 in Deventer, and names her parents as Isabella of France and Edward II."
+    },
+    {
+      "url": "https://thefreelancehistorywriter.com/2022/03/04/eleanor-of-woodstock-duchess-of-guelders/",
+      "title": "Eleanor of Woodstock, Duchess of Guelders",
+      "support": "The opened biographical article states that Eleanor was born on 18 June 1318 at the royal manor of Woodstock and was the daughter of King Edward II of England and Queen Isabella of France; it also identifies her later marriage and death on 22 April 1355."
+    },
+    {
+      "url": "https://www.unofficialroyalty.com/eleanor-of-woodstock-duchess-of-guelders/",
+      "title": "Eleanor of Woodstock, Duchess of Guelders",
+      "support": "The opened reference identifies Eleanor as born 18 June 1318 at Woodstock Palace, the third of four children and elder daughter of King Edward II and Isabella of France, and records her death on 22 April 1355."
+    }
+  ],
+  "parent_links": [
+    {
+      "parent_id": "edward-ii",
+      "url": "https://www.encyclopedia.com/women/encyclopedias-almanacs-transcripts-and-maps/eleanor-woodstock-1318-1355",
+      "support": "The opened encyclopedia entry explicitly says Eleanor was the daughter of Edward II, king of England, and dates her birth to 18 June 1318.",
+      "verified": true
+    },
+    {
+      "parent_id": "isabella-of-france",
+      "url": "https://www.encyclopedia.com/women/encyclopedias-almanacs-transcripts-and-maps/eleanor-woodstock-1318-1355",
+      "support": "The opened encyclopedia entry explicitly says Eleanor was the daughter of Isabella of France and dates her birth to 18 June 1318.",
+      "verified": true
+    }
+  ],
+  "child_links": []
+}

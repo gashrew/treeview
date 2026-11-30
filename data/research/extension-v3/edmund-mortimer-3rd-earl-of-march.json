@@ -1,0 +1,61 @@
+{
+  "id": "edmund-mortimer-3rd-earl-of-march",
+  "name": "Edmund Mortimer, third Earl of March and Earl of Ulster",
+  "parent_ids": [],
+  "birth": "1352-02-01",
+  "death": "1381-12-27",
+  "type": "relative",
+  "aliases": [
+    "Edmund Mortimer III",
+    "Edmund de Mortimer, third Earl of March",
+    "Edmund Mortimer, Earl of March and Ulster"
+  ],
+  "notes": "Fourteenth-century Mortimer magnate, son of Roger Mortimer, second Earl of March, and Philippa, daughter of William Montagu, first Earl of Salisbury. He was born at Llangoed in Brecknockshire on 1 February 1352, married Philippa, daughter and heir of Lionel of Antwerp, in 1368, and became Earl of March and Ulster. His documented children included Roger Mortimer, later fourth Earl of March. The actual parents are not represented by supplied candidate IDs, so parent_ids remains empty; no unsupported parent identity is created.",
+  "sources": [
+    "https://www.oxforddnb.com/view/article/19342",
+    "https://en.wikisource.org/wiki/Dictionary_of_National_Biography,_1885-1900/Mortimer,_Edmund_de_(1351-1381)",
+    "https://www.britannica.com/topic/Mortimer-family"
+  ],
+  "children_status": "unknown",
+  "uncertainty": "The birth year is 1352 in the modern ODNB, while the older DNB heading and narrative give 1351; the exact date 1 February is supported by both. The older DNB says Edmund's death occurred at the Dominican friary at Cork after he caught cold crossing a river; this record uses its explicit date, 27 December 1381. The supplied candidate list names only Roger among Edmund's children, although the opened DNB records additional children; they are outside this record's allowed child-ID coverage.",
+  "verified": true,
+  "coverage_note": "Identity, dates, marriage to Philippa of Clarence, and child Roger Mortimer are directly supported by opened sources. Parent names are noted but cannot be linked because their IDs are not supplied candidates.",
+  "evidence": [
+    {
+      "url": "https://www.oxforddnb.com/view/article/19342",
+      "title": "Mortimer, Edmund, third earl of March and earl of Ulster: (1352–1381), magnate — Oxford Dictionary of National Biography",
+      "support": "The opened ODNB extract identifies Edmund as the son of Roger Mortimer, second Earl of March, and Philippa Montagu; gives his birth at Llangoed on 1 February 1352; and states that he was betrothed to Philippa, daughter and heir of Lionel of Antwerp, with their marriage taking place in 1368. It also identifies his titles as Earl of March and Ulster."
+    },
+    {
+      "url": "https://en.wikisource.org/wiki/Dictionary_of_National_Biography,_1885-1900/Mortimer,_Edmund_de_(1351-1381)",
+      "title": "Dictionary of National Biography, 1885–1900: Mortimer, Edmund de (1351–1381)",
+      "support": "The opened historical DNB identifies Edmund as the son of Roger Mortimer and Philippa Montagu, gives 1 February 1351 as an older year-reporting tradition, describes his spring 1368 wedding to Philippa, daughter of Lionel of Antwerp and Elizabeth de Burgh, and records that he died at the Dominican friary at Cork on 27 December 1381. Its concluding family list explicitly names Roger, born at Usk on 11 April 1374, as a child of Edmund and Philippa."
+    },
+    {
+      "url": "https://www.britannica.com/topic/Mortimer-family",
+      "title": "Mortimer Family — Encyclopaedia Britannica",
+      "support": "The opened Britannica overview identifies Edmund as the third Earl of March, died 1381, and husband of Philippa, daughter and heiress of Lionel of Antwerp, Duke of Clarence."
+    }
+  ],
+  "parent_links": [],
+  "child_links": [
+    {
+      "child_id": "roger-mortimer-4th-earl-of-march",
+      "url": "https://en.wikisource.org/wiki/Dictionary_of_National_Biography,_1885-1900/Mortimer,_Edmund_de_(1351-1381)",
+      "support": "The opened historical DNB's explicit list of Edmund and Philippa's children names Roger, born at Usk on 11 April 1374, and identifies him as the future fourth Earl of March.",
+      "verified": true
+    }
+  ],
+  "spouse_links": [
+    {
+      "spouse_id": "philippa-countess-of-ulster",
+      "url": "https://www.oxforddnb.com/view/article/19342",
+      "support": "The opened ODNB states that Edmund was betrothed to Philippa, daughter and heir of Lionel of Antwerp, and that Lionel died in 1368, the year of Edmund and Philippa's marriage.",
+      "verified": true,
+      "status": "married",
+      "start": "1368",
+      "end": "",
+      "notes": "Philippa is the daughter and heir of Lionel of Antwerp; the older DNB additionally identifies her mother as Elizabeth de Burgh."
+    }
+  ]
+}

@@ -1,0 +1,67 @@
+{
+  "id": "joan-of-england-queen-of-scots",
+  "name": "Joan of England, Queen of Scots (daughter of John and Isabella of Angoulême)",
+  "birth": "1210",
+  "death": "4 March 1238",
+  "type": "relative",
+  "aliases": [
+    "Joan Plantagenet",
+    "Joanna Plantagenet",
+    "Joan Makepeace"
+  ],
+  "notes": "Joan was the daughter of John, king of England, and Isabella of Angoulême, and became queen consort of Scotland through her 1221 marriage to Alexander II. The opened Women in World History reference identifies her as born in Gloucester and buried at Tarrant Nunnery, Dorset; it gives the secure lifespan heading 1210–1238 and death date 4 March 1238, while its prose reports December 1210 and notes that some sources give 22 July 1213. The Isabella of Angoulême reference independently lists Joan (1210–1238) among Isabella's children by John and identifies her as Alexander II's wife. The Oxford DNB search result identifies Joan (1210–1238) as the eldest daughter and third of five children of John and his wife, but the opened ODNB page exposed only a navigation shell in this environment and is not used as sole evidence. No external parent records are invented here; the father is the existing record john and the mother is the proposed record isabella-of-angouleme.",
+  "sources": [
+    "https://www.encyclopedia.com/women/encyclopedias-almanacs-transcripts-and-maps/joan-1210-1238",
+    "https://www.encyclopedia.com/women/encyclopedias-almanacs-transcripts-and-maps/isabella-angouleme-1186-1246",
+    "https://www.britannica.com/biography/John-king-of-England",
+    "https://www.oxforddnb.com/view/article/14820"
+  ],
+  "children_status": "unknown",
+  "uncertainty": "Identity and parentage are well supported. The exact birth date is not settled in the opened sources: the Encyclopedia.com entry gives December 1210 in its biographical line but notes that some sources cite 22 July 1213; the ODNB result supports the year 1210. The death date is given as 4 March 1238. No children were added because the assigned batch specifies no existing child IDs and this research did not attempt a complete offspring census.",
+  "father_name": "John, king of England",
+  "mother_name": "Isabella of Angoulême",
+  "coverage_note": "Reviewed Joan's identity, parentage, lifespan, marriage to Alexander II of Scotland, and the absence of assigned existing-child links. This is selected coverage for the requested family links, not a complete survey of Joan's lifetime offspring or all biographical details; no child link is asserted.",
+  "research_path": "/home/ubuntu/kinwindow/data/research/extension-v2/joan-of-england-queen-of-scots.json",
+  "parent_ids": [
+    "john",
+    "isabella-of-angouleme"
+  ],
+  "verified": true,
+  "evidence": [
+    {
+      "url": "https://www.encyclopedia.com/women/encyclopedias-almanacs-transcripts-and-maps/joan-1210-1238",
+      "title": "Joan (1210–1238), Women in World History: A Biographical Encyclopedia",
+      "support": "Opened entry identifies Joan as Queen of Scotland, gives the lifespan heading 1210–1238, names her as the eldest daughter of Isabella of Angoulême and John I Lackland, records death on 4 March 1238, and states that she married Alexander II of Scotland on 19 June 1221. It also reports Gloucester as her birthplace and notes conflicting birth-date claims (December 1210 versus July 22, 1213)."
+    },
+    {
+      "url": "https://www.encyclopedia.com/women/encyclopedias-almanacs-transcripts-and-maps/isabella-angouleme-1186-1246",
+      "title": "Isabella of Angoulême (1186–1246), Women in World History: A Biographical Encyclopedia",
+      "support": "Opened entry identifies Isabella as John's wife and explicitly lists Joan, queen of Scotland (1210–1238), among their children; it also identifies Joan's marriage to Alexander II of Scotland. This independently supports the mother link and the family identity."
+    },
+    {
+      "url": "https://www.britannica.com/biography/John-king-of-England",
+      "title": "John (king of England), Encyclopaedia Britannica",
+      "support": "Opened Britannica biography confirms that John married Isabella of Angoulême in August 1200, establishing the relevant royal marriage context for the Joan parentage documented explicitly by the biographical references."
+    },
+    {
+      "url": "https://www.oxforddnb.com/view/article/14820",
+      "title": "Joan (1210–1238), queen of Scots, consort of Alexander II, Oxford Dictionary of National Biography",
+      "support": "Search result identifies Joan as 1210–1238, queen of Scots and eldest daughter and third of five children of John (1167–1216), king of England, and his wife. The opened URL returned only a minimal navigation shell in this environment, so this is retained as corroborating discovery metadata rather than treated as independently reviewed full-text evidence."
+    }
+  ],
+  "parent_links": [
+    {
+      "parent_id": "john",
+      "url": "https://www.encyclopedia.com/women/encyclopedias-almanacs-transcripts-and-maps/joan-1210-1238",
+      "support": "The opened Joan biography explicitly calls her the eldest daughter of John I Lackland, king of England.",
+      "verified": true
+    },
+    {
+      "parent_id": "isabella-of-angouleme",
+      "url": "https://www.encyclopedia.com/women/encyclopedias-almanacs-transcripts-and-maps/joan-1210-1238",
+      "support": "The opened Joan biography explicitly calls her the eldest daughter of Isabella of Angoulême; the opened Isabella biography independently lists Joan among Isabella's children by John.",
+      "verified": true
+    }
+  ],
+  "child_links": []
+}

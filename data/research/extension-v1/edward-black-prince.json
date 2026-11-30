@@ -1,0 +1,49 @@
+{
+  "id": "edward-black-prince",
+  "name": "Edward the Black Prince",
+  "parent_ids": ["edward-iii"],
+  "birth": "15 June 1330",
+  "death": "8 June 1376",
+  "type": "relative",
+  "aliases": [
+    "Edward of Woodstock",
+    "Prince of Wales",
+    "Duke of Cornwall",
+    "Earl of Chester",
+    "Prince of Aquitaine",
+    "the Black Prince"
+  ],
+  "notes": "Edward of Woodstock was the eldest son and heir apparent of Edward III of England, a Prince of Wales and prominent Hundred Years' War commander. Mother: Philippa of Hainault; her record is not included in this selective extension.",
+  "sources": [
+    "https://www.westminster-abbey.org/abbey-commemorations/royals/edward-of-woodstock-the-black-prince",
+    "https://www.britannica.com/biography/Edward-the-Black-Prince",
+    "https://www.bbc.co.uk/history/historic_figures/black_prince.shtml",
+    "https://www.westminster-abbey.org/abbey-commemorations/royals/richard-ii-and-anne-of-bohemia"
+  ],
+  "children_status": "unknown",
+  "uncertainty": "The sobriquet 'Black Prince' developed after his death and its origin is uncertain; Britannica notes no contemporary justification. BBC reports he probably died from an illness contracted in Spain, but the death year and date are supported.",
+  "mother_name": "Philippa of Hainault",
+  "evidence": [
+    {
+      "url": "https://www.westminster-abbey.org/abbey-commemorations/royals/edward-of-woodstock-the-black-prince",
+      "title": "Edward of Woodstock (the Black Prince) | Westminster Abbey",
+      "support": "Identifies Edward of Woodstock, Prince of Wales, as the eldest son of Edward III and Queen Philippa of Hainault; gives birth on 15 June 1330 and death on 8 June 1376; calls him the Black Prince and notes Richard II as his son."
+    },
+    {
+      "url": "https://www.britannica.com/biography/Edward-the-Black-Prince",
+      "title": "Edward The Black Prince | Encyclopaedia Britannica",
+      "support": "Lists aliases and titles including Edward of Woodstock, Prince of Wales, Duke of Cornwall, Earl of Chester and Prince D'Aquitaine; lists father Edward III, mother Philippa of Hainaut, and dates 15 June 1330 to 8 June 1376; describes him as Edward III's son and heir apparent."
+    },
+    {
+      "url": "https://www.bbc.co.uk/history/historic_figures/black_prince.shtml",
+      "title": "Edward, the Black Prince (1330-1376) | BBC History",
+      "support": "States that Edward was born 15 June 1330, was the eldest son of Edward III, became Prince of Wales in 1343, and died 8 June 1376; explains that he was known during his lifetime as Edward of Woodstock and that the Black Prince title developed after his death."
+    },
+    {
+      "url": "https://www.westminster-abbey.org/abbey-commemorations/royals/richard-ii-and-anne-of-bohemia",
+      "title": "Richard II and Anne of Bohemia | Westminster Abbey",
+      "support": "Corroborates the biological link by identifying Richard II as the son of Edward the Black Prince, eldest son of Edward III, and Joan of Kent."
+    }
+  ],
+  "verified": true
+}

@@ -1,0 +1,42 @@
+{
+  "id": "edward-i",
+  "name": "Edward I of England",
+  "parent_ids": [
+    "henry-iii"
+  ],
+  "birth": "June 1239 (Royal.uk); 17 June 1239 (Britannica and Westminster Abbey text; Westminster Abbey metadata also gives 16 June)",
+  "death": "7 July 1307, Burgh on Sands/Burgh by Sands, Cumberland, England",
+  "type": "monarch",
+  "aliases": [
+    "Edward Longshanks",
+    "Hammer of the Scots",
+    "English Justinian"
+  ],
+  "notes": "King of England, 1272-1307; Westminster Abbey records his coronation on 19 August 1274. Mother: Eleanor of Provence; her record is not included in this selective extension.",
+  "sources": [
+    "https://www.royal.uk/edward-i-longshanks",
+    "https://www.britannica.com/biography/Edward-I-king-of-England",
+    "https://www.westminster-abbey.org/abbey-commemorations/royals/edward-i-and-eleanor-of-castile"
+  ],
+  "children_status": "unknown",
+  "uncertainty": "The exact birth day is disputed in the consulted sources: Royal.uk gives June 1239, Britannica gives 17 June, and Westminster Abbey's main text gives 17 June while its metadata gives 16 June. Death date and place are consistently given as 7 July 1307 at Burgh on Sands/Burgh by Sands.",
+  "mother_name": "Eleanor of Provence",
+  "evidence": [
+    {
+      "url": "https://www.royal.uk/edward-i-longshanks",
+      "title": "Edward I 'Longshanks' (r. 1272-1307)",
+      "support": "Royal.uk says Edward was born in June 1239 at Westminster, identifies his mother as Eleanor of Provence, records Henry III's death and Edward's succession in 1272, and states that Edward died en route at Burgh on Sands on 7 July 1307."
+    },
+    {
+      "url": "https://www.britannica.com/biography/Edward-I-king-of-England",
+      "title": "Edward I | Encyclopaedia Britannica",
+      "support": "Britannica gives 17 June 1239 to 7 July 1307, identifies him as king of England in 1272-1307, lists father Henry III and mother Eleanor of Provence, and records the byname Edward Longshanks and the name English Justinian."
+    },
+    {
+      "url": "https://www.westminster-abbey.org/abbey-commemorations/royals/edward-i-and-eleanor-of-castile",
+      "title": "Edward I and Eleanor of Castile",
+      "support": "Westminster Abbey identifies Edward as the eldest child of Henry III and Eleanor of Provence, calls him Longshanks, records his death on 7 July 1307, and gives the tomb inscription translating as Edward the First, Hammer of the Scots."
+    }
+  ],
+  "verified": true
+}

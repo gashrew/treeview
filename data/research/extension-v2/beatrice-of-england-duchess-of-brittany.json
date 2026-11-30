@@ -1,0 +1,60 @@
+{
+  "id": "beatrice-of-england-duchess-of-brittany",
+  "name": "Beatrice of England, Countess of Richmond",
+  "birth": "25 June 1242",
+  "death": "24 March 1275",
+  "type": "relative",
+  "notes": "English princess, daughter of Henry III of England and Eleanor of Provence. Born at Bordeaux and died in London. She married John of Dreux, the future John II, Duke of Brittany, in 1260; Westminster Abbey describes him as Jean de Dreux, Earl of Richmond. The proposed plan's shorthand 'Duchess of Brittany' is qualified: the opened secondary biography states that John became duke in 1286, after Beatrice's death, although reference works also use the descriptive duchess label. No external parent records are invented; the sourced parents are the included IDs henry-iii and eleanor-of-provence.",
+  "children_status": "unknown",
+  "uncertainty": "Identity and parentage are secure in the opened reference and institutional sources. The birth and death dates are given explicitly as 25 June 1242 and 24 March 1275 by the Gale reference entry; the opened secondary biography agrees. Marriage timing is given generally as 1260 by the Gale reference entry and Westminster Abbey, while the secondary biography specifies 22 June 1260. The exact scope and names of all offspring were not required for this sibling record and were not exhaustively checked.",
+  "father_name": "Henry III of England",
+  "mother_name": "Eleanor of Provence",
+  "coverage_note": "Reviewed identity, dates, both proposed parent links, and marriage context. No existing child IDs were supplied for this candidate, so no child links are returned. This is selected coverage, not a complete census of Beatrice's offspring or all biographical details.",
+  "research_path": "/home/ubuntu/kinwindow/data/research/extension-v2/beatrice-of-england-duchess-of-brittany.json",
+  "parent_ids": [
+    "henry-iii",
+    "eleanor-of-provence"
+  ],
+  "aliases": [
+    "Beatrice Plantagenet",
+    "Beatrice of England"
+  ],
+  "sources": [
+    "https://www.encyclopedia.com/women/dictionaries-thesauruses-pictures-and-press-releases/beatrice-1242-1275",
+    "https://www.westminster-abbey.org/abbey-commemorations/royals/henry-iii",
+    "https://www.unofficialroyalty.com/beatrice-of-england-countess-of-richmond/"
+  ],
+  "verified": true,
+  "evidence": [
+    {
+      "url": "https://www.encyclopedia.com/women/dictionaries-thesauruses-pictures-and-press-releases/beatrice-1242-1275",
+      "title": "Beatrice (1242–1275), Dictionary of Women Worldwide",
+      "support": "Opened Gale reference entry identifies Beatrice as an English princess, born 25 June 1242 at Bordeaux and died 24 March 1275 in London; explicitly names her as the daughter of Henry III and Eleanor of Provence; and states that she married John II, Duke of Brittany, in 1260. It also identifies her as Beatrice Plantagenet."
+    },
+    {
+      "url": "https://www.westminster-abbey.org/abbey-commemorations/royals/henry-iii",
+      "title": "Henry III, Westminster Abbey",
+      "support": "Opened Westminster Abbey biography states that Henry III married Eleanor, daughter of Raymond Berenger V of Provence, and that their three daughters included Beatrice, who married Jean de Dreux, Earl of Richmond. This directly supports the included parent links to Henry III and Eleanor of Provence and the relevant marriage identity."
+    },
+    {
+      "url": "https://www.unofficialroyalty.com/beatrice-of-england-countess-of-richmond/",
+      "title": "Beatrice of England, Countess of Richmond",
+      "support": "Opened secondary biography identifies Beatrice as born 25 June 1242 at Bordeaux, daughter of Henry III and Eleanor of Provence, and deceased 24 March 1275. It gives her marriage to John of Dreux on 22 June 1260 and explains that he became John II, Duke of Brittany in 1286, after Beatrice's death; this qualifies the proposed duchess wording."
+    }
+  ],
+  "parent_links": [
+    {
+      "parent_id": "henry-iii",
+      "url": "https://www.encyclopedia.com/women/dictionaries-thesauruses-pictures-and-press-releases/beatrice-1242-1275",
+      "support": "The opened Gale reference entry explicitly says Beatrice was the daughter of Henry III, king of England; Westminster Abbey's opened Henry III biography independently lists Beatrice among Henry III and Eleanor's daughters.",
+      "verified": true
+    },
+    {
+      "parent_id": "eleanor-of-provence",
+      "url": "https://www.encyclopedia.com/women/dictionaries-thesauruses-pictures-and-press-releases/beatrice-1242-1275",
+      "support": "The opened Gale reference entry explicitly says Beatrice was the daughter of Eleanor of Provence; Westminster Abbey's opened Henry III biography independently identifies Beatrice as a daughter of Henry III and Eleanor's marriage.",
+      "verified": true
+    }
+  ],
+  "child_links": []
+}

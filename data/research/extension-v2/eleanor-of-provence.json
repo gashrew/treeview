@@ -1,0 +1,70 @@
+{
+  "id": "eleanor-of-provence",
+  "name": "Eleanor of Provence, mother of Edward I and Edmund Crouchback",
+  "birth": "c. 1223",
+  "death": "1291",
+  "type": "relative",
+  "notes": "Eleanor of Provence was the daughter of Raymond Berengar V (also styled Raymond Berengar IV in some sources), count of Provence, and Beatrice of Savoy. She married Henry III of England at Canterbury on 14 January 1236 and was queen consort. Oxford DNB gives c. 1223–1291; Columbia's Epistolae overview gives 1223–1291, while the opened secondary reference gives c. 1222–1291 and names her death as 24 June 1291. The record uses the Oxford/Columbia approximate birth year and omits an unsupported exact death date. The selected child links are supported for Edward I and Edmund Crouchback; this is not a complete census of Eleanor's lifetime offspring.",
+  "children_status": "unknown",
+  "uncertainty": "Birth year is approximate and varies among opened sources (c. 1222 or c. 1223). The father's regnal/ordinal styling varies between Raymond Berengar IV and V. The reviewed sources support the two requested included children, but the research scope does not establish complete lifetime offspring coverage.",
+  "father_name": "Raymond Berengar V (also styled Raymond Berengar IV), count of Provence",
+  "mother_name": "Beatrice of Savoy",
+  "coverage_note": "Reviewed identity, marriage, parentage, and the two proposed included child links: Edward I and Edmund Crouchback. No claim is made that this exhausts Eleanor's offspring; Columbia identifies five children, while the secondary reference lists additional children who died young.",
+  "research_path": "/home/ubuntu/kinwindow/data/research/extension-v2/eleanor-of-provence.json",
+  "parent_ids": [],
+  "aliases": [
+    "Alianora of Provence",
+    "Eleanora of Provence",
+    "Elinor of Provence"
+  ],
+  "sources": [
+    "https://www.oxforddnb.com/display/10.1093/ref:odnb/9780198614128.001.0001/odnb-9780198614128-e-8620",
+    "https://epistolae.ctl.columbia.edu/woman/76.html",
+    "https://www.westminster-abbey.org/abbey-commemorations/royals/edward-i-and-eleanor-of-castile",
+    "https://www.westminster-abbey.org/abbey-commemorations/royals/edmund-earl-of-lancaster-and-aveline-de-forz",
+    "https://www.encyclopedia.com/women/encyclopedias-almanacs-transcripts-and-maps/eleanor-provence-c-1222-1291"
+  ],
+  "verified": true,
+  "evidence": [
+    {
+      "url": "https://www.oxforddnb.com/display/10.1093/ref:odnb/9780198614128.001.0001/odnb-9780198614128-e-8620",
+      "title": "Oxford Dictionary of National Biography: Eleanor of Provence (c. 1223–1291)",
+      "support": "The opened Oxford DNB extract identifies Eleanor of Provence as queen of England and consort of Henry III, gives her approximate lifespan as c. 1223–1291, identifies her as the daughter of Raymond-Berengar V of Provence and Beatrice of Savoy, and records her marriage to Henry III on 14 January 1236."
+    },
+    {
+      "url": "https://epistolae.ctl.columbia.edu/woman/76.html",
+      "title": "Epistolae, Columbia University: Eleanor of Provence",
+      "support": "The opened Columbia University biography gives Eleanor's dates as 1223–1291, identifies her parents as Raymond Berengar V of Provence and Beatrice of Savoy, states that she married Henry III in 1236, and explicitly says Eleanor and Henry had five children including Edward I (born 1239) and Edmund, earl of Lancaster (born 1245)."
+    },
+    {
+      "url": "https://www.westminster-abbey.org/abbey-commemorations/royals/edward-i-and-eleanor-of-castile",
+      "title": "Westminster Abbey: Edward I and Eleanor of Castile",
+      "support": "The opened Westminster Abbey page states that Edward was born on 17 June 1239 and was the eldest child of Henry III and Eleanor of Provence. This explicitly verifies the included child link from Eleanor of Provence to Edward I."
+    },
+    {
+      "url": "https://www.westminster-abbey.org/abbey-commemorations/royals/edmund-earl-of-lancaster-and-aveline-de-forz",
+      "title": "Westminster Abbey: Edmund, Earl of Lancaster and Aveline de Forz",
+      "support": "The opened Westminster Abbey page states that Edmund Crouchback was born in London on 16 January 1245, was the second son of Henry III and his queen Eleanor of Provence, and that his brother became Edward I. This explicitly verifies the included child link from Eleanor of Provence to Edmund Crouchback."
+    },
+    {
+      "url": "https://www.encyclopedia.com/women/encyclopedias-almanacs-transcripts-and-maps/eleanor-provence-c-1222-1291",
+      "title": "Eleanor of Provence (c. 1222–1291), Encyclopedia.com reference article",
+      "support": "The opened secondary reference identifies Eleanor as Henry III's queen consort, mother of Edward I and Edmund Crouchback, daughter of Raymond Berengar/ Berenger of Provence and Beatrice of Savoy, and gives the alternative approximate lifespan c. 1222–1291; it also supplies the alias forms Alianora, Eleanora, and Elinor."
+    }
+  ],
+  "parent_links": [],
+  "child_links": [
+    {
+      "child_id": "edward-i",
+      "url": "https://www.westminster-abbey.org/abbey-commemorations/royals/edward-i-and-eleanor-of-castile",
+      "support": "Westminster Abbey explicitly describes Edward as the eldest child of Henry III and Eleanor of Provence; the same page gives his birth as 17 June 1239.",
+      "verified": true
+    },
+    {
+      "child_id": "edmund-crouchback",
+      "url": "https://www.westminster-abbey.org/abbey-commemorations/royals/edmund-earl-of-lancaster-and-aveline-de-forz",
+      "support": "Westminster Abbey explicitly describes Edmund Crouchback as the second son of King Henry III and his queen Eleanor of Provence; the same page gives his birth as 16 January 1245.",
+      "verified": true
+    }
+  ]
+}

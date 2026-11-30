@@ -1,0 +1,59 @@
+{
+  "id": "william-i-of-boulogne",
+  "name": "William I, Count of Boulogne (William of Blois)",
+  "parent_ids": [
+    "stephen",
+    "matilda-of-boulogne"
+  ],
+  "birth": "c. 1135",
+  "death": "1159",
+  "type": "relative",
+  "aliases": [
+    "William of Blois",
+    "William, Earl of Surrey",
+    "William I, Count of Boulogne"
+  ],
+  "notes": "William was a prince and magnate, the youngest son of King Stephen and Matilda of Boulogne. Oxford DNB gives his life as c. 1135–1159 and says his marriage to Isabel de Warenne may have taken place as early as 1147; Isabel is not one of the supplied spouse IDs, so no spouse link is asserted. The opened independent account reports that the marriage produced no children, and that William died from illness near Toulouse in 1159; the exact day and burial place are not treated as secure here. His succession context belongs to his sister Marie I of Boulogne, not to a child of William, but Marie is not a permitted child link for this record. Do not conflate this William with other Williams in the roster.",
+  "sources": [
+    "https://www.oxforddnb.com/display/10.1093/ref:odnb/9780198614128.001.0001/odnb-9780198614128-e-46707",
+    "https://www.unofficialroyalty.com/william-of-blois-count-of-boulogne/",
+    "https://en.wikipedia.org/wiki/William_I_of_Boulogne"
+  ],
+  "children_status": "unknown",
+  "uncertainty": "The exact birth date is unknown; Oxford DNB estimates c. 1135. The death year 1159 is secure in the opened sources, but the exact day, illness, and burial details vary in secondary accounts. The marriage date is uncertain (Oxford DNB says possibly as early as 1147; another account gives circa 1148–1149). No children are reported, but the roster field remains unknown because no permitted child identity is supplied.",
+  "verified": true,
+  "coverage_note": "Identity, parentage, approximate birth, death year, and marriage context were researched. The spouse is omitted from spouse_links because Isabel de Warenne is not among the supplied candidate IDs; no unsupported new identity was created.",
+  "evidence": [
+    {
+      "url": "https://www.oxforddnb.com/display/10.1093/ref:odnb/9780198614128.001.0001/odnb-9780198614128-e-46707",
+      "title": "William [William of Blois], earl of Surrey [Earl Warenne]: (c. 1135–1159), prince and magnate — Oxford Dictionary of National Biography",
+      "support": "The opened extract explicitly identifies William as the youngest son of King Stephen and his queen Matilda of Boulogne, gives the biographical dates c. 1135–1159, says nothing definite is known of his birth, and records his marriage to Isabel de Warenne, possibly as early as 1147."
+    },
+    {
+      "url": "https://www.unofficialroyalty.com/william-of-blois-count-of-boulogne/",
+      "title": "William of Blois, Count of Boulogne — Unofficial Royalty",
+      "support": "The opened article identifies William as the youngest surviving son of Stephen and Matilda, places his birth circa 1137, says he married Isabel de Warenne circa 1148–1149 and that they had no children, and reports that he died from illness near Toulouse in 1159. It also describes Marie of Blois inheriting Boulogne after William, confirming that Marie was his sibling/successor rather than a child."
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/William_I_of_Boulogne",
+      "title": "William I of Boulogne — Wikipedia",
+      "support": "The opened page identifies William as the second son of Stephen and Matilda, gives c. 1137–11 October 1159, records his marriage to Isabel de Warenne, states that he had no children, and says he died of disease near Toulouse and was succeeded by his sister Marie I. These exact-date and burial details are retained only as a documented secondary variant, not adopted as certain fields."
+    }
+  ],
+  "parent_links": [
+    {
+      "parent_id": "stephen",
+      "url": "https://www.oxforddnb.com/display/10.1093/ref:odnb/9780198614128.001.0001/odnb-9780198614128-e-46707",
+      "support": "Oxford DNB explicitly calls William the youngest son of King Stephen.",
+      "verified": true
+    },
+    {
+      "parent_id": "matilda-of-boulogne",
+      "url": "https://www.oxforddnb.com/display/10.1093/ref:odnb/9780198614128.001.0001/odnb-9780198614128-e-46707",
+      "support": "Oxford DNB explicitly calls William the youngest son of King Stephen and his queen, Matilda of Boulogne.",
+      "verified": true
+    }
+  ],
+  "child_links": [],
+  "spouse_links": []
+}

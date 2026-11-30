@@ -1,0 +1,53 @@
+{
+  "id": "richard-ii",
+  "name": "Richard II of England",
+  "parent_ids": [
+    "edward-black-prince"
+  ],
+  "birth": "6 January 1367",
+  "death": "c. 14 February 1400",
+  "type": "monarch",
+  "aliases": [
+    "Richard of Bordeaux",
+    "King of England"
+  ],
+  "notes": "Richard II was King of England from 1377 to 1399 and a Plantagenet monarch. Mother: Joan of Kent (also called Joan, the Fair Maid of Kent); her record is not included in this selective extension. He died at Pontefract after deposition and imprisonment; the circumstances were disputed, with starvation and murder both reported.",
+  "sources": [
+    "https://www.britannica.com/biography/Richard-II-king-of-England",
+    "https://www.westminster-abbey.org/abbey-commemorations/royals/richard-ii-and-anne-of-bohemia",
+    "https://www.royal.uk/richard-ii",
+    "https://archives.history.ac.uk/richardII/richardII.html",
+    "https://en.wikipedia.org/wiki/Richard_II_of_England"
+  ],
+  "children_status": "unknown",
+  "uncertainty": "Death is dated c. 14 February 1400; the death circumstances are uncertain. Birth date and father-mother identification are consistently reported by the cited sources.",
+  "mother_name": "Joan of Kent",
+  "evidence": [
+    {
+      "url": "https://www.britannica.com/biography/Richard-II-king-of-England",
+      "title": "Richard II | Biography, Reign, Peasants’ Revolt, & Facts",
+      "support": "Britannica gives birth as 6 January 1367, death as February 1400, identifies him as King of England (1377–1399), names Edward the Black Prince as father, and states that his mother was Joan of Kent."
+    },
+    {
+      "url": "https://www.westminster-abbey.org/abbey-commemorations/royals/richard-ii-and-anne-of-bohemia",
+      "title": "Richard II and Anne of Bohemia",
+      "support": "Westminster Abbey states that Richard was born at Bordeaux on 6 January 1367, was the son of Edward the Black Prince and Joan called the Fair Maid of Kent, was crowned king in 1377, and died at Pontefract on or about 14 February 1400; it notes the disputed starvation-or-murder circumstances."
+    },
+    {
+      "url": "https://www.royal.uk/richard-ii",
+      "title": "Richard II (r. 1377-1399)",
+      "support": "The Royal Household identifies Richard II as the king's grandson who succeeded aged 10 in 1377, describes him as a royal patron of the arts, and records his deposition in 1399 and death at Pontefract, with murder or self-starvation reported."
+    },
+    {
+      "url": "https://archives.history.ac.uk/richardII/richardII.html",
+      "title": "Richard II’s life and reign",
+      "support": "The Institute of Historical Research resource gives Richard's lifespan as 1367–1400, identifies the Black Prince as his father, and records his accession at age ten and death at Pontefract in 1400."
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Richard_II_of_England",
+      "title": "Richard II of England",
+      "support": "The reference entry corroborates the alternate name Richard of Bordeaux, King of England title, dates, Plantagenet house, and parents Edward the Black Prince and Joan of Kent."
+    }
+  ],
+  "verified": true
+}

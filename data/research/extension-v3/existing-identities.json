@@ -1,0 +1,555 @@
+[
+  {
+    "id": "william-i",
+    "name": "William I",
+    "parent_ids": []
+  },
+  {
+    "id": "matilda-of-flanders",
+    "name": "Matilda of Flanders",
+    "parent_ids": []
+  },
+  {
+    "id": "robert-curthose",
+    "name": "Robert II of Normandy",
+    "parent_ids": [
+      "william-i",
+      "matilda-of-flanders"
+    ]
+  },
+  {
+    "id": "adeliza-of-normandy",
+    "name": "Adeliza of Normandy",
+    "parent_ids": [
+      "william-i",
+      "matilda-of-flanders"
+    ]
+  },
+  {
+    "id": "richard-of-normandy",
+    "name": "Richard of Normandy",
+    "parent_ids": [
+      "william-i",
+      "matilda-of-flanders"
+    ]
+  },
+  {
+    "id": "william-ii",
+    "name": "William II of England",
+    "parent_ids": [
+      "william-i",
+      "matilda-of-flanders"
+    ]
+  },
+  {
+    "id": "cecilia-of-normandy",
+    "name": "Cecilia of Normandy",
+    "parent_ids": [
+      "william-i",
+      "matilda-of-flanders"
+    ]
+  },
+  {
+    "id": "matilda-of-normandy",
+    "name": "Matilda of Normandy",
+    "parent_ids": [
+      "william-i",
+      "matilda-of-flanders"
+    ]
+  },
+  {
+    "id": "constance-of-normandy",
+    "name": "Constance of Normandy",
+    "parent_ids": [
+      "william-i",
+      "matilda-of-flanders"
+    ]
+  },
+  {
+    "id": "adela-of-normandy",
+    "name": "Adela of Normandy",
+    "parent_ids": [
+      "william-i",
+      "matilda-of-flanders"
+    ]
+  },
+  {
+    "id": "henry-i",
+    "name": "Henry I of England",
+    "parent_ids": [
+      "william-i",
+      "matilda-of-flanders"
+    ]
+  },
+  {
+    "id": "agatha-of-normandy",
+    "name": "Agatha of Normandy (disputed)",
+    "parent_ids": [
+      "william-i",
+      "matilda-of-flanders"
+    ]
+  },
+  {
+    "id": "sibyl-of-conversano",
+    "name": "Sibyl of Conversano",
+    "parent_ids": []
+  },
+  {
+    "id": "william-clito",
+    "name": "William Clito",
+    "parent_ids": [
+      "robert-curthose",
+      "sibyl-of-conversano"
+    ]
+  },
+  {
+    "id": "empress-matilda",
+    "name": "Empress Matilda",
+    "parent_ids": [
+      "henry-i",
+      "matilda-of-scotland"
+    ]
+  },
+  {
+    "id": "william-adelin",
+    "name": "William Adelin",
+    "parent_ids": [
+      "henry-i",
+      "matilda-of-scotland"
+    ]
+  },
+  {
+    "id": "stephen",
+    "name": "Stephen",
+    "parent_ids": [
+      "adela-of-normandy"
+    ]
+  },
+  {
+    "id": "henry-ii",
+    "name": "Henry II",
+    "parent_ids": [
+      "empress-matilda",
+      "geoffrey-v-of-anjou"
+    ]
+  },
+  {
+    "id": "henry-the-young-king",
+    "name": "Henry the Young King",
+    "parent_ids": [
+      "henry-ii",
+      "eleanor-of-aquitaine"
+    ]
+  },
+  {
+    "id": "matilda-of-england",
+    "name": "Matilda of England",
+    "parent_ids": [
+      "henry-ii",
+      "eleanor-of-aquitaine"
+    ]
+  },
+  {
+    "id": "richard-i",
+    "name": "Richard I",
+    "parent_ids": [
+      "henry-ii",
+      "eleanor-of-aquitaine"
+    ]
+  },
+  {
+    "id": "john",
+    "name": "John",
+    "parent_ids": [
+      "henry-ii",
+      "eleanor-of-aquitaine"
+    ]
+  },
+  {
+    "id": "geoffrey-of-brittany",
+    "name": "Geoffrey of Brittany",
+    "parent_ids": [
+      "henry-ii",
+      "eleanor-of-aquitaine"
+    ]
+  },
+  {
+    "id": "eleanor-of-england",
+    "name": "Eleanor of England",
+    "parent_ids": [
+      "henry-ii",
+      "eleanor-of-aquitaine"
+    ]
+  },
+  {
+    "id": "joan-of-england",
+    "name": "Joan of England",
+    "parent_ids": [
+      "henry-ii",
+      "eleanor-of-aquitaine"
+    ]
+  },
+  {
+    "id": "henry-iii",
+    "name": "Henry III of England",
+    "parent_ids": [
+      "john",
+      "isabella-of-angouleme"
+    ]
+  },
+  {
+    "id": "richard-of-cornwall",
+    "name": "Richard of Cornwall",
+    "parent_ids": [
+      "john",
+      "isabella-of-angouleme"
+    ]
+  },
+  {
+    "id": "eleanor-of-england-countess-of-leicester",
+    "name": "Eleanor of England, Countess of Leicester",
+    "parent_ids": [
+      "john",
+      "isabella-of-angouleme"
+    ]
+  },
+  {
+    "id": "edward-i",
+    "name": "Edward I of England",
+    "parent_ids": [
+      "henry-iii",
+      "eleanor-of-provence"
+    ]
+  },
+  {
+    "id": "edmund-crouchback",
+    "name": "Edmund Crouchback",
+    "parent_ids": [
+      "henry-iii",
+      "eleanor-of-provence"
+    ]
+  },
+  {
+    "id": "joan-of-acre",
+    "name": "Joan of Acre",
+    "parent_ids": [
+      "edward-i",
+      "eleanor-of-castile"
+    ]
+  },
+  {
+    "id": "edward-ii",
+    "name": "Edward II of England",
+    "parent_ids": [
+      "edward-i",
+      "eleanor-of-castile"
+    ]
+  },
+  {
+    "id": "edward-iii",
+    "name": "Edward III of England",
+    "parent_ids": [
+      "edward-ii",
+      "isabella-of-france"
+    ]
+  },
+  {
+    "id": "john-of-eltham",
+    "name": "John of Eltham",
+    "parent_ids": [
+      "edward-ii",
+      "isabella-of-france"
+    ]
+  },
+  {
+    "id": "edward-black-prince",
+    "name": "Edward the Black Prince",
+    "parent_ids": [
+      "edward-iii",
+      "philippa-of-hainault"
+    ]
+  },
+  {
+    "id": "lionel-of-antwerp",
+    "name": "Lionel of Antwerp",
+    "parent_ids": [
+      "edward-iii",
+      "philippa-of-hainault"
+    ]
+  },
+  {
+    "id": "john-of-gaunt",
+    "name": "John of Gaunt",
+    "parent_ids": [
+      "edward-iii",
+      "philippa-of-hainault"
+    ]
+  },
+  {
+    "id": "richard-ii",
+    "name": "Richard II of England",
+    "parent_ids": [
+      "edward-black-prince",
+      "joan-of-kent"
+    ]
+  },
+  {
+    "id": "henry-iv",
+    "name": "Henry IV of England",
+    "parent_ids": [
+      "john-of-gaunt",
+      "blanche-of-lancaster"
+    ]
+  },
+  {
+    "id": "henry-v",
+    "name": "Henry V of England",
+    "parent_ids": [
+      "henry-iv",
+      "mary-de-bohun"
+    ]
+  },
+  {
+    "id": "henry-vi",
+    "name": "Henry VI of England",
+    "parent_ids": [
+      "henry-v",
+      "catherine-of-valois"
+    ]
+  },
+  {
+    "id": "matilda-of-scotland",
+    "name": "Matilda of Scotland",
+    "parent_ids": []
+  },
+  {
+    "id": "geoffrey-v-of-anjou",
+    "name": "Geoffrey V of Anjou",
+    "parent_ids": []
+  },
+  {
+    "id": "eleanor-of-aquitaine",
+    "name": "Eleanor of Aquitaine",
+    "parent_ids": []
+  },
+  {
+    "id": "isabella-of-angouleme",
+    "name": "Isabella of Angoulême",
+    "parent_ids": []
+  },
+  {
+    "id": "eleanor-of-provence",
+    "name": "Eleanor of Provence",
+    "parent_ids": []
+  },
+  {
+    "id": "eleanor-of-castile",
+    "name": "Eleanor of Castile",
+    "parent_ids": []
+  },
+  {
+    "id": "margaret-of-france",
+    "name": "Margaret of France",
+    "parent_ids": []
+  },
+  {
+    "id": "isabella-of-france",
+    "name": "Isabella of France",
+    "parent_ids": []
+  },
+  {
+    "id": "philippa-of-hainault",
+    "name": "Philippa of Hainault",
+    "parent_ids": []
+  },
+  {
+    "id": "joan-of-kent",
+    "name": "Joan of Kent",
+    "parent_ids": [
+      "edmund-of-woodstock"
+    ]
+  },
+  {
+    "id": "blanche-of-lancaster",
+    "name": "Blanche of Lancaster",
+    "parent_ids": []
+  },
+  {
+    "id": "mary-de-bohun",
+    "name": "Mary de Bohun",
+    "parent_ids": []
+  },
+  {
+    "id": "catherine-of-valois",
+    "name": "Catherine of Valois",
+    "parent_ids": []
+  },
+  {
+    "id": "joan-of-england-queen-of-scots",
+    "name": "Joan of England, Queen of Scots",
+    "parent_ids": [
+      "john",
+      "isabella-of-angouleme"
+    ]
+  },
+  {
+    "id": "isabella-of-england-empress",
+    "name": "Isabella of England, Empress",
+    "parent_ids": [
+      "john",
+      "isabella-of-angouleme"
+    ]
+  },
+  {
+    "id": "margaret-of-england-queen-of-scots",
+    "name": "Margaret of England, Queen of Scots",
+    "parent_ids": [
+      "henry-iii",
+      "eleanor-of-provence"
+    ]
+  },
+  {
+    "id": "beatrice-of-england-duchess-of-brittany",
+    "name": "Beatrice of England, Countess of Richmond",
+    "parent_ids": [
+      "henry-iii",
+      "eleanor-of-provence"
+    ]
+  },
+  {
+    "id": "katherine-of-england",
+    "name": "Katherine of England",
+    "parent_ids": [
+      "henry-iii",
+      "eleanor-of-provence"
+    ]
+  },
+  {
+    "id": "eleanor-of-england-countess-of-bar",
+    "name": "Eleanor of England, Countess of Bar",
+    "parent_ids": [
+      "edward-i",
+      "eleanor-of-castile"
+    ]
+  },
+  {
+    "id": "margaret-of-england-duchess-of-brabant",
+    "name": "Margaret of England, Duchess of Brabant",
+    "parent_ids": [
+      "edward-i",
+      "eleanor-of-castile"
+    ]
+  },
+  {
+    "id": "mary-of-woodstock",
+    "name": "Mary of Woodstock",
+    "parent_ids": [
+      "edward-i",
+      "eleanor-of-castile"
+    ]
+  },
+  {
+    "id": "elizabeth-of-rhuddlan",
+    "name": "Elizabeth of Rhuddlan",
+    "parent_ids": [
+      "edward-i",
+      "eleanor-of-castile"
+    ]
+  },
+  {
+    "id": "alphonso-earl-of-chester",
+    "name": "Alphonso, Earl of Chester",
+    "parent_ids": [
+      "edward-i",
+      "eleanor-of-castile"
+    ]
+  },
+  {
+    "id": "thomas-of-brotherton",
+    "name": "Thomas of Brotherton",
+    "parent_ids": [
+      "edward-i",
+      "margaret-of-france"
+    ]
+  },
+  {
+    "id": "edmund-of-woodstock",
+    "name": "Edmund of Woodstock",
+    "parent_ids": [
+      "edward-i",
+      "margaret-of-france"
+    ]
+  },
+  {
+    "id": "eleanor-of-england-1306",
+    "name": "Eleanor of England (1306)",
+    "parent_ids": [
+      "edward-i",
+      "margaret-of-france"
+    ]
+  },
+  {
+    "id": "eleanor-of-woodstock",
+    "name": "Eleanor of Woodstock",
+    "parent_ids": [
+      "edward-ii",
+      "isabella-of-france"
+    ]
+  },
+  {
+    "id": "joan-of-the-tower",
+    "name": "Joan of the Tower",
+    "parent_ids": [
+      "edward-ii",
+      "isabella-of-france"
+    ]
+  },
+  {
+    "id": "isabella-of-england-countess-of-bedford",
+    "name": "Isabella of England, Countess of Bedford",
+    "parent_ids": [
+      "edward-iii",
+      "philippa-of-hainault"
+    ]
+  },
+  {
+    "id": "joan-of-england-1335",
+    "name": "Joan of England (1335)",
+    "parent_ids": [
+      "edward-iii",
+      "philippa-of-hainault"
+    ]
+  },
+  {
+    "id": "edmund-of-langley",
+    "name": "Edmund of Langley",
+    "parent_ids": [
+      "edward-iii",
+      "philippa-of-hainault"
+    ]
+  },
+  {
+    "id": "mary-of-england-duchess-of-brittany",
+    "name": "Mary of England, Duchess of Brittany",
+    "parent_ids": [
+      "edward-iii",
+      "philippa-of-hainault"
+    ]
+  },
+  {
+    "id": "margaret-of-england-countess-of-pembroke",
+    "name": "Margaret of England, Countess of Pembroke",
+    "parent_ids": [
+      "edward-iii",
+      "philippa-of-hainault"
+    ]
+  },
+  {
+    "id": "thomas-of-woodstock",
+    "name": "Thomas of Woodstock",
+    "parent_ids": [
+      "edward-iii",
+      "philippa-of-hainault"
+    ]
+  }
+]

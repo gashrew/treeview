@@ -1,0 +1,67 @@
+{
+  "id": "edmund-of-langley",
+  "name": "Edmund of Langley, son of Edward III and Philippa of Hainault, Duke of York",
+  "birth": "5 June 1341",
+  "death": "1 August 1402",
+  "type": "relative",
+  "notes": "Edmund of Langley was born at King's Langley, Hertfordshire, and became Earl of Cambridge and 1st Duke of York. Westminster Abbey identifies him as a child of Edward III and Philippa of Hainault; Britannica independently identifies this Edmund as Edward III's fourth surviving legitimate son. This record is for Edmund of Langley, not Edmund of Woodstock (Earl of Kent) or Thomas of Woodstock (Duke of Gloucester). The supplied batch has no proposed existing-child links for this person, and this record does not claim a complete offspring census.",
+  "children_status": "unknown",
+  "uncertainty": "Identity and the two proposed parent links are securely supported by the opened sources. The displayed birth and death dates are exact dates in Westminster Abbey and Britannica; no material disagreement was found in the reviewed sources. Offspring coverage is intentionally incomplete because no existing child IDs were proposed.",
+  "father_name": "Edward III of England",
+  "mother_name": "Philippa of Hainault",
+  "coverage_note": "Reviewed identity, dates, and both proposed parent links. No existing child IDs were supplied for verification, so child_links is empty. This is selected coverage, not a complete review of Edmund's offspring.",
+  "research_path": "/home/ubuntu/kinwindow/data/research/extension-v2/edmund-of-langley.json",
+  "parent_ids": [
+    "edward-iii",
+    "philippa-of-hainault"
+  ],
+  "aliases": [
+    "Edmund de Langley",
+    "Edmund of Langley, 1st Duke of York",
+    "Edmund, Earl of Cambridge"
+  ],
+  "sources": [
+    "https://www.westminster-abbey.org/abbey-commemorations/royals/edmund-of-langley-duke-of-york",
+    "https://www.westminster-abbey.org/abbey-commemorations/royals/edward-iii-and-philippa-of-hainault",
+    "https://www.britannica.com/biography/Edmund-of-Langley-1st-Duke-of-York",
+    "https://www.oxforddnb.com/display/10.1093/ref:odnb/9780198614128.001.0001/odnb-9780198614128-e-22110?d=%2F10.1093%2Fref%3Aodnb%2F9780198614128.001.0001%2Fodnb-9780198614128-e-22110&p=emailA2VzPcUvP9iEc"
+  ],
+  "verified": true,
+  "evidence": [
+    {
+      "url": "https://www.westminster-abbey.org/abbey-commemorations/royals/edmund-of-langley-duke-of-york",
+      "title": "Edmund of Langley, Duke of York — Westminster Abbey",
+      "support": "The opened Westminster Abbey page identifies Edmund of Langley, states that he was born at his father's manor at King's Langley on 5 June 1341, says his mother was Philippa of Hainault, describes his career and title as Duke of York, and gives his death as 1 August 1402. It also places him among Edward III's children through the memorial context."
+    },
+    {
+      "url": "https://www.westminster-abbey.org/abbey-commemorations/royals/edward-iii-and-philippa-of-hainault",
+      "title": "Edward III and Philippa of Hainault — Westminster Abbey",
+      "support": "The opened institutional page says Edward III married Philippa, that they had seven sons and five daughters, and explicitly lists Edmund of Langley among the surviving bronze child figures around Edward III's tomb. This supports both proposed parent links in the family context."
+    },
+    {
+      "url": "https://www.britannica.com/biography/Edmund-of-Langley-1st-Duke-of-York",
+      "title": "Edmund of Langley, 1st duke of York — Encyclopaedia Britannica",
+      "support": "The opened Britannica biography independently identifies Edmund of Langley, 1st duke of York, as born 5 June 1341 at King's Langley and died 1 August 1402, and calls him the fourth surviving legitimate son of King Edward III of England."
+    },
+    {
+      "url": "https://www.oxforddnb.com/display/10.1093/ref:odnb/9780198614128.001.0001/odnb-9780198614128-e-22110?d=%2F10.1093%2Fref%3Aodnb%2F9780198614128.001.0001%2Fodnb-9780198614128-e-22110&p=emailA2VzPcUvP9iEc",
+      "title": "Philippa [Philippa of Hainault], queen of England, consort of Edward III — Oxford Dictionary of National Biography",
+      "support": "The opened Oxford DNB extract identifies Philippa of Hainault as queen of England and consort of Edward III, providing scholarly corroboration of the parental couple used for Edmund's parent links. The extract does not itself provide a full Edmund biography, so it is used only for the Edward–Philippa relationship context."
+    }
+  ],
+  "parent_links": [
+    {
+      "parent_id": "edward-iii",
+      "url": "https://www.westminster-abbey.org/abbey-commemorations/royals/edward-iii-and-philippa-of-hainault",
+      "support": "Westminster Abbey's opened Edward III and Philippa page explicitly lists Edmund of Langley among Edward III's children in the description of the child figures around Edward III's tomb; the Edmund page also identifies the relevant father as Edward III through the tomb and family context.",
+      "verified": true
+    },
+    {
+      "parent_id": "philippa-of-hainault",
+      "url": "https://www.westminster-abbey.org/abbey-commemorations/royals/edmund-of-langley-duke-of-york",
+      "support": "Westminster Abbey's opened Edmund page explicitly states that Edmund's mother was Philippa of Hainault. Its opening identifies the memorial as on the tomb of his father, King Edward III, and its family description places Philippa beside Edward III.",
+      "verified": true
+    }
+  ],
+  "child_links": []
+}

@@ -1,0 +1,697 @@
+.descendant-report {
+  --dr-blue: #176bd1;
+  --dr-ink: #28384b;
+  --dr-muted: #6b7c92;
+  --dr-border: #e2e8ef;
+  width: min(1120px, 100%);
+  margin: 0 auto;
+  padding: 30px 26px 40px;
+  color: var(--dr-ink);
+}
+
+.descendant-report .dr-toolbar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  margin-bottom: 28px;
+}
+
+.descendant-report .dr-button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 7px;
+  padding: 9px 13px;
+  border: 1px solid #dce3ec;
+  border-radius: 6px;
+  background: #fff;
+  color: #4b5d73;
+  font-size: 12px;
+  font-weight: 600;
+  line-height: 1.4;
+  white-space: nowrap;
+}
+
+.descendant-report .dr-button:hover {
+  border-color: #bdd0e8;
+  background: #f3f7fd;
+}
+
+.descendant-report .dr-primary {
+  border-color: var(--dr-blue);
+  background: var(--dr-blue);
+  color: #fff;
+}
+
+.descendant-report .dr-primary:hover {
+  border-color: #1058b0;
+  background: #1058b0;
+}
+
+.descendant-report .dr-eyebrow {
+  display: block;
+  color: #66819f;
+  font-size: 10px;
+  font-weight: 650;
+  letter-spacing: 1.15px;
+  line-height: 1.7;
+}
+
+.descendant-report .dr-heading h1 {
+  margin: 7px 0 0;
+  color: #1e3148;
+  font-size: 32px;
+  font-weight: 600;
+  letter-spacing: -1px;
+  line-height: 1.3;
+}
+
+.descendant-report .dr-heading > p {
+  margin: 9px 0 17px;
+  color: var(--dr-muted);
+  font-size: 13px;
+  line-height: 1.7;
+}
+
+.descendant-report .dr-provenance {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px 24px;
+  margin-bottom: 23px;
+  color: var(--dr-muted);
+  font-size: 11px;
+}
+
+.descendant-report .dr-provenance > span {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  min-width: 0;
+  overflow-wrap: anywhere;
+}
+
+.descendant-report .dr-provenance strong {
+  min-width: 0;
+  color: #4b607a;
+  font-weight: 600;
+}
+
+.descendant-report .dr-root {
+  padding: 21px 23px 15px;
+  border: 1px solid #d8e4f3;
+  border-left: 3px solid var(--dr-blue);
+  border-radius: 8px;
+  background: #fff;
+}
+
+.descendant-report .dr-root-heading {
+  display: flex;
+  justify-content: space-between;
+  gap: 20px;
+  margin-bottom: 15px;
+}
+
+.descendant-report .dr-root-heading > div {
+  min-width: 0;
+}
+
+.descendant-report .dr-root h2 {
+  margin: 7px 0;
+  color: #344b66;
+  font-size: 24px;
+  font-weight: 600;
+  letter-spacing: -0.6px;
+  overflow-wrap: anywhere;
+}
+
+.descendant-report .dr-dates {
+  margin: 4px 0;
+  color: var(--dr-muted);
+  font-size: 11px;
+  line-height: 1.6;
+  white-space: pre-wrap;
+  overflow-wrap: anywhere;
+}
+
+.descendant-report .dr-root-id,
+.descendant-report .dr-row-id {
+  margin: 6px 0 0;
+  color: #76899e;
+  font-size: 10px;
+  overflow-wrap: anywhere;
+}
+
+.descendant-report .dr-root-count {
+  align-self: center;
+  flex-shrink: 0;
+  text-align: right;
+}
+
+.descendant-report .dr-root-count strong {
+  display: block;
+  color: #4778b3;
+  font-size: 27px;
+  font-weight: 600;
+}
+
+.descendant-report .dr-root-count span {
+  color: var(--dr-muted);
+  font-size: 10px;
+}
+
+.descendant-report .dr-field-label {
+  display: block;
+  margin-bottom: 5px;
+  color: #7387a0;
+  font-size: 10px;
+  font-weight: 600;
+}
+
+.descendant-report .dr-parents {
+  min-width: 0;
+  font-size: 11px;
+  line-height: 1.6;
+  overflow-wrap: anywhere;
+}
+
+.descendant-report .dr-parents ul {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.descendant-report .dr-reference,
+.descendant-report .dr-muted {
+  color: var(--dr-muted);
+}
+
+.descendant-report .dr-caveat {
+  display: flex;
+  align-items: flex-start;
+  gap: 10px;
+  margin: 17px 0;
+  padding: 13px 15px;
+  border: 1px solid #dce7f7;
+  border-radius: 6px;
+  background: #eff5fe;
+  color: #526f93;
+}
+
+.descendant-report .dr-caveat > svg {
+  flex-shrink: 0;
+  margin-top: 2px;
+}
+
+.descendant-report .dr-caveat p {
+  margin: 0;
+  font-size: 11px;
+  line-height: 1.8;
+}
+
+.descendant-report .dr-scope-controls {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 10px;
+  margin: 20px 0;
+  font-size: 11px;
+}
+
+.descendant-report .dr-scope-controls label {
+  color: #4b607a;
+  font-weight: 600;
+}
+
+.descendant-report .dr-scope-controls select {
+  max-width: 100%;
+  padding: 8px 10px;
+  border: 1px solid #dbe3ee;
+  border-radius: 5px;
+  background: #fff;
+  color: #415a79;
+  font-size: 12px;
+}
+
+.descendant-report .dr-scope-controls > span {
+  margin-left: auto;
+  max-width: 340px;
+  color: var(--dr-muted);
+  font-size: 10px;
+  line-height: 1.6;
+}
+
+.descendant-report .dr-summary {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 18px 30px;
+  margin: 0 0 22px;
+  padding: 18px 20px;
+  border: 1px solid var(--dr-border);
+  border-radius: 7px;
+  background: #fff;
+}
+
+.descendant-report .dr-summary > div strong {
+  display: block;
+  color: #345c8e;
+  font-size: 23px;
+  font-weight: 600;
+  line-height: 1.25;
+}
+
+.descendant-report .dr-summary > div span {
+  display: block;
+  margin-top: 5px;
+  color: var(--dr-muted);
+  font-size: 11px;
+}
+
+.descendant-report .dr-summary p {
+  margin: 0 0 0 auto;
+  max-width: 320px;
+  color: #5d738e;
+  font-size: 11px;
+  line-height: 1.7;
+}
+
+.descendant-report .dr-summary p strong {
+  font-weight: 600;
+}
+
+.descendant-report .dr-summary p span {
+  display: block;
+  color: var(--dr-muted);
+}
+
+.descendant-report .dr-generation {
+  margin: 24px 0;
+}
+
+.descendant-report .dr-generation-heading {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 9px;
+  margin: 0 0 10px;
+  color: #425973;
+  font-size: 13px;
+  font-weight: 600;
+  line-height: 1.5;
+}
+
+.descendant-report .dr-generation-number {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-width: 29px;
+  padding: 5px 7px;
+  border: 1px solid #dbe6f2;
+  border-radius: 5px;
+  background: #f3f7fd;
+  color: #6587b0;
+  font-size: 11px;
+}
+
+.descendant-report .dr-generation-count {
+  margin-left: auto;
+  color: var(--dr-muted);
+  font-size: 10px;
+  font-weight: 400;
+}
+
+.descendant-report .dr-people {
+  margin: 0;
+  padding: 0;
+  border: 1px solid var(--dr-border);
+  border-radius: 7px;
+  background: #fff;
+  list-style: none;
+}
+
+.descendant-report .dr-person {
+  padding: 15px 18px 9px;
+}
+
+.descendant-report .dr-person + .dr-person {
+  border-top: 1px solid var(--dr-border);
+}
+
+.descendant-report .dr-person-summary {
+  display: grid;
+  grid-template-columns: minmax(160px, 1fr) minmax(180px, 1.35fr) 75px auto;
+  align-items: start;
+  gap: 18px;
+}
+
+.descendant-report .dr-person-name {
+  min-width: 0;
+}
+
+.descendant-report .dr-person h3 {
+  margin: 0;
+  color: #375571;
+  font-size: 13px;
+  font-weight: 650;
+  line-height: 1.5;
+  overflow-wrap: anywhere;
+}
+
+.descendant-report .dr-child-count {
+  text-align: center;
+}
+
+.descendant-report .dr-child-count strong {
+  display: block;
+  color: #577696;
+  font-size: 18px;
+  font-weight: 600;
+}
+
+.descendant-report .dr-child-count span {
+  display: block;
+  color: var(--dr-muted);
+  font-size: 9px;
+  line-height: 1.5;
+}
+
+.descendant-report .dr-explore {
+  padding: 7px 9px;
+  color: var(--dr-blue);
+  font-size: 11px;
+}
+
+.descendant-report .dr-record-details {
+  margin-top: 11px;
+}
+
+.descendant-report .dr-details-toggle {
+  display: inline-flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 6px;
+  padding: 4px 0;
+  border: 0;
+  background: transparent;
+  color: #5b7ca5;
+  font-size: 10px;
+  text-align: left;
+}
+
+.descendant-report .dr-details-toggle:hover {
+  color: var(--dr-blue);
+}
+
+.descendant-report .dr-details-toggle[aria-expanded="true"] > svg {
+  transform: rotate(180deg);
+}
+
+.descendant-report .dr-disputed-tag {
+  padding: 2px 5px;
+  border: 1px solid #eddec1;
+  border-radius: 3px;
+  background: #fffbf1;
+  color: #977747;
+  font-size: 9px;
+}
+
+.descendant-report .dr-record-content {
+  margin: 9px 0 7px;
+  padding: 13px 15px;
+  border: 1px solid #e6edf5;
+  border-radius: 5px;
+  background: #f8fafd;
+}
+
+.descendant-report .dr-record-content dl {
+  margin: 0;
+}
+
+.descendant-report .dr-record-content dl > div {
+  display: grid;
+  grid-template-columns: minmax(120px, 180px) minmax(0, 1fr);
+  gap: 10px;
+  margin-bottom: 9px;
+  font-size: 11px;
+  line-height: 1.7;
+}
+
+.descendant-report .dr-record-content dl > div:last-child {
+  margin-bottom: 0;
+}
+
+.descendant-report .dr-record-content dt {
+  color: #637a95;
+  font-weight: 600;
+  white-space: pre-wrap;
+  overflow-wrap: anywhere;
+}
+
+.descendant-report .dr-record-content dd {
+  margin: 0;
+  color: #52677e;
+  white-space: pre-wrap;
+  overflow-wrap: anywhere;
+}
+
+.descendant-report .dr-record-content ul {
+  margin: 0;
+  padding-left: 16px;
+  list-style: disc;
+}
+
+.descendant-report .dr-sources a {
+  color: var(--dr-blue);
+  text-decoration: underline;
+  text-underline-offset: 2px;
+}
+
+.descendant-report .dr-record-content .dr-uncertainty dt,
+.descendant-report .dr-record-content .dr-uncertainty dd {
+  color: #906d39;
+}
+
+.descendant-report .dr-empty {
+  padding: 37px 24px;
+  border: 1px dashed #d9e2ed;
+  border-radius: 7px;
+  background: #fff;
+  text-align: center;
+}
+
+.descendant-report .dr-empty > svg {
+  margin: 0 auto 12px;
+  color: #8fa8c6;
+}
+
+.descendant-report .dr-empty h2 {
+  margin: 0 0 10px;
+  color: #526d8d;
+  font-size: 18px;
+  font-weight: 600;
+}
+
+.descendant-report .dr-empty p {
+  max-width: 660px;
+  margin: 0 auto;
+  color: var(--dr-muted);
+  font-size: 12px;
+  line-height: 1.8;
+  overflow-wrap: anywhere;
+}
+
+.descendant-report .dr-empty button {
+  margin-top: 18px;
+}
+
+.descendant-report .dr-footer {
+  padding-top: 10px;
+  color: var(--dr-muted);
+  font-size: 10px;
+  line-height: 1.7;
+}
+
+@media screen {
+  .descendant-report .dr-record-content:not(.dr-is-open) {
+    display: none;
+  }
+}
+
+@media screen and (max-width: 760px) {
+  .descendant-report {
+    padding: 24px 16px 32px;
+  }
+
+  .descendant-report .dr-person-summary {
+    grid-template-columns: minmax(0, 1fr) 75px auto;
+    gap: 12px;
+  }
+
+  .descendant-report .dr-person-summary .dr-parents {
+    grid-column: 1 / -1;
+    grid-row: 2;
+  }
+
+  .descendant-report .dr-scope-controls > span {
+    width: 100%;
+    max-width: none;
+    margin-left: 0;
+  }
+
+  .descendant-report .dr-summary p {
+    width: 100%;
+    max-width: none;
+    margin-left: 0;
+  }
+}
+
+@media screen and (max-width: 480px) {
+  .descendant-report .dr-toolbar {
+    flex-wrap: wrap;
+    margin-bottom: 23px;
+  }
+
+  .descendant-report .dr-heading h1 {
+    font-size: 27px;
+  }
+
+  .descendant-report .dr-root {
+    padding: 17px 15px 12px;
+  }
+
+  .descendant-report .dr-root-heading {
+    flex-direction: column;
+    gap: 9px;
+  }
+
+  .descendant-report .dr-root-count {
+    align-self: flex-start;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    text-align: left;
+  }
+
+  .descendant-report .dr-root-count strong {
+    font-size: 20px;
+  }
+
+  .descendant-report .dr-person {
+    padding: 13px 12px 8px;
+  }
+
+  .descendant-report .dr-person-summary {
+    grid-template-columns: minmax(0, 1fr) 55px;
+  }
+
+  .descendant-report .dr-explore {
+    grid-row: 3;
+    grid-column: 1 / -1;
+    justify-self: start;
+  }
+
+  .descendant-report .dr-record-content dl > div {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 2px;
+  }
+
+  .descendant-report .dr-generation-count {
+    margin-left: 38px;
+    flex-basis: 100%;
+  }
+}
+
+@media print {
+  @page {
+    margin: 16mm 13mm;
+  }
+
+  body:has(.descendant-report) {
+    background: #fff !important;
+  }
+
+  body:has(.descendant-report) .app-header,
+  .descendant-report .dr-no-print {
+    display: none !important;
+  }
+
+  .descendant-report {
+    width: 100%;
+    max-width: none;
+    margin: 0;
+    padding: 0;
+    color: #17283b;
+    font-size: 10pt;
+  }
+
+  .descendant-report .dr-heading h1 {
+    font-size: 23pt;
+  }
+
+  .descendant-report .dr-root,
+  .descendant-report .dr-summary,
+  .descendant-report .dr-people,
+  .descendant-report .dr-caveat,
+  .descendant-report .dr-record-content,
+  .descendant-report .dr-empty {
+    background: #fff !important;
+    box-shadow: none !important;
+  }
+
+  .descendant-report .dr-root,
+  .descendant-report .dr-summary,
+  .descendant-report .dr-person-summary {
+    break-inside: avoid;
+  }
+
+  .descendant-report .dr-generation-heading {
+    break-after: avoid;
+  }
+
+  .descendant-report .dr-person {
+    padding: 11px 12px;
+  }
+
+  .descendant-report .dr-person-summary {
+    grid-template-columns: minmax(0, 1fr) minmax(0, 1.3fr) 65px;
+    gap: 12px;
+  }
+
+  .descendant-report .dr-record-content {
+    display: block !important;
+    height: auto !important;
+    max-height: none !important;
+    overflow: visible !important;
+    margin-top: 10px;
+    padding: 9px 11px;
+  }
+
+  .descendant-report .dr-record-content dl > div {
+    grid-template-columns: 125px minmax(0, 1fr);
+    font-size: 9pt;
+  }
+
+  .descendant-report .dr-record-content dt {
+    break-after: avoid;
+  }
+
+  .descendant-report .dr-dates,
+  .descendant-report .dr-parents,
+  .descendant-report .dr-summary p,
+  .descendant-report .dr-caveat p {
+    font-size: 9pt;
+  }
+
+  .descendant-report .dr-generations,
+  .descendant-report .dr-generation,
+  .descendant-report .dr-people {
+    overflow: visible !important;
+    height: auto !important;
+    max-height: none !important;
+  }
+
+  .descendant-report a {
+    color: #17283b;
+  }
+}

@@ -1,0 +1,742 @@
+{
+  "version": 2,
+  "research_date": "2026-11-29",
+  "base_csv": "seed-v2-41.csv",
+  "records_directory": "research/extension-v2",
+  "scope": "Missing parents and selected siblings around existing families, with individually sourced parent links. This remains selected coverage, not a complete offspring census.",
+  "records": [
+    {
+      "id": "matilda-of-scotland",
+      "type": "relative",
+      "parent_ids": [],
+      "sources": [
+        "https://www.oxforddnb.com/display/10.1093/ref:odnb/9780198614128.001.0001/odnb-9780198614128-e-18336",
+        "https://www.oxforddnb.com/view/article/29453",
+        "https://www.bl.uk/stories/blogs/posts/900-years-since-the-white-ship-disaster",
+        "https://museumofoxford.org/empress-matilda-lady-of-the-english/"
+      ],
+      "display_overrides": {
+        "name": "Matilda of Scotland"
+      },
+      "curation_note": ""
+    },
+    {
+      "id": "geoffrey-v-of-anjou",
+      "type": "relative",
+      "parent_ids": [],
+      "sources": [
+        "https://www.britannica.com/biography/Geoffrey-IV-count-of-Anjou",
+        "https://www.oxforddnb.com/display/10.1093/ref:odnb/9780198614128.001.0001/odnb-9780198614128-e-12949",
+        "https://www.westminster-abbey.org/abbey-commemorations/royals/henry-ii",
+        "https://www.oxfordreference.com/display/10.1093/acref/9780191758027.001.0001/acref-9780191758027-e-1452"
+      ],
+      "display_overrides": {
+        "name": "Geoffrey V of Anjou"
+      },
+      "curation_note": ""
+    },
+    {
+      "id": "eleanor-of-aquitaine",
+      "type": "relative",
+      "parent_ids": [],
+      "sources": [
+        "https://www.britannica.com/biography/Eleanor-of-Aquitaine",
+        "https://epistolae.ctl.columbia.edu/woman/24.html",
+        "https://www.oxforddnb.com/view/article/12957/12957?back=,26365,18338,12949,8618",
+        "https://www.westminster-abbey.org/abbey-commemorations/royals/richard-i",
+        "https://www.britannica.com/biography/Henry-II-king-of-England",
+        "https://www.royal.uk/henry-ii"
+      ],
+      "display_overrides": {
+        "name": "Eleanor of Aquitaine"
+      },
+      "curation_note": ""
+    },
+    {
+      "id": "isabella-of-angouleme",
+      "type": "relative",
+      "parent_ids": [],
+      "sources": [
+        "https://www.oxforddnb.com/display/10.1093/ref:odnb/9780198614128.001.0001/odnb-9780198614128-e-14483?mediaType=Article",
+        "https://epistolae.ctl.columbia.edu/woman/71.html",
+        "https://epistolae.ctl.columbia.edu/woman/25295.html",
+        "https://www.britannica.com/biography/Isabella-of-Angouleme"
+      ],
+      "display_overrides": {
+        "name": "Isabella of Angoulême"
+      },
+      "curation_note": ""
+    },
+    {
+      "id": "eleanor-of-provence",
+      "type": "relative",
+      "parent_ids": [],
+      "sources": [
+        "https://www.oxforddnb.com/display/10.1093/ref:odnb/9780198614128.001.0001/odnb-9780198614128-e-8620",
+        "https://epistolae.ctl.columbia.edu/woman/76.html",
+        "https://www.westminster-abbey.org/abbey-commemorations/royals/edward-i-and-eleanor-of-castile",
+        "https://www.westminster-abbey.org/abbey-commemorations/royals/edmund-earl-of-lancaster-and-aveline-de-forz",
+        "https://www.encyclopedia.com/women/encyclopedias-almanacs-transcripts-and-maps/eleanor-provence-c-1222-1291"
+      ],
+      "display_overrides": {
+        "name": "Eleanor of Provence"
+      },
+      "curation_note": ""
+    },
+    {
+      "id": "eleanor-of-castile",
+      "type": "relative",
+      "parent_ids": [],
+      "sources": [
+        "https://www.oxforddnb.com/display/10.1093/ref:odnb/9780198614128.001.0001/odnb-9780198614128-e-8619?p=emailAUeRIIOxvXfDA&d=%2F10.1093%2Fref%3Aodnb%2F9780198614128.001.0001%2Fodnb-9780198614128-e-8619",
+        "https://www.hrp.org.uk/tower-of-london/history-and-stories/eleanor-of-castile/",
+        "https://www.britannica.com/biography/Eleanor-of-Castile",
+        "https://academic.oup.com/oxford-dictionary-of-national-biography/reference/63486/reference-article/580777379",
+        "https://www.britannica.com/biography/Edward-II-king-of-England"
+      ],
+      "display_overrides": {
+        "name": "Eleanor of Castile"
+      },
+      "curation_note": ""
+    },
+    {
+      "id": "margaret-of-france",
+      "type": "relative",
+      "parent_ids": [],
+      "sources": [
+        "https://www.oxforddnb.com/display/10.1093/ref:odnb/9780198614128.001.0001/odnb-9780198614128-e-18046",
+        "https://www.westminster-abbey.org/abbey-commemorations/royals/edward-i-and-eleanor-of-castile",
+        "https://www.encyclopedia.com/women/encyclopedias-almanacs-transcripts-and-maps/margaret-france-c-1282-1318"
+      ],
+      "display_overrides": {
+        "name": "Margaret of France"
+      },
+      "curation_note": ""
+    },
+    {
+      "id": "isabella-of-france",
+      "type": "relative",
+      "parent_ids": [],
+      "sources": [
+        "https://www.britannica.com/biography/Isabella-of-France",
+        "https://www.westminster-abbey.org/abbey-commemorations/royals/john-of-eltham-earl-of-cornwall",
+        "https://www.westminster-abbey.org/abbey-commemorations/royals/edward-iii-and-philippa-of-hainault",
+        "https://academic.oup.com/oxford-dictionary-of-national-biography/reference/63486/reference-article/580297051"
+      ],
+      "display_overrides": {
+        "name": "Isabella of France"
+      },
+      "curation_note": ""
+    },
+    {
+      "id": "philippa-of-hainault",
+      "type": "relative",
+      "parent_ids": [],
+      "sources": [
+        "https://www.westminster-abbey.org/abbey-commemorations/royals/edward-iii-and-philippa-of-hainault",
+        "https://www.britannica.com/biography/Philippa-of-Hainaut",
+        "https://www.npg.org.uk/collections/search/person/mp03536/philippa-of-hainault",
+        "https://www.westminster-abbey.org/abbey-commemorations/royals/edward-of-woodstock-the-black-prince/",
+        "https://www.westminster-abbey.org/abbey-commemorations/royals/lionel-of-antwerp-duke-of-clarence/",
+        "https://kids.britannica.com/students/article/John-of-Gaunt/327704"
+      ],
+      "display_overrides": {
+        "name": "Philippa of Hainault",
+        "death": "August 1369"
+      },
+      "curation_note": ""
+    },
+    {
+      "id": "joan-of-kent",
+      "type": "relative",
+      "parent_ids": [
+        "edmund-of-woodstock"
+      ],
+      "sources": [
+        "https://archives.history.ac.uk/richardII/joan.html",
+        "https://scholarworks.iu.edu/journals/index.php/tmr/article/view/24226",
+        "https://www.britannica.com/biography/Richard-II-king-of-England"
+      ],
+      "display_overrides": {
+        "name": "Joan of Kent"
+      },
+      "curation_note": ""
+    },
+    {
+      "id": "blanche-of-lancaster",
+      "type": "relative",
+      "parent_ids": [],
+      "sources": [
+        "https://www.oxforddnb.com/display/10.1093/ref:odnb/9780198614128.001.0001/odnb-9780198614128-e-54463",
+        "https://fmg.ac/phocadownload/userupload/foundations1/issue5/307Beaumont.pdf",
+        "https://www.britannica.com/biography/Henry-IV-king-of-England"
+      ],
+      "display_overrides": {
+        "name": "Blanche of Lancaster",
+        "birth": "1340–1347",
+        "death": "1368"
+      },
+      "curation_note": "Display dates retain the Oxford DNB birth-year range and only the death year established in the saved evidence; the exact raw death day was not supported by the reviewed excerpts."
+    },
+    {
+      "id": "mary-de-bohun",
+      "type": "relative",
+      "parent_ids": [],
+      "sources": [
+        "https://academic.oup.com/oxford-dictionary-of-national-biography/reference/63486/reference-article-abstract/580667861?redirectedFrom=fulltext",
+        "https://www.westminster-abbey.org/abbey-commemorations/royals/henry-v-and-catherine-de-valois",
+        "https://www.britannica.com/biography/Henry-V-king-of-England",
+        "https://www.westminster-abbey.org/abbey-commemorations/royals/henry-iv"
+      ],
+      "display_overrides": {
+        "name": "Mary de Bohun",
+        "birth": "c. 1369",
+        "death": "June 1394"
+      },
+      "curation_note": "The display retains only the approximate birth year and death month established in the saved evidence, rather than unsupported exact-date precision."
+    },
+    {
+      "id": "catherine-of-valois",
+      "type": "relative",
+      "parent_ids": [],
+      "sources": [
+        "https://www.britannica.com/biography/Catherine-of-Valois",
+        "https://www.westminster-abbey.org/abbey-commemorations/royals/henry-v-and-catherine-de-valois",
+        "https://www.hrp.org.uk/tower-of-london/history-and-stories/henry-vi/",
+        "https://www.britannica.com/biography/Henry-VI-king-of-England"
+      ],
+      "display_overrides": {
+        "name": "Catherine of Valois"
+      },
+      "curation_note": ""
+    },
+    {
+      "id": "joan-of-england-queen-of-scots",
+      "type": "relative",
+      "parent_ids": [
+        "john",
+        "isabella-of-angouleme"
+      ],
+      "sources": [
+        "https://www.encyclopedia.com/women/encyclopedias-almanacs-transcripts-and-maps/joan-1210-1238",
+        "https://www.encyclopedia.com/women/encyclopedias-almanacs-transcripts-and-maps/isabella-angouleme-1186-1246",
+        "https://www.britannica.com/biography/John-king-of-England"
+      ],
+      "display_overrides": {
+        "name": "Joan of England, Queen of Scots"
+      },
+      "curation_note": ""
+    },
+    {
+      "id": "isabella-of-england-empress",
+      "type": "relative",
+      "parent_ids": [
+        "john",
+        "isabella-of-angouleme"
+      ],
+      "sources": [
+        "https://www.oxforddnb.com/abstract/10.1093/ref:odnb/9780198614128.001.0001/odnb-9780198614128-e-14482",
+        "https://www.encyclopedia.com/women/encyclopedias-almanacs-transcripts-and-maps/isabella-england-1214-1241"
+      ],
+      "display_overrides": {
+        "name": "Isabella of England, Empress"
+      },
+      "curation_note": ""
+    },
+    {
+      "id": "margaret-of-england-queen-of-scots",
+      "type": "relative",
+      "parent_ids": [
+        "henry-iii",
+        "eleanor-of-provence"
+      ],
+      "sources": [
+        "https://www.oxfordreference.com/display/10.1093/oi/authority.20110803100133711",
+        "https://en.wikisource.org/wiki/Dictionary_of_National_Biography,_1885-1900/Margaret_(1240-1275)",
+        "https://epistolae.ctl.columbia.edu/woman/76.html",
+        "https://www.royal.uk/alexander-iii-r-1249-1286",
+        "https://www.encyclopedia.com/women/dictionaries-thesauruses-pictures-and-press-releases/margaret-1240-1275"
+      ],
+      "display_overrides": {
+        "name": "Margaret of England, Queen of Scots"
+      },
+      "curation_note": ""
+    },
+    {
+      "id": "beatrice-of-england-duchess-of-brittany",
+      "type": "relative",
+      "parent_ids": [
+        "henry-iii",
+        "eleanor-of-provence"
+      ],
+      "sources": [
+        "https://www.encyclopedia.com/women/dictionaries-thesauruses-pictures-and-press-releases/beatrice-1242-1275",
+        "https://www.westminster-abbey.org/abbey-commemorations/royals/henry-iii",
+        "https://www.unofficialroyalty.com/beatrice-of-england-countess-of-richmond/"
+      ],
+      "display_overrides": {
+        "name": "Beatrice of England, Countess of Richmond"
+      },
+      "curation_note": ""
+    },
+    {
+      "id": "katherine-of-england",
+      "type": "relative",
+      "parent_ids": [
+        "henry-iii",
+        "eleanor-of-provence"
+      ],
+      "sources": [
+        "https://www.westminster-abbey.org/abbey-commemorations/royals/katherine-daughter-of-henry-iii",
+        "https://www.cambridge.org/core/journals/antiquaries-journal/article/tomb-monument-of-katherine-daughter-of-henry-iii-and-eleanor-of-provence-12537/99A8452AF0B32246C612A306C23DA533"
+      ],
+      "display_overrides": {
+        "name": "Katherine of England"
+      },
+      "curation_note": ""
+    },
+    {
+      "id": "eleanor-of-england-countess-of-bar",
+      "type": "relative",
+      "parent_ids": [
+        "edward-i",
+        "eleanor-of-castile"
+      ],
+      "sources": [
+        "https://academic.oup.com/oxford-dictionary-of-national-biography/reference/63486/reference-article-abstract/579358368",
+        "https://repository.lincoln.ac.uk/articles/chapter/Eleanor_Eleanor_of_England_1269-1298_countess_of_Bar_and_princess/24392269",
+        "https://www.westminster-abbey.org/abbey-commemorations/commemorations/eleanor-countess-of-bar",
+        "https://www.westminster-abbey.org/abbey-commemorations/royals/edward-i-and-eleanor-of-castile",
+        "https://www.unofficialroyalty.com/eleanor-of-england-countess-of-bar/"
+      ],
+      "display_overrides": {
+        "name": "Eleanor of England, Countess of Bar"
+      },
+      "curation_note": ""
+    },
+    {
+      "id": "margaret-of-england-duchess-of-brabant",
+      "type": "relative",
+      "parent_ids": [
+        "edward-i",
+        "eleanor-of-castile"
+      ],
+      "sources": [
+        "https://www.westminster-abbey.org/abbey-commemorations/royals/margaret-daughter-of-edward-i",
+        "https://thefreelancehistorywriter.com/2020/06/12/margaret-of-england-duchess-of-brabant/",
+        "https://www.royal.uk/edward-i-longshanks",
+        "https://www.oxforddnb.com/display/10.1093/ref:odnb/9780198614128.001.0001/odnb-9780198614128-e-8518?d=%2F10.1093%2Fref%3Aodnb%2F9780198614128.001.0001%2Fodnb-9780198614128-e-8518&p=emailAutpMKekrlxhk"
+      ],
+      "display_overrides": {
+        "name": "Margaret of England, Duchess of Brabant"
+      },
+      "curation_note": ""
+    },
+    {
+      "id": "mary-of-woodstock",
+      "type": "relative",
+      "parent_ids": [
+        "edward-i",
+        "eleanor-of-castile"
+      ],
+      "sources": [
+        "https://academic.oup.com/oxford-dictionary-of-national-biography/reference/63486/reference-article/581128841",
+        "https://scholarworks.wmich.edu/cgi/viewcontent.cgi?article=1273&context=mff"
+      ],
+      "display_overrides": {
+        "name": "Mary of Woodstock",
+        "birth": "March 1278"
+      },
+      "curation_note": ""
+    },
+    {
+      "id": "elizabeth-of-rhuddlan",
+      "type": "relative",
+      "parent_ids": [
+        "edward-i",
+        "eleanor-of-castile"
+      ],
+      "sources": [
+        "https://fmg.ac/publications/journal/vol-6/277-fnd6-13",
+        "https://www.encyclopedia.com/women/dictionaries-thesauruses-pictures-and-press-releases/elizabeth-plantagenet-1282-1316",
+        "https://www.historyofroyalwomen.com/elizabeth-of-rhuddlan/elizabeth-of-rhuddlan-the-kings-favourite-sister/"
+      ],
+      "display_overrides": {
+        "name": "Elizabeth of Rhuddlan"
+      },
+      "curation_note": ""
+    },
+    {
+      "id": "alphonso-earl-of-chester",
+      "type": "relative",
+      "parent_ids": [
+        "edward-i",
+        "eleanor-of-castile"
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Alphonso,_Earl_of_Chester",
+        "https://www.unofficialroyalty.com/alfonso-of-england-earl-of-chester/",
+        "https://thehistoryjar.com/2013/04/21/alphonso-earl-of-chester/"
+      ],
+      "display_overrides": {
+        "name": "Alphonso, Earl of Chester"
+      },
+      "curation_note": ""
+    },
+    {
+      "id": "thomas-of-brotherton",
+      "type": "relative",
+      "parent_ids": [
+        "edward-i",
+        "margaret-of-france"
+      ],
+      "sources": [
+        "https://www.oxforddnb.com/view/10.1093/ref:odnb/9780198614128.001.0001/odnb-9780198614128-e-27196",
+        "https://www.britannica.com/biography/Thomas-of-Brotherton-earl-of-Norfolk",
+        "https://www.westminster-abbey.org/abbey-commemorations/royals/edward-i-and-eleanor-of-castile"
+      ],
+      "display_overrides": {
+        "name": "Thomas of Brotherton"
+      },
+      "curation_note": ""
+    },
+    {
+      "id": "edmund-of-woodstock",
+      "type": "relative",
+      "parent_ids": [
+        "edward-i",
+        "margaret-of-france"
+      ],
+      "sources": [
+        "https://www.westminster-abbey.org/abbey-commemorations/commemorations/edmund-1st-earl-of-kent",
+        "https://www.britannica.com/biography/Edmund-Plantagenet-1st-earl-of-Kent",
+        "https://en.wikisource.org/wiki/Dictionary_of_National_Biography,_1885-1900/Edmund_of_Woodstock"
+      ],
+      "display_overrides": {
+        "name": "Edmund of Woodstock"
+      },
+      "curation_note": ""
+    },
+    {
+      "id": "eleanor-of-england-1306",
+      "type": "relative",
+      "parent_ids": [
+        "edward-i",
+        "margaret-of-france"
+      ],
+      "sources": [
+        "https://www.westminster-abbey.org/abbey-commemorations/royals/edward-i-and-eleanor-of-castile",
+        "https://thefreelancehistorywriter.com/2015/07/24/marguerite-of-france-queen-of-england/",
+        "https://www.royal.uk/edward-i-longshanks"
+      ],
+      "display_overrides": {
+        "name": "Eleanor of England (1306)"
+      },
+      "curation_note": ""
+    },
+    {
+      "id": "eleanor-of-woodstock",
+      "type": "relative",
+      "parent_ids": [
+        "edward-ii",
+        "isabella-of-france"
+      ],
+      "sources": [
+        "https://www.encyclopedia.com/women/encyclopedias-almanacs-transcripts-and-maps/eleanor-woodstock-1318-1355",
+        "https://thefreelancehistorywriter.com/2022/03/04/eleanor-of-woodstock-duchess-of-guelders/",
+        "https://www.unofficialroyalty.com/eleanor-of-woodstock-duchess-of-guelders/"
+      ],
+      "display_overrides": {
+        "name": "Eleanor of Woodstock"
+      },
+      "curation_note": ""
+    },
+    {
+      "id": "joan-of-the-tower",
+      "type": "relative",
+      "parent_ids": [
+        "edward-ii",
+        "isabella-of-france"
+      ],
+      "sources": [
+        "https://www.encyclopedia.com/women/encyclopedias-almanacs-transcripts-and-maps/joan-tower-1321-1362",
+        "https://www.oxforddnb.com/display/10.1093/ref:odnb/9780198614128.001.0001/odnb-9780198614128-e-14484?d=%2F10.1093%2Fref%3Aodnb%2F9780198614128.001.0001%2Fodnb-9780198614128-e-14484&p=emailAigX2%2FmUJ2UGY",
+        "https://www.oxforddnb.com/display/10.1093/ref:odnb/9780198614128.001.0001/odnb-9780198614128-e-8518?d=%2F10.1093%2Fref%3Aodnb%2F9780198614128.001.0001%2Fodnb-9780198614128-e-8518&p=emailAutpMKekrlxhk",
+        "https://www.britannica.com/biography/David-II",
+        "https://www.oxforddnb.com/display/10.1093/ref:odnb/9780198614128.001.0001/odnb-9780198614128-e-3726?p=emailAQ8XdD6Oin8LM&d=/10.1093/ref:odnb/9780198614128.001.0001/odnb-9780198614128-e-3726"
+      ],
+      "display_overrides": {
+        "name": "Joan of the Tower"
+      },
+      "curation_note": ""
+    },
+    {
+      "id": "isabella-of-england-countess-of-bedford",
+      "type": "relative",
+      "parent_ids": [
+        "edward-iii",
+        "philippa-of-hainault"
+      ],
+      "sources": [
+        "https://academic.oup.com/oxford-dictionary-of-national-biography/reference/63486/reference-article/580780910",
+        "https://www.oxforddnb.com/display/10.1093/ref:odnb/9780198614128.001.0001/odnb-9780198614128-e-14485",
+        "https://www.westminster-abbey.org/abbey-commemorations/royals/edward-iii-and-philippa-of-hainault"
+      ],
+      "display_overrides": {
+        "name": "Isabella of England, Countess of Bedford"
+      },
+      "curation_note": ""
+    },
+    {
+      "id": "joan-of-england-1335",
+      "type": "relative",
+      "parent_ids": [
+        "edward-iii",
+        "philippa-of-hainault"
+      ],
+      "sources": [
+        "https://www.westminster-abbey.org/abbey-commemorations/royals/joan-daughter-of-edward-iii",
+        "https://www.cuhags.cam/gen/tng/familygroup.php?familyID=F228&tree=tree1"
+      ],
+      "display_overrides": {
+        "name": "Joan of England (1335)"
+      },
+      "curation_note": ""
+    },
+    {
+      "id": "edmund-of-langley",
+      "type": "relative",
+      "parent_ids": [
+        "edward-iii",
+        "philippa-of-hainault"
+      ],
+      "sources": [
+        "https://www.westminster-abbey.org/abbey-commemorations/royals/edmund-of-langley-duke-of-york",
+        "https://www.westminster-abbey.org/abbey-commemorations/royals/edward-iii-and-philippa-of-hainault",
+        "https://www.britannica.com/biography/Edmund-of-Langley-1st-Duke-of-York",
+        "https://www.oxforddnb.com/display/10.1093/ref:odnb/9780198614128.001.0001/odnb-9780198614128-e-22110?d=%2F10.1093%2Fref%3Aodnb%2F9780198614128.001.0001%2Fodnb-9780198614128-e-22110&p=emailA2VzPcUvP9iEc"
+      ],
+      "display_overrides": {
+        "name": "Edmund of Langley"
+      },
+      "curation_note": ""
+    },
+    {
+      "id": "mary-of-england-duchess-of-brittany",
+      "type": "relative",
+      "parent_ids": [
+        "edward-iii",
+        "philippa-of-hainault"
+      ],
+      "sources": [
+        "https://www.westminster-abbey.org/abbey-commemorations/royals/mary-duchess-of-brittany",
+        "https://www.westminster-abbey.org/abbey-commemorations/royals/edward-iii-and-philippa-of-hainault",
+        "https://www.unofficialroyalty.com/mary-of-waltham-duchess-of-brittany/",
+        "https://www.historyofroyalwomen.com/the-royal-women/mary-of-waltham-the-young-duchess-of-brittany/"
+      ],
+      "display_overrides": {
+        "name": "Mary of England, Duchess of Brittany",
+        "death": "1361 or 1362"
+      },
+      "curation_note": "The display preserves the death-year disagreement between the institutional account and secondary references instead of selecting one as settled."
+    },
+    {
+      "id": "margaret-of-england-countess-of-pembroke",
+      "type": "relative",
+      "parent_ids": [
+        "edward-iii",
+        "philippa-of-hainault"
+      ],
+      "sources": [
+        "https://www.westminster-abbey.org/abbey-commemorations/royals/edward-iii-and-philippa-of-hainault",
+        "https://www.encyclopedia.com/women/encyclopedias-almanacs-transcripts-and-maps/margaret-1346-1361",
+        "https://www.unofficialroyalty.com/margaret-of-windsor-countess-of-pembroke/",
+        "https://en.wikipedia.org/wiki/Margaret,_Countess_of_Pembroke"
+      ],
+      "display_overrides": {
+        "name": "Margaret of England, Countess of Pembroke",
+        "death": "after Oct 1361"
+      },
+      "curation_note": ""
+    },
+    {
+      "id": "thomas-of-woodstock",
+      "type": "relative",
+      "parent_ids": [
+        "edward-iii",
+        "philippa-of-hainault"
+      ],
+      "sources": [
+        "https://www.westminster-abbey.org/abbey-commemorations/royals/thomas-of-woodstock-duke-of-gloucester",
+        "https://www.westminster-abbey.org/abbey-commemorations/royals/edward-iii-and-philippa-of-hainault",
+        "https://www.britannica.com/biography/Thomas-of-Woodstock-Duke-of-Gloucester",
+        "https://www.oxforddnb.com/view/10.1093/ref:odnb/9780198614128.001.0001/odnb-9780198614128-e-27197",
+        "https://en.wikisource.org/wiki/Dictionary_of_National_Biography,_1885-1900/Thomas_of_Woodstock"
+      ],
+      "display_overrides": {
+        "name": "Thomas of Woodstock",
+        "death": "probably Sept 1397"
+      },
+      "curation_note": ""
+    }
+  ],
+  "existing_parent_links": [
+    {
+      "child_id": "empress-matilda",
+      "parent_id": "matilda-of-scotland",
+      "research_id": "matilda-of-scotland",
+      "url": "https://museumofoxford.org/empress-matilda-lady-of-the-english/"
+    },
+    {
+      "child_id": "william-adelin",
+      "parent_id": "matilda-of-scotland",
+      "research_id": "matilda-of-scotland",
+      "url": "https://www.oxforddnb.com/view/article/29453"
+    },
+    {
+      "child_id": "henry-ii",
+      "parent_id": "geoffrey-v-of-anjou",
+      "research_id": "geoffrey-v-of-anjou",
+      "url": "https://www.oxforddnb.com/display/10.1093/ref:odnb/9780198614128.001.0001/odnb-9780198614128-e-12949"
+    },
+    {
+      "child_id": "henry-the-young-king",
+      "parent_id": "eleanor-of-aquitaine",
+      "research_id": "eleanor-of-aquitaine",
+      "url": "https://www.oxforddnb.com/view/article/12957/12957?back=,26365,18338,12949,8618"
+    },
+    {
+      "child_id": "matilda-of-england",
+      "parent_id": "eleanor-of-aquitaine",
+      "research_id": "eleanor-of-aquitaine",
+      "url": "https://epistolae.ctl.columbia.edu/woman/24.html"
+    },
+    {
+      "child_id": "richard-i",
+      "parent_id": "eleanor-of-aquitaine",
+      "research_id": "eleanor-of-aquitaine",
+      "url": "https://www.westminster-abbey.org/abbey-commemorations/royals/richard-i"
+    },
+    {
+      "child_id": "john",
+      "parent_id": "eleanor-of-aquitaine",
+      "research_id": "eleanor-of-aquitaine",
+      "url": "https://epistolae.ctl.columbia.edu/woman/24.html"
+    },
+    {
+      "child_id": "geoffrey-of-brittany",
+      "parent_id": "eleanor-of-aquitaine",
+      "research_id": "eleanor-of-aquitaine",
+      "url": "https://epistolae.ctl.columbia.edu/woman/24.html"
+    },
+    {
+      "child_id": "eleanor-of-england",
+      "parent_id": "eleanor-of-aquitaine",
+      "research_id": "eleanor-of-aquitaine",
+      "url": "https://epistolae.ctl.columbia.edu/woman/24.html"
+    },
+    {
+      "child_id": "joan-of-england",
+      "parent_id": "eleanor-of-aquitaine",
+      "research_id": "eleanor-of-aquitaine",
+      "url": "https://epistolae.ctl.columbia.edu/woman/24.html"
+    },
+    {
+      "child_id": "henry-iii",
+      "parent_id": "isabella-of-angouleme",
+      "research_id": "isabella-of-angouleme",
+      "url": "https://epistolae.ctl.columbia.edu/woman/71.html"
+    },
+    {
+      "child_id": "richard-of-cornwall",
+      "parent_id": "isabella-of-angouleme",
+      "research_id": "isabella-of-angouleme",
+      "url": "https://epistolae.ctl.columbia.edu/woman/71.html"
+    },
+    {
+      "child_id": "eleanor-of-england-countess-of-leicester",
+      "parent_id": "isabella-of-angouleme",
+      "research_id": "isabella-of-angouleme",
+      "url": "https://epistolae.ctl.columbia.edu/woman/71.html"
+    },
+    {
+      "child_id": "edward-i",
+      "parent_id": "eleanor-of-provence",
+      "research_id": "eleanor-of-provence",
+      "url": "https://www.westminster-abbey.org/abbey-commemorations/royals/edward-i-and-eleanor-of-castile"
+    },
+    {
+      "child_id": "edmund-crouchback",
+      "parent_id": "eleanor-of-provence",
+      "research_id": "eleanor-of-provence",
+      "url": "https://www.westminster-abbey.org/abbey-commemorations/royals/edmund-earl-of-lancaster-and-aveline-de-forz"
+    },
+    {
+      "child_id": "joan-of-acre",
+      "parent_id": "eleanor-of-castile",
+      "research_id": "eleanor-of-castile",
+      "url": "https://academic.oup.com/oxford-dictionary-of-national-biography/reference/63486/reference-article/580777379"
+    },
+    {
+      "child_id": "edward-ii",
+      "parent_id": "eleanor-of-castile",
+      "research_id": "eleanor-of-castile",
+      "url": "https://www.britannica.com/biography/Edward-II-king-of-England"
+    },
+    {
+      "child_id": "edward-iii",
+      "parent_id": "isabella-of-france",
+      "research_id": "isabella-of-france",
+      "url": "https://academic.oup.com/oxford-dictionary-of-national-biography/reference/63486/reference-article/580297051"
+    },
+    {
+      "child_id": "john-of-eltham",
+      "parent_id": "isabella-of-france",
+      "research_id": "isabella-of-france",
+      "url": "https://www.westminster-abbey.org/abbey-commemorations/royals/john-of-eltham-earl-of-cornwall"
+    },
+    {
+      "child_id": "edward-black-prince",
+      "parent_id": "philippa-of-hainault",
+      "research_id": "philippa-of-hainault",
+      "url": "https://www.westminster-abbey.org/abbey-commemorations/royals/edward-of-woodstock-the-black-prince/"
+    },
+    {
+      "child_id": "lionel-of-antwerp",
+      "parent_id": "philippa-of-hainault",
+      "research_id": "philippa-of-hainault",
+      "url": "https://www.westminster-abbey.org/abbey-commemorations/royals/lionel-of-antwerp-duke-of-clarence/"
+    },
+    {
+      "child_id": "john-of-gaunt",
+      "parent_id": "philippa-of-hainault",
+      "research_id": "philippa-of-hainault",
+      "url": "https://kids.britannica.com/students/article/John-of-Gaunt/327704"
+    },
+    {
+      "child_id": "richard-ii",
+      "parent_id": "joan-of-kent",
+      "research_id": "joan-of-kent",
+      "url": "https://www.britannica.com/biography/Richard-II-king-of-England"
+    },
+    {
+      "child_id": "henry-iv",
+      "parent_id": "blanche-of-lancaster",
+      "research_id": "blanche-of-lancaster",
+      "url": "https://www.britannica.com/biography/Henry-IV-king-of-England"
+    },
+    {
+      "child_id": "henry-v",
+      "parent_id": "mary-de-bohun",
+      "research_id": "mary-de-bohun",
+      "url": "https://www.westminster-abbey.org/abbey-commemorations/royals/henry-v-and-catherine-de-valois"
+    },
+    {
+      "child_id": "henry-vi",
+      "parent_id": "catherine-of-valois",
+      "research_id": "catherine-of-valois",
+      "url": "https://www.westminster-abbey.org/abbey-commemorations/royals/henry-v-and-catherine-de-valois"
+    }
+  ],
+  "omitted_candidates": []
+}
