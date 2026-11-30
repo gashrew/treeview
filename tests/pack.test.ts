@@ -187,3 +187,36 @@ describe("direct line with spouses", () => {
     expect(line.nodes.length).toBeLessThan(30);
   });
 });
+
+describe("all lines of descent", () => {
+  const dataset = buildPackDataset([william()]);
+  const build = async (a: string, b: string) =>
+    (await import("../client/src/lib/family/relationships")).buildRelationshipMap(dataset.people, a, b, { scope: "lines", generations: 0 });
+
+  it("shows both of Richard II's descents from William I", async () => {
+    const map = await build("william-i", "richard-ii");
+    expect(map.lines?.routeCount).toBe(2);
+    expect(map.lines?.ancestorIds).toEqual(["william-i"]);
+    const line = new Set(map.lines!.personIds);
+    for (const id of ["edmund-of-woodstock", "joan-of-kent", "edward-ii", "edward-iii", "edward-black-prince"])
+      expect(line.has(id)).toBe(true);
+    expect(line.has("richard-i")).toBe(false); // a sibling, not on any line
+    const shown = new Set(map.nodes.map(node => node.person.id));
+    expect(shown.has("philippa-of-hainault")).toBe(true); // spouse on a line
+    expect(shown.has("william-ii")).toBe(false);
+  });
+
+  it("runs cousins' lines down from their nearest common ancestors, counting a couple once", async () => {
+    const map = await build("edward-of-norwich", "roger-mortimer-4th-earl-of-march");
+    expect(map.lines?.ancestorIds.sort()).toEqual(["edward-iii", "philippa-of-hainault"]);
+    expect(map.lines?.routeCount).toBe(2);
+    const line = new Set(map.lines!.personIds);
+    for (const id of ["edmund-of-langley", "lionel-of-antwerp", "philippa-countess-of-ulster"]) expect(line.has(id)).toBe(true);
+  });
+
+  it("falls back to the shortest connection when there is no shared ancestor", async () => {
+    const map = await build("matilda-of-flanders", "matilda-of-scotland");
+    expect(map.lines).toBeUndefined();
+    expect(map.warnings.join(" ")).toMatch(/no recorded ancestor/);
+  });
+});

@@ -83,6 +83,7 @@ interface MapRevision extends Comparison {
 const SCOPE_LABELS: Record<MapScope, string> = {
   connection: "Connection only",
   line: "Direct line with spouses",
+  lines: "All lines of descent",
   context: "Nearby family context",
   all: "All connected records",
 };
@@ -634,14 +635,20 @@ export function RelationshipMap({
     () => [...new Set([...map.warnings, ...marriageData.warnings])],
     [map.warnings, marriageData.warnings]
   );
+  const lineSet = useMemo(
+    () => new Set(map.lines?.personIds ?? []),
+    [map.lines]
+  );
   const nodes = useMemo(
     () =>
       map.nodes.map(node => ({
         ...node,
+        // In "All lines of descent" every line is highlighted, not just the shortest.
+        onPath: node.onPath || lineSet.has(node.person.id),
         x: node.x + PAD_X,
         y: node.y + PAD_Y,
       })),
-    [map.nodes]
+    [map.nodes, lineSet]
   );
   const routedEdges = useMemo(
     () => buildFamilyConnectors(nodes, map.edges),
@@ -649,10 +656,20 @@ export function RelationshipMap({
   );
   const pathEdges = useMemo(
     () =>
-      new Set(
-        map.connection.steps.map(step => edgeKey(step.kind, step.from, step.to))
-      ),
-    [map.connection.steps]
+      new Set([
+        ...map.connection.steps.map(step =>
+          edgeKey(step.kind, step.from, step.to)
+        ),
+        ...map.edges
+          .filter(
+            edge =>
+              edge.kind === "parent" &&
+              lineSet.has(edge.from) &&
+              lineSet.has(edge.to)
+          )
+          .map(edge => edgeKey(edge.kind, edge.from, edge.to)),
+      ]),
+    [map.connection.steps, map.edges, lineSet]
   );
   const displayedEdges = useMemo(() => {
     const hasFocus = Boolean(focusedEdgeId || inspectedId);
@@ -783,9 +800,16 @@ export function RelationshipMap({
         data,
         {
           title: `${nameA} and ${nameB}`,
-          connection: steps.length
-            ? steps
-            : ["No connection between these two people is recorded in this data."],
+          connection: [
+            ...(map.lines
+              ? [
+                  `${map.lines.routeCount} recorded ${map.lines.routeCount === 1 ? "line" : "lines"} of descent from ${map.lines.ancestorIds.map(id => byId.get(id)?.name || id).join(" & ")}, all highlighted in blue. Shortest:`,
+                ]
+              : []),
+            ...(steps.length
+              ? steps
+              : ["No connection between these two people is recorded in this data."]),
+          ],
           footnote: `Recorded connections in ${filename} only; a missing link is not proof that people were unrelated. Blue: the connecting route. Dashed card or "!": disputed or questioned parentage. Dashed line: uncertain or annulled marriage, or shared parenthood without a recorded marriage. Created ${new Date().toLocaleDateString("en-GB")} with TreeView.`,
         },
         pageSize,
@@ -1223,6 +1247,9 @@ export function RelationshipMap({
           {SCOPE_LABELS[committed.scope]}
           {committed.scope === "context"
             ? ` · ${committed.generations} context generations`
+            : ""}
+          {map.lines
+            ? ` · ${map.lines.routeCount.toLocaleString("en")} recorded ${map.lines.routeCount === 1 ? "line" : "lines"} of descent from ${map.lines.ancestorIds.map(id => byId.get(id)?.name || id).join(" & ")}`
             : ""}{" "}
           · {nodes.length.toLocaleString("en")} shown ·{" "}
           {map.hiddenCount.toLocaleString("en")} hidden by display limit
