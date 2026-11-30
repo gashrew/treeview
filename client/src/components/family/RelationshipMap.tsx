@@ -17,6 +17,7 @@ import {
   ChevronRight,
   Crown,
   Expand,
+  FileDown,
   FileText,
   GitBranch,
   Info,
@@ -32,6 +33,12 @@ import {
 } from "lucide-react";
 import type { Person } from "@/lib/family/data";
 import { flagged, flagLabel } from "@/lib/family/pack";
+import {
+  downloadMapPdf,
+  fittedTextSize,
+  type ExportMap,
+  type PageSize,
+} from "@/lib/family/mapExport";
 import {
   buildRelationshipMap,
   getMarriageLinks,
@@ -684,6 +691,82 @@ export function RelationshipMap({
           Number(a.onPath) - Number(b.onPath)
       );
   }, [routedEdges, pathEdges, focusedEdgeId, inspectedId, map.edges, byId]);
+  const [pageSize, setPageSize] = useState<PageSize>("a4");
+  const [pdfBusy, setPdfBusy] = useState(false);
+  const [pdfNotice, setPdfNotice] = useState("");
+  const exportMap = (): ExportMap => ({
+    width,
+    height,
+    nodes: nodes.map(node => ({
+      x: node.x,
+      y: node.y,
+      width: node.width,
+      height: node.height,
+      name: node.person.name,
+      dates: dates(node.person),
+      onPath: node.onPath,
+      monarch: node.person.type.toLowerCase() === "monarch",
+      flagged: flagged(node.person),
+      endpoint:
+        node.person.id === committed.a ? "A" : node.person.id === committed.b ? "B" : "",
+    })),
+    edges: displayedEdges.map(route => ({
+      path: route.path,
+      kind: route.kind,
+      status: route.status,
+      onPath: route.onPath,
+      arrow:
+        route.kind === "parent" &&
+        (route.part === "child-drop" || route.part === "fallback"),
+      label: route.label,
+      labelX: route.labelX,
+      labelY: route.labelY,
+      junctions: route.junctions,
+    })),
+  });
+  const savePdf = async () => {
+    const data = exportMap();
+    const size = fittedTextSize(data, pageSize);
+    setPdfNotice(
+      size < 4
+        ? `This map is large: names will print at about ${size.toFixed(1)} pt. ${pageSize === "a4" ? "Try A3, or " : "Try "}a smaller map scope for more readable text.`
+        : ""
+    );
+    setPdfBusy(true);
+    try {
+      const nameA = byId.get(committed.a)?.name || committed.a;
+      const nameB = byId.get(committed.b)?.name || committed.b;
+      const steps = map.connection.steps.map(step => {
+        const relation =
+          step.kind === "marriage"
+            ? step.label
+            : step.direction === "down"
+              ? "is a recorded parent of"
+              : "is a recorded child of";
+        return `${byId.get(step.from)?.name || step.from} ${relation} ${byId.get(step.to)?.name || step.to}`;
+      });
+      await downloadMapPdf(
+        data,
+        {
+          title: `${nameA} and ${nameB}`,
+          connection: steps.length
+            ? steps
+            : ["No connection between these two people is recorded in this data."],
+          footnote: `Recorded connections in ${filename} only; a missing link is not proof that people were unrelated. Blue: the connecting route. Dashed card or "!": disputed or questioned parentage. Dashed line: uncertain or annulled marriage, or shared parenthood without a recorded marriage. Created ${new Date().toLocaleDateString("en-GB")} with TreeView.`,
+        },
+        pageSize,
+        `relationship-map-${committed.a}-${committed.b}.pdf`
+      );
+    } catch (problem) {
+      setPdfNotice(
+        problem instanceof Error
+          ? `The PDF could not be created: ${problem.message}`
+          : "The PDF could not be created."
+      );
+    } finally {
+      setPdfBusy(false);
+    }
+  };
   const rows = useMemo(
     () => [...new Set(nodes.map(node => node.y))].sort((a, b) => a - b),
     [nodes]
@@ -1217,6 +1300,26 @@ export function RelationshipMap({
               >
                 <Plus size={16} aria-hidden="true" />
               </button>
+              <select
+                className="rm-page-size"
+                value={pageSize}
+                onChange={event => setPageSize(event.target.value as PageSize)}
+                aria-label="PDF page size"
+                title="PDF page size (landscape)"
+              >
+                <option value="a4">A4</option>
+                <option value="a3">A3</option>
+              </select>
+              <button
+                type="button"
+                className="button secondary"
+                onClick={() => void savePdf()}
+                disabled={pdfBusy || !nodes.length}
+                title="Save the whole map in the current scope as a landscape PDF"
+              >
+                <FileDown size={14} aria-hidden="true" />
+                {pdfBusy ? "Creating PDF…" : "PDF"}
+              </button>
               <button
                 type="button"
                 className="button secondary"
@@ -1243,6 +1346,11 @@ export function RelationshipMap({
               </button>
             </div>
           </div>
+          {pdfNotice && (
+            <p className="rm-pdf-notice" role="status">
+              {pdfNotice}
+            </p>
+          )}
           <div className="rm-generation-nav">
             <div role="group" aria-label="Move through generations">
               <button
