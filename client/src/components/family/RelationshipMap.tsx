@@ -32,6 +32,7 @@ import {
   X,
 } from "lucide-react";
 import type { Person } from "@/lib/family/data";
+import { agedLabel } from "@/lib/family/age";
 import { flagged, flagLabel } from "@/lib/family/pack";
 import {
   downloadMapPdf,
@@ -124,12 +125,16 @@ function sameComparison(a: Comparison, b: Comparison): boolean {
   );
 }
 
-function dates(person: Person): string {
+function datesOnly(person: Person): string {
   return (
     [person.birth && `b. ${person.birth}`, person.death && `d. ${person.death}`]
       .filter(Boolean)
       .join(" · ") || "Dates not recorded"
   );
+}
+function dates(person: Person): string {
+  const aged = agedLabel(person);
+  return aged ? `${datesOnly(person)} · ${aged}` : datesOnly(person);
 }
 
 function sourceHref(source: string): string | undefined {
@@ -1707,7 +1712,12 @@ export function RelationshipMap({
                           )}
                         </span>
                         <span className="rm-card-name">{person.name}</span>
-                        <span className="rm-card-dates">{dates(person)}</span>
+                        <span className="rm-card-dates-row">
+                          <span className="rm-card-dates">{datesOnly(person)}</span>
+                          {agedLabel(person) && (
+                            <span className="rm-card-age">{agedLabel(person)}</span>
+                          )}
+                        </span>
                       </button>
                     );
                   })}

@@ -1557,3 +1557,8 @@ h1 {
 details.detail-section > summary { cursor: pointer; list-style: revert; }
 details.detail-section > summary h3 { display: inline; }
 .dataset-pack-actions { display: inline-flex; gap: 14px; align-items: center; }
+
+/* Dates shorten first; the age at death always stays visible. */
+.person-dates-row { display: flex; align-items: baseline; gap: 5px; min-width: 0; }
+.person-dates-row .person-dates { min-width: 0; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.person-age { flex: none; font-size: 10px; color: #475569; background: #eef2f7; border-radius: 3px; padding: 0 4px; line-height: 15px; }

@@ -1335,3 +1335,6 @@
   background: #fff8e6;
   border-bottom: 1px solid #f1e2b8;
 }
+.relationship-map .rm-card-dates-row { display: flex; align-items: baseline; gap: 5px; min-width: 0; max-width: 100%; }
+.relationship-map .rm-card-dates-row .rm-card-dates { min-width: 0; }
+.relationship-map .rm-card-age { flex: none; font-size: 10px; color: #475569; background: #eef2f7; border-radius: 3px; padding: 0 4px; }

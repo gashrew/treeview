@@ -9,6 +9,7 @@ import {
   Users,
 } from "lucide-react";
 import type { Person } from "@/lib/family/data";
+import { agedLabel } from "@/lib/family/age";
 import { collectDescendants } from "@/lib/family/descendants";
 import "./descendant-report.css";
 
@@ -30,7 +31,11 @@ const scopeLabels: Record<ReportScope, string> = {
 
 function dates(person: Person): string {
   return (
-    [person.birth && `b. ${person.birth}`, person.death && `d. ${person.death}`]
+    [
+      person.birth && `b. ${person.birth}`,
+      person.death && `d. ${person.death}`,
+      agedLabel(person),
+    ]
       .filter(Boolean)
       .join(" · ") || "Dates not recorded"
   );

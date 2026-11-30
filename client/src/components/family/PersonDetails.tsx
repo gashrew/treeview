@@ -10,6 +10,7 @@ import {
   FileText,
 } from "lucide-react";
 import type { Person } from "@/lib/family/data";
+import { agedLabel } from "@/lib/family/age";
 import {
   extraValue,
   flagLabel,
@@ -136,6 +137,7 @@ export function PersonDetails({
       <div className="detail-dates">
         {[person.birth, person.death].filter(Boolean).join(" – ") ||
           "Dates not recorded"}
+        {agedLabel(person) && <span className="detail-age"> · {agedLabel(person)}</span>}
       </div>
       <div className="detail-badges">
         <span
