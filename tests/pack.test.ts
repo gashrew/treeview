@@ -166,3 +166,24 @@ describe("Excel workbooks", () => {
     expect(() => packFromFiles([{ name: "relationships.csv", text: "from_id,to_id,type\n" }], "x")).toThrow(/people/);
   });
 });
+
+describe("direct line with spouses", () => {
+  const dataset = buildPackDataset([william()]);
+  it("shows the route, every spouse of people on it, and no siblings", async () => {
+    const { buildRelationshipMap } = await import("../client/src/lib/family/relationships");
+    const line = buildRelationshipMap(dataset.people, "william-i", "richard-ii", { scope: "line", generations: 0 });
+    const route = buildRelationshipMap(dataset.people, "william-i", "richard-ii", { scope: "connection", generations: 0 });
+    const ids = new Set(line.nodes.map(node => node.person.id));
+    for (const node of route.nodes) expect(ids.has(node.person.id)).toBe(true);
+    // Spouses on the line
+    for (const spouse of ["matilda-of-flanders", "matilda-of-scotland", "geoffrey-v-of-anjou", "eleanor-of-aquitaine", "isabella-of-angouleme", "eleanor-of-provence", "edward-black-prince"])
+      expect(ids.has(spouse)).toBe(true);
+    // Both of Edward I's wives, although only one is a parent on the route
+    expect(ids.has("eleanor-of-castile")).toBe(true);
+    expect(ids.has("margaret-of-france")).toBe(true);
+    // Siblings stay out
+    expect(ids.has("william-ii")).toBe(false);
+    expect(ids.has("richard-i")).toBe(false);
+    expect(line.nodes.length).toBeLessThan(30);
+  });
+});

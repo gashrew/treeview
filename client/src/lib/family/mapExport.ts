@@ -30,6 +30,9 @@ export interface ExportEdge {
 }
 
 export interface ExportMap {
+  /** Top-left of the drawn area (defaults to 0,0); lets the PDF crop to the chart. */
+  originX?: number;
+  originY?: number;
   width: number;
   height: number;
   nodes: ExportNode[];
@@ -88,14 +91,14 @@ export function fitLines(text: string, width: number, fontSize: number, max: num
 export function mapToSvg(map: ExportMap): string {
   const parts: string[] = [];
   parts.push(
-    `<svg xmlns="http://www.w3.org/2000/svg" width="${map.width}" height="${map.height}" viewBox="0 0 ${map.width} ${map.height}">`,
+    `<svg xmlns="http://www.w3.org/2000/svg" width="${map.width}" height="${map.height}" viewBox="${map.originX ?? 0} ${map.originY ?? 0} ${map.width} ${map.height}">`,
     `<defs>`,
     ...[["grey", GREY], ["blue", BLUE]].map(
       ([id, colour]) =>
         `<marker id="arrow-${id}" markerWidth="7" markerHeight="7" refX="6" refY="3.5" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0 L7,3.5 L0,7 Z" fill="${colour}"/></marker>`
     ),
     `</defs>`,
-    `<rect x="0" y="0" width="${map.width}" height="${map.height}" fill="#ffffff"/>`
+    `<rect x="${map.originX ?? 0}" y="${map.originY ?? 0}" width="${map.width}" height="${map.height}" fill="#ffffff"/>`
   );
   // Background lines first, the connecting route on top.
   const edges = [...map.edges].sort((a, b) => Number(a.onPath) - Number(b.onPath));
@@ -151,6 +154,13 @@ export function mapToSvg(map: ExportMap): string {
 }
 
 export type PageSize = "a4" | "a3";
+export type Orientation = "landscape" | "portrait";
+
+/** Page dimensions in mm. */
+export function pageMm(page: PageSize, orientation: Orientation): [number, number] {
+  const [long, short] = page === "a3" ? [420, 297] : [297, 210];
+  return orientation === "landscape" ? [long, short] : [short, long];
+}
 
 export interface PdfHeader {
   title: string;
@@ -159,9 +169,15 @@ export interface PdfHeader {
 }
 
 /** Build and download the PDF. Browser only. */
-export async function downloadMapPdf(map: ExportMap, header: PdfHeader, page: PageSize, filename: string): Promise<void> {
+export async function downloadMapPdf(
+  map: ExportMap,
+  header: PdfHeader,
+  page: PageSize,
+  filename: string,
+  orientation: Orientation = "landscape"
+): Promise<void> {
   const [{ jsPDF }, { svg2pdf }] = await Promise.all([import("jspdf"), import("svg2pdf.js")]);
-  const pdf = new jsPDF({ orientation: "landscape", unit: "mm", format: page });
+  const pdf = new jsPDF({ orientation, unit: "mm", format: page });
   const pageW = pdf.internal.pageSize.getWidth();
   const pageH = pdf.internal.pageSize.getHeight();
   const margin = 10;
@@ -194,9 +210,9 @@ export async function downloadMapPdf(map: ExportMap, header: PdfHeader, page: Pa
   pdf.save(filename);
 }
 
-/** Smallest card text size in points once fitted, to warn when a map is too big for the page. */
-export function fittedTextSize(map: ExportMap, page: PageSize): number {
-  const [w, h] = page === "a3" ? [420, 297] : [297, 210];
+/** Card text size in points once fitted, to warn when a map is too big for the page. */
+export function fittedTextSize(map: ExportMap, page: PageSize, orientation: Orientation = "landscape"): number {
+  const [w, h] = pageMm(page, orientation);
   const scale = Math.min((w - 20) / map.width, (h - 45) / map.height); // mm per px
   return 12 * scale * 2.835; // 1 mm = 2.835 pt
 }

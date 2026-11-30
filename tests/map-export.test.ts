@@ -43,6 +43,8 @@ describe("relationship map PDF drawing", () => {
   it("estimates printed text size", () => {
     expect(fittedTextSize(map, "a4")).toBeGreaterThan(fittedTextSize({ ...map, width: 8000 }, "a4"));
     expect(fittedTextSize({ ...map, width: 8000 }, "a3")).toBeGreaterThan(fittedTextSize({ ...map, width: 8000 }, "a4"));
+    const tall = { ...map, width: 300, height: 3000 };
+    expect(fittedTextSize(tall, "a4", "portrait")).toBeGreaterThan(fittedTextSize(tall, "a4", "landscape"));
   });
 });
 

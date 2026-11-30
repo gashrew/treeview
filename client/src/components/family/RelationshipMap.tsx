@@ -37,6 +37,7 @@ import {
   downloadMapPdf,
   fittedTextSize,
   type ExportMap,
+  type Orientation,
   type PageSize,
 } from "@/lib/family/mapExport";
 import {
@@ -81,6 +82,7 @@ interface MapRevision extends Comparison {
 
 const SCOPE_LABELS: Record<MapScope, string> = {
   connection: "Connection only",
+  line: "Direct line with spouses",
   context: "Nearby family context",
   all: "All connected records",
 };
@@ -692,11 +694,35 @@ export function RelationshipMap({
       );
   }, [routedEdges, pathEdges, focusedEdgeId, inspectedId, map.edges, byId]);
   const [pageSize, setPageSize] = useState<PageSize>("a4");
+  const [orientation, setOrientation] = useState<Orientation>("landscape");
   const [pdfBusy, setPdfBusy] = useState(false);
   const [pdfNotice, setPdfNotice] = useState("");
-  const exportMap = (): ExportMap => ({
-    width,
-    height,
+  const exportMap = (): ExportMap => {
+    // Crop to the drawn chart (cards, lines and labels), not the scrolling padding.
+    const xs: number[] = [];
+    const ys: number[] = [];
+    for (const node of nodes) {
+      xs.push(node.x, node.x + node.width);
+      ys.push(node.y, node.y + node.height);
+    }
+    for (const route of displayedEdges) {
+      for (const point of [...route.points, ...(route.controls ?? [])]) {
+        xs.push(point.x);
+        ys.push(point.y);
+      }
+      if (route.label) {
+        xs.push(route.labelX - route.label.length * 3, route.labelX + route.label.length * 3);
+        ys.push(route.labelY - 10);
+      }
+    }
+    const margin = 16;
+    const originX = Math.max(0, Math.min(...xs) - margin);
+    const originY = Math.max(0, Math.min(...ys) - margin);
+    return {
+    originX,
+    originY,
+    width: Math.min(width, Math.max(...xs) + margin) - originX,
+    height: Math.min(height, Math.max(...ys) + margin) - originY,
     nodes: nodes.map(node => ({
       x: node.x,
       y: node.y,
@@ -723,13 +749,21 @@ export function RelationshipMap({
       labelY: route.labelY,
       junctions: route.junctions,
     })),
-  });
+    };
+  };
   const savePdf = async () => {
     const data = exportMap();
-    const size = fittedTextSize(data, pageSize);
+    const size = fittedTextSize(data, pageSize, orientation);
+    const other: Orientation = orientation === "landscape" ? "portrait" : "landscape";
+    const otherSize = fittedTextSize(data, pageSize, other);
+    const tips = [
+      otherSize > size * 1.2 ? `${other} would print at about ${otherSize.toFixed(1)} pt` : "",
+      pageSize === "a4" ? "A3 is larger" : "",
+      "a smaller map scope also helps",
+    ].filter(Boolean);
     setPdfNotice(
       size < 4
-        ? `This map is large: names will print at about ${size.toFixed(1)} pt. ${pageSize === "a4" ? "Try A3, or " : "Try "}a smaller map scope for more readable text.`
+        ? `Names will print small, at about ${size.toFixed(1)} pt. ${tips.join("; ")}.`.replace(/^(.)/, c => c.toUpperCase())
         : ""
     );
     setPdfBusy(true);
@@ -755,7 +789,8 @@ export function RelationshipMap({
           footnote: `Recorded connections in ${filename} only; a missing link is not proof that people were unrelated. Blue: the connecting route. Dashed card or "!": disputed or questioned parentage. Dashed line: uncertain or annulled marriage, or shared parenthood without a recorded marriage. Created ${new Date().toLocaleDateString("en-GB")} with TreeView.`,
         },
         pageSize,
-        `relationship-map-${committed.a}-${committed.b}.pdf`
+        `relationship-map-${committed.a}-${committed.b}.pdf`,
+        orientation
       );
     } catch (problem) {
       setPdfNotice(
@@ -1310,12 +1345,22 @@ export function RelationshipMap({
                 <option value="a4">A4</option>
                 <option value="a3">A3</option>
               </select>
+              <select
+                className="rm-page-size"
+                value={orientation}
+                onChange={event => setOrientation(event.target.value as Orientation)}
+                aria-label="PDF orientation"
+                title="PDF orientation"
+              >
+                <option value="landscape">Landscape</option>
+                <option value="portrait">Portrait</option>
+              </select>
               <button
                 type="button"
                 className="button secondary"
                 onClick={() => void savePdf()}
                 disabled={pdfBusy || !nodes.length}
-                title="Save the whole map in the current scope as a landscape PDF"
+                title="Save the whole map in the current scope as a PDF"
               >
                 <FileDown size={14} aria-hidden="true" />
                 {pdfBusy ? "Creating PDF…" : "PDF"}

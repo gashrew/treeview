@@ -1,7 +1,7 @@
 import { parentEdgeStatus } from "./pack";
 import type { Person } from "./data";
 
-export type MapScope = "connection" | "context" | "all";
+export type MapScope = "connection" | "line" | "context" | "all";
 export interface MapOptions {
   scope: MapScope;
   generations: number;
@@ -469,6 +469,15 @@ function selectNodes(
         desired.add(step.to);
         queue.push(step.to);
       }
+    }
+  } else if (options.scope === "line") {
+    // The direct line plus every recorded spouse of each person on it, and the
+    // other parent of each child on the line (even with no recorded marriage).
+    for (const id of core) {
+      for (const partner of graph.partners.get(id) ?? []) desired.add(partner);
+      const parents = graph.parents.get(id) ?? [];
+      if (parents.some(parent => core.includes(parent)))
+        for (const parent of parents) desired.add(parent);
     }
   } else if (options.scope === "context") {
     const depth =
