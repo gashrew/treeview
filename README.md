@@ -19,6 +19,12 @@ A browser-only family explorer (formerly the Manus "KinWindow" / Family Explorer
 | `data/*.csv`, `data/research/` | The original Manus research data and snapshots (kept as an archive; used by tests). |
 | `tools/convert-v1/` | Script that produced the pack from the old CSV. |
 
+## Growing the data automatically
+
+- **Weekly import** (`.github/workflows/weekly-import.yml`, Mondays): adds the next batch of people from Wikidata to each pack listed in `tools/wikidata/config.json` (currently William I's descendants and the Dickens family, 100 a week shared between them) and opens a pull request with a report. New people are marked `imported`. Records marked `researched` or `user_verified` are never changed; disagreements go to `conflicts.csv`. Run it by hand from the Actions tab ("Run workflow").
+- **Weekly research** (a scheduled Claude task, Wednesdays): checks up to 20 imported people against reliable sources and opens a pull request. Its instructions are in `docs/RESEARCH-TASK.md`.
+- **You**: merge the pull requests you are happy with, and mark records you have checked yourself as `user_verified`.
+
 ## Development
 
 ```bash
