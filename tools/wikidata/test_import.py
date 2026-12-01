@@ -147,6 +147,12 @@ class ImportTests(unittest.TestCase):
         self.assertNotIn("Q9", {p["wikidata"] for p in self.rows("people.csv")})
         self.assertTrue(any("NN" in line for line in pack.report["skipped"]))
 
+    def test_aliases_already_used_are_dropped(self):
+        self.world["Q3"]["aliases"] = ["Seed Person", "Charley"]
+        self.run_once()
+        child = next(p for p in self.rows("people.csv") if p["wikidata"] == "Q3")
+        self.assertEqual(child["aliases"], "Charley")
+
     def test_pack_json_and_state(self):
         self.run_once()
         meta = json.loads((self.dir / "pack.json").read_text())
