@@ -1,4 +1,5 @@
 import type { Person } from "./data";
+import { PACK_CATEGORY_FIELDS } from "./pack";
 
 export const NEUTRAL_COLOUR = "#94a3b8";
 
@@ -32,9 +33,11 @@ export function colourFields(
   people: Person[]
 ): { key: string; label: string }[] {
   const headers = new Set<string>();
+  // Pack data has many free-text and internal fields; offer only real categories.
+  const pack = people.some(person => "record_status" in person.extra);
   for (const person of people) {
     for (const [header, value] of Object.entries(person.extra)) {
-      if (value.trim()) headers.add(header);
+      if (value.trim() && (!pack || PACK_CATEGORY_FIELDS.has(header))) headers.add(header);
     }
   }
   return [

@@ -17,6 +17,7 @@ import {
   ChevronRight,
   Crown,
   Expand,
+  FileDown,
   FileText,
   GitBranch,
   Info,
@@ -31,6 +32,15 @@ import {
   X,
 } from "lucide-react";
 import type { Person } from "@/lib/family/data";
+import { agedLabel } from "@/lib/family/age";
+import { flagged, flagLabel } from "@/lib/family/pack";
+import {
+  downloadMapPdf,
+  fittedTextSize,
+  type ExportMap,
+  type Orientation,
+  type PageSize,
+} from "@/lib/family/mapExport";
 import {
   buildRelationshipMap,
   getMarriageLinks,
@@ -73,6 +83,8 @@ interface MapRevision extends Comparison {
 
 const SCOPE_LABELS: Record<MapScope, string> = {
   connection: "Connection only",
+  line: "Direct line with spouses",
+  lines: "All lines of descent",
   context: "Nearby family context",
   all: "All connected records",
 };
@@ -113,12 +125,16 @@ function sameComparison(a: Comparison, b: Comparison): boolean {
   );
 }
 
-function dates(person: Person): string {
+function datesOnly(person: Person): string {
   return (
     [person.birth && `b. ${person.birth}`, person.death && `d. ${person.death}`]
       .filter(Boolean)
       .join(" · ") || "Dates not recorded"
   );
+}
+function dates(person: Person): string {
+  const aged = agedLabel(person);
+  return aged ? `${datesOnly(person)} · ${aged}` : datesOnly(person);
 }
 
 function sourceHref(source: string): string | undefined {
@@ -361,10 +377,10 @@ export function RelationshipPersonDetails({
                 {person.type}
               </span>
             )}
-            {person.uncertainty && (
+            {flagged(person) && (
               <span className="rm-tag rm-uncertain-tag">
                 <TriangleAlert size={12} aria-hidden="true" />
-                Uncertain information
+                {flagLabel(person)}
               </span>
             )}
           </div>
@@ -624,14 +640,20 @@ export function RelationshipMap({
     () => [...new Set([...map.warnings, ...marriageData.warnings])],
     [map.warnings, marriageData.warnings]
   );
+  const lineSet = useMemo(
+    () => new Set(map.lines?.personIds ?? []),
+    [map.lines]
+  );
   const nodes = useMemo(
     () =>
       map.nodes.map(node => ({
         ...node,
+        // In "All lines of descent" every line is highlighted, not just the shortest.
+        onPath: node.onPath || lineSet.has(node.person.id),
         x: node.x + PAD_X,
         y: node.y + PAD_Y,
       })),
-    [map.nodes]
+    [map.nodes, lineSet]
   );
   const routedEdges = useMemo(
     () => buildFamilyConnectors(nodes, map.edges),
@@ -639,10 +661,20 @@ export function RelationshipMap({
   );
   const pathEdges = useMemo(
     () =>
-      new Set(
-        map.connection.steps.map(step => edgeKey(step.kind, step.from, step.to))
-      ),
-    [map.connection.steps]
+      new Set([
+        ...map.connection.steps.map(step =>
+          edgeKey(step.kind, step.from, step.to)
+        ),
+        ...map.edges
+          .filter(
+            edge =>
+              edge.kind === "parent" &&
+              lineSet.has(edge.from) &&
+              lineSet.has(edge.to)
+          )
+          .map(edge => edgeKey(edge.kind, edge.from, edge.to)),
+      ]),
+    [map.connection.steps, map.edges, lineSet]
   );
   const displayedEdges = useMemo(() => {
     const hasFocus = Boolean(focusedEdgeId || inspectedId);
@@ -683,6 +715,122 @@ export function RelationshipMap({
           Number(a.onPath) - Number(b.onPath)
       );
   }, [routedEdges, pathEdges, focusedEdgeId, inspectedId, map.edges, byId]);
+  const [pageSize, setPageSize] = useState<PageSize>("a4");
+  const [orientation, setOrientation] = useState<Orientation>("landscape");
+  const [pdfBusy, setPdfBusy] = useState(false);
+  const [pdfNotice, setPdfNotice] = useState("");
+  const exportMap = (): ExportMap => {
+    // Crop to the drawn chart (cards, lines and labels), not the scrolling padding.
+    const xs: number[] = [];
+    const ys: number[] = [];
+    for (const node of nodes) {
+      xs.push(node.x, node.x + node.width);
+      ys.push(node.y, node.y + node.height);
+    }
+    for (const route of displayedEdges) {
+      for (const point of [...route.points, ...(route.controls ?? [])]) {
+        xs.push(point.x);
+        ys.push(point.y);
+      }
+      if (route.label) {
+        xs.push(route.labelX - route.label.length * 3, route.labelX + route.label.length * 3);
+        ys.push(route.labelY - 10);
+      }
+    }
+    const margin = 16;
+    const originX = Math.max(0, Math.min(...xs) - margin);
+    const originY = Math.max(0, Math.min(...ys) - margin);
+    return {
+    originX,
+    originY,
+    width: Math.min(width, Math.max(...xs) + margin) - originX,
+    height: Math.min(height, Math.max(...ys) + margin) - originY,
+    nodes: nodes.map(node => ({
+      x: node.x,
+      y: node.y,
+      width: node.width,
+      height: node.height,
+      name: node.person.name,
+      dates: dates(node.person),
+      onPath: node.onPath,
+      monarch: node.person.type.toLowerCase() === "monarch",
+      flagged: flagged(node.person),
+      endpoint:
+        node.person.id === committed.a ? "A" : node.person.id === committed.b ? "B" : "",
+    })),
+    edges: displayedEdges.map(route => ({
+      path: route.path,
+      kind: route.kind,
+      status: route.status,
+      onPath: route.onPath,
+      arrow:
+        route.kind === "parent" &&
+        (route.part === "child-drop" || route.part === "fallback"),
+      label: route.label,
+      labelX: route.labelX,
+      labelY: route.labelY,
+      junctions: route.junctions,
+    })),
+    };
+  };
+  const savePdf = async () => {
+    const data = exportMap();
+    const size = fittedTextSize(data, pageSize, orientation);
+    const other: Orientation = orientation === "landscape" ? "portrait" : "landscape";
+    const otherSize = fittedTextSize(data, pageSize, other);
+    const tips = [
+      otherSize > size * 1.2 ? `${other} would print at about ${otherSize.toFixed(1)} pt` : "",
+      pageSize === "a4" ? "A3 is larger" : "",
+      "a smaller map scope also helps",
+    ].filter(Boolean);
+    setPdfNotice(
+      size < 4
+        ? `Names will print small, at about ${size.toFixed(1)} pt. ${tips.join("; ")}.`.replace(/^(.)/, c => c.toUpperCase())
+        : ""
+    );
+    setPdfBusy(true);
+    try {
+      const nameA = byId.get(committed.a)?.name || committed.a;
+      const nameB = byId.get(committed.b)?.name || committed.b;
+      const steps = map.connection.steps.map(step => {
+        const relation =
+          step.kind === "marriage"
+            ? step.label
+            : step.direction === "down"
+              ? "is a recorded parent of"
+              : "is a recorded child of";
+        return `${byId.get(step.from)?.name || step.from} ${relation} ${byId.get(step.to)?.name || step.to}`;
+      });
+      await downloadMapPdf(
+        data,
+        {
+          title: `${nameA} and ${nameB}`,
+          connection: [
+            ...(map.lines
+              ? [
+                  `${map.lines.routeCount} recorded ${map.lines.routeCount === 1 ? "line" : "lines"} of descent from ${map.lines.ancestorIds.map(id => byId.get(id)?.name || id).join(" & ")}, all highlighted in blue. Shortest:`,
+                ]
+              : []),
+            ...(steps.length
+              ? steps
+              : ["No connection between these two people is recorded in this data."]),
+          ],
+          footnote: `Recorded connections in ${filename} only; a missing link is not proof that people were unrelated. Blue: the connecting route. Dashed card or "!": disputed or questioned parentage. Dashed line: uncertain or annulled marriage, or shared parenthood without a recorded marriage. Created ${new Date().toLocaleDateString("en-GB")} with TreeView.`,
+        },
+        pageSize,
+        `relationship-map-${committed.a}-${committed.b}.pdf`,
+        orientation
+      );
+    } catch (problem) {
+      setPdfNotice(
+        problem instanceof Error
+          ? `The PDF could not be created: ${problem.message}`
+          : "The PDF could not be created."
+      );
+    } finally {
+      setPdfBusy(false);
+    }
+  };
   const rows = useMemo(
     () => [...new Set(nodes.map(node => node.y))].sort((a, b) => a - b),
     [nodes]
@@ -1104,6 +1252,9 @@ export function RelationshipMap({
           {SCOPE_LABELS[committed.scope]}
           {committed.scope === "context"
             ? ` · ${committed.generations} context generations`
+            : ""}
+          {map.lines
+            ? ` · ${map.lines.routeCount.toLocaleString("en")} recorded ${map.lines.routeCount === 1 ? "line" : "lines"} of descent from ${map.lines.ancestorIds.map(id => byId.get(id)?.name || id).join(" & ")}`
             : ""}{" "}
           · {nodes.length.toLocaleString("en")} shown ·{" "}
           {map.hiddenCount.toLocaleString("en")} hidden by display limit
@@ -1216,6 +1367,36 @@ export function RelationshipMap({
               >
                 <Plus size={16} aria-hidden="true" />
               </button>
+              <select
+                className="rm-page-size"
+                value={pageSize}
+                onChange={event => setPageSize(event.target.value as PageSize)}
+                aria-label="PDF page size"
+                title="PDF page size (landscape)"
+              >
+                <option value="a4">A4</option>
+                <option value="a3">A3</option>
+              </select>
+              <select
+                className="rm-page-size"
+                value={orientation}
+                onChange={event => setOrientation(event.target.value as Orientation)}
+                aria-label="PDF orientation"
+                title="PDF orientation"
+              >
+                <option value="landscape">Landscape</option>
+                <option value="portrait">Portrait</option>
+              </select>
+              <button
+                type="button"
+                className="button secondary"
+                onClick={() => void savePdf()}
+                disabled={pdfBusy || !nodes.length}
+                title="Save the whole map in the current scope as a PDF"
+              >
+                <FileDown size={14} aria-hidden="true" />
+                {pdfBusy ? "Creating PDF…" : "PDF"}
+              </button>
               <button
                 type="button"
                 className="button secondary"
@@ -1242,6 +1423,11 @@ export function RelationshipMap({
               </button>
             </div>
           </div>
+          {pdfNotice && (
+            <p className="rm-pdf-notice" role="status">
+              {pdfNotice}
+            </p>
+          )}
           <div className="rm-generation-nav">
             <div role="group" aria-label="Move through generations">
               <button
@@ -1487,7 +1673,7 @@ export function RelationshipMap({
                       <button
                         type="button"
                         key={person.id}
-                        className={`rm-person${node.onPath ? " rm-person-on-path" : ""}${monarch ? " rm-person-monarch" : ""}${inspectedId === person.id ? " rm-person-inspected" : ""}${person.uncertainty ? " rm-person-uncertain" : ""}`}
+                        className={`rm-person${node.onPath ? " rm-person-on-path" : ""}${monarch ? " rm-person-monarch" : ""}${inspectedId === person.id ? " rm-person-inspected" : ""}${flagged(person) ? " rm-person-uncertain" : ""}`}
                         style={{
                           left: node.x,
                           top: node.y,
@@ -1499,7 +1685,7 @@ export function RelationshipMap({
                           setInspectedId(person.id);
                         }}
                         title={`${person.name} (${person.id}) · ${dates(person)}${person.uncertainty ? ` · Uncertain: ${person.uncertainty}` : ""}`}
-                        aria-label={`${person.name} (${person.id}). ${dates(person)}.${endpointA ? " Comparison endpoint A." : ""}${endpointB ? " Comparison endpoint B." : ""}${node.onPath ? " On connecting route." : ""}${monarch ? " Monarch." : ""}${person.uncertainty ? " Uncertain information." : ""} Inspect record.`}
+                        aria-label={`${person.name} (${person.id}). ${dates(person)}.${endpointA ? " Comparison endpoint A." : ""}${endpointB ? " Comparison endpoint B." : ""}${node.onPath ? " On connecting route." : ""}${monarch ? " Monarch." : ""}${flagged(person) ? ` ${flagLabel(person)}.` : ""} Inspect record.`}
                         aria-expanded={inspectedId === person.id}
                         aria-controls={panelId}
                       >
@@ -1517,7 +1703,7 @@ export function RelationshipMap({
                               aria-hidden="true"
                             />
                           )}
-                          {person.uncertainty && (
+                          {flagged(person) && (
                             <TriangleAlert
                               size={13}
                               className="rm-card-alert"
@@ -1526,7 +1712,12 @@ export function RelationshipMap({
                           )}
                         </span>
                         <span className="rm-card-name">{person.name}</span>
-                        <span className="rm-card-dates">{dates(person)}</span>
+                        <span className="rm-card-dates-row">
+                          <span className="rm-card-dates">{datesOnly(person)}</span>
+                          {agedLabel(person) && (
+                            <span className="rm-card-age">{agedLabel(person)}</span>
+                          )}
+                        </span>
                       </button>
                     );
                   })}

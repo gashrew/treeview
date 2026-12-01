@@ -1,6 +1,7 @@
+import { parentEdgeStatus } from "./pack";
 import type { Person } from "./data";
 
-export type MapScope = "connection" | "context" | "all";
+export type MapScope = "connection" | "line" | "lines" | "context" | "all";
 export interface MapOptions {
   scope: MapScope;
   generations: number;
@@ -46,6 +47,16 @@ export interface RelationshipMapData {
   connection: RelationshipConnection;
   warnings: string[];
   hiddenCount: number;
+  /** For the "lines" scope: everyone on any line of descent, and how many lines there are. */
+  lines?: DescentLines;
+}
+
+export interface DescentLines {
+  personIds: string[];
+  /** Nearest common ancestors the lines run from (one of A/B when one descends from the other). */
+  ancestorIds: string[];
+  /** Number of distinct parent-to-child routes, summed over A and B. */
+  routeCount: number;
 }
 
 // Code-point ordering, not input order or the browser's locale, breaks BFS ties.
@@ -302,12 +313,10 @@ function makeGraph(people: Person[]): Graph {
           from: id,
           to: person.id,
           kind: "parent",
-          label: person.uncertainty
-            ? "Recorded parent (qualification in record)"
-            : "Recorded parent",
-          status: person.uncertainty ? "uncertain" : "recorded",
+          label: parentEdgeStatus(person, id).label,
+          status: parentEdgeStatus(person, id).uncertain ? "uncertain" : "recorded",
           sources: [...person.sources],
-          notes: person.uncertainty,
+          notes: parentEdgeStatus(person, id).notes,
         });
         adjacent.get(id)!.push({
           from: id,
@@ -456,12 +465,68 @@ function expand(
   return found;
 }
 
+/**
+ * Every line of descent connecting a and b. If one is an ancestor of the other,
+ * that is everyone who is both a descendant of the elder and an ancestor of the
+ * younger. Otherwise the lines run down from their nearest common ancestors to
+ * each of them. No routes are enumerated, so this stays fast however
+ * intermarried the family is.
+ */
+export function descentLines(graph: Graph, a: string, b: string): DescentLines | undefined {
+  if (!graph.byId.has(a) || !graph.byId.has(b)) return undefined;
+  const ancA = expand([a], graph.parents, Infinity);
+  const ancB = expand([b], graph.parents, Infinity);
+  const common = [...ancA].filter(id => ancB.has(id));
+  if (!common.length) return undefined;
+  const commonSet = new Set(common);
+  // Nearest: a common ancestor none of whose children is also a common ancestor.
+  const nearest = sorted(
+    common.filter(id => !(graph.children.get(id) ?? []).some(child => commonSet.has(child)))
+  );
+  const people = new Set<string>();
+  let routeCount = 0;
+  // A couple who are both nearest ancestors share the same lines; count them once.
+  const counted = new Set<string>();
+  for (const top of nearest) {
+    const below = expand([top], graph.children, Infinity);
+    const routesKey = sorted(
+      (graph.children.get(top) ?? []).filter(child => ancA.has(child) || ancB.has(child))
+    ).join("|");
+    for (const [target, ancestors] of [[a, ancA], [b, ancB]] as const) {
+      const onLine = [...below].filter(id => ancestors.has(id));
+      for (const id of onLine) people.add(id);
+      if (!counted.has(routesKey) && target !== top)
+        routeCount += countRoutes(graph, top, target, new Set(onLine));
+    }
+    counted.add(routesKey);
+  }
+  return { personIds: sorted(people), ancestorIds: nearest, routeCount };
+}
+
+/** Number of parent→child routes from top to target, using only people in `within`. */
+function countRoutes(graph: Graph, top: string, target: string, within: Set<string>): number {
+  const memo = new Map<string, number>();
+  const visit = (id: string): number => {
+    if (id === target) return 1;
+    const known = memo.get(id);
+    if (known !== undefined) return known;
+    memo.set(id, 0); // ancestry is acyclic; guards malformed data
+    let total = 0;
+    for (const child of graph.children.get(id) ?? []) if (within.has(child)) total += visit(child);
+    memo.set(id, total);
+    return total;
+  };
+  return visit(top);
+}
+
 function selectNodes(
   graph: Graph,
   core: string[],
-  options: MapOptions
+  options: MapOptions,
+  lines?: DescentLines
 ): { included: Set<string>; hiddenCount: number } {
   const desired = new Set(core);
+  if (options.scope === "lines" && lines) for (const id of lines.personIds) desired.add(id);
   if (options.scope === "all") {
     const queue = [...core];
     for (let head = 0; head < queue.length; head += 1) {
@@ -470,6 +535,16 @@ function selectNodes(
         desired.add(step.to);
         queue.push(step.to);
       }
+    }
+  } else if (options.scope === "line" || options.scope === "lines") {
+    // The line(s) plus every recorded spouse of each person on them, and the
+    // other parent of each child on a line (even with no recorded marriage).
+    const line = [...desired];
+    for (const id of line) {
+      for (const partner of graph.partners.get(id) ?? []) desired.add(partner);
+      const parents = graph.parents.get(id) ?? [];
+      if (parents.some(parent => line.includes(parent)))
+        for (const parent of parents) desired.add(parent);
     }
   } else if (options.scope === "context") {
     const depth =
@@ -823,7 +898,12 @@ export function buildRelationshipMap(
         "The selections lie in separate recorded components. Both are shown within the selected scope; no connection is recorded, not proof of unrelatedness."
       );
   }
-  const { included, hiddenCount } = selectNodes(graph, core, options);
+  const lines = options.scope === "lines" ? descentLines(graph, a, b) : undefined;
+  if (options.scope === "lines" && !lines && connection.found)
+    warnings.push(
+      "These two people share no recorded ancestor, so there is no line of descent; the shortest recorded connection is shown instead."
+    );
+  const { included, hiddenCount } = selectNodes(graph, core, options, lines);
   if (hiddenCount)
     warnings.push(
       `Context limit: ${hiddenCount} additional record${hiddenCount === 1 ? " is" : "s are"} hidden. All ${connection.personIds.length} actual connection-path records are retained; use a larger context limit to include more.`
@@ -843,5 +923,6 @@ export function buildRelationshipMap(
     connection,
     warnings: sorted(warnings),
     hiddenCount,
+    lines,
   };
 }

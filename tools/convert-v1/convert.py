@@ -172,7 +172,7 @@ for r in rows:
     if re.match(r"^(No material uncertainty identified|Identity and (the|both) .*(securely|well|explicitly) supported\.?$)", unc):
         unc = ""
     people.append({
-        "id": pid, "name": r["name"], "sex": "F" if pid in FEMALE else "M",
+        "id": pid, "name": r["name"], "type": "monarch" if r["type"] == "monarch" else "", "sex": "F" if pid in FEMALE else "M",
         "birth": birth, "birth_from": bf, "birth_to": bt, "death": death, "death_from": df, "death_to": dt,
         "died_young": dy, "house": HOUSE.get(pid, ""), "titles": "|".join(titles), "aliases": "|".join(aliases),
         "summary": O[pid][0], "notes": notes, "uncertainty": O[pid][1], "sources": "|".join(sources), "further_reading": "",
@@ -232,7 +232,7 @@ for a, b, start, note in NEW_M:
 
 # ---------- write ----------
 OUT.mkdir(parents=True, exist_ok=True)
-PF = ["id","name","birth_name","sex","birth","birth_from","birth_to","death","death_from","death_to","birth_order",
+PF = ["id","name","type","birth_name","sex","birth","birth_from","birth_to","death","death_from","death_to","birth_order",
       "birth_place","death_place","burial_place","died_young","living","public_figure","house","titles","occupation",
       "aliases","summary","notes","uncertainty","sources","further_reading","portrait","portrait_licence","wikidata",
       "record_status","checked_by","checked_on"]

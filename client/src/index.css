@@ -1528,3 +1528,37 @@ h1 {
     scroll-behavior: auto !important;
   }
 }
+
+/* Record status marker on person rows (pack data). Researched records show none. */
+.record-dot {
+  display: inline-block;
+  width: 7px;
+  height: 7px;
+  border-radius: 50%;
+  margin-left: 2px;
+  flex: none;
+}
+.record-dot.record-user_verified { background: #2f9e5b; }
+.record-dot.record-needs_source { background: #e0a100; }
+.record-dot.record-imported { background: #94a3b8; }
+
+/* Person card additions for pack data */
+.detail-summary { margin: 10px 0 4px; font-size: 14px; line-height: 1.45; }
+.detail-facts { display: grid; grid-template-columns: max-content 1fr; gap: 3px 10px; margin: 12px 0 0; font-size: 13px; }
+.detail-facts dt { color: #64748b; }
+.detail-facts dd { margin: 0; }
+.link-note { margin: 0 0 6px 2px; font-size: 12px; color: #64748b; line-height: 1.4; }
+.record-badge.record-user_verified { background: #e3f5ea; color: #1f7a45; }
+.record-badge.record-needs_source { background: #fff4d6; color: #8a6300; }
+.record-badge.record-imported { background: #eef1f5; color: #475569; }
+.conflict { margin-bottom: 8px; font-size: 13px; }
+.conflict ul { margin: 3px 0 2px 18px; padding: 0; }
+.conflict li.chosen { font-weight: 600; }
+details.detail-section > summary { cursor: pointer; list-style: revert; }
+details.detail-section > summary h3 { display: inline; }
+.dataset-pack-actions { display: inline-flex; gap: 14px; align-items: center; }
+
+/* Dates shorten first; the age at death always stays visible. */
+.person-dates-row { display: flex; align-items: baseline; gap: 5px; min-width: 0; }
+.person-dates-row .person-dates { min-width: 0; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.person-age { flex: none; font-size: 10px; color: #475569; background: #eef2f7; border-radius: 3px; padding: 0 4px; line-height: 15px; }

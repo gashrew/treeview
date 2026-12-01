@@ -25,6 +25,7 @@ Several packs can be open at once. IDs are global, so packs join up where famili
 |---|---|
 | `id` | Permanent unique ID, lower-case with hyphens. Add a birth year for common names (`john-dickens-1785`). Never reused or changed once shared. |
 | `name` | Display name. |
+| `type` | Optional free category, e.g. `monarch` (shown with a crown). |
 | `birth_name` | Name at birth if different (`Catherine Hogarth`). |
 | `sex` | `M`, `F` or blank. |
 | `birth`, `death` | Date as displayed, any wording (`c. 1053`, `1366 or 1367`). |
