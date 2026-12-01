@@ -1,0 +1,24 @@
+{
+  "batch_size": 100,
+  "seeds": [
+    {
+      "pack": "william-i",
+      "title": "Descendants of William I",
+      "qid": "Q37594",
+      "up": 0,
+      "down": 40,
+      "spouses": true,
+      "siblings": false
+    },
+    {
+      "pack": "dickens",
+      "title": "The Dickens family",
+      "coverage": "Charles Dickens's ancestors (three generations), his parents' children, and his descendants, with spouses. Imported from Wikidata; not individually checked.",
+      "qid": "Q5686",
+      "up": 3,
+      "down": 6,
+      "spouses": true,
+      "siblings": true
+    }
+  ]
+}
