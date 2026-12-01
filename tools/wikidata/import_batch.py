@@ -234,6 +234,9 @@ def run_pack(pack: Pack, budget: int) -> int:
                 other = pack.by_qid.get(rel["qid"])
                 kind = rel["kind"]
                 if kind in ("father", "mother"):
+                    sibling_down = 1 if role == "seed" and pack.seed.get("siblings") else 0
+                    if other and up > 0:
+                        pack.enqueue(rel["qid"], up - 1, sibling_down, "ancestor")  # keep going up
                     if other and me["record_status"] in PROTECTED:
                         pass  # handled by compare(): a checked person's parents are not changed
                     elif other:
@@ -242,9 +245,10 @@ def run_pack(pack: Pack, budget: int) -> int:
                                       "note": rel["circumstance"].capitalize(), "sources": wd_url(qid)})
                     elif up > 0:
                         # Ancestors are followed up, not down — except the seed's parents, for siblings.
-                        sibling_down = 1 if role == "seed" and pack.seed.get("siblings") else 0
                         pack.enqueue(rel["qid"], up - 1, sibling_down, "ancestor")
                 elif kind == "child":
+                    if other and down > 0:
+                        pack.enqueue(rel["qid"], 0, down - 1, "line")  # keep going down through known people
                     if other and other["record_status"] in PROTECTED:
                         # Never give a checked person a parent automatically; record it for review.
                         known = {r["from_id"] for r in pack.rels if r["to_id"] == other["id"] and "parent" in r["type"]}

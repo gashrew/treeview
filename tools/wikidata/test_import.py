@@ -126,6 +126,19 @@ class ImportTests(unittest.TestCase):
         self.assertEqual(len(pack.report["added"]), 2)
         self.assertEqual(len(self.rows("people.csv")), 3)  # the existing record plus two
 
+    def test_walks_down_through_people_already_in_the_pack(self):
+        # Make the child already known (checked); its own new child must still be reached.
+        self.world["Q3"]["relations"].append({"kind": "child", "qid": "Q6", "circumstance": "", "kinship": "",
+                                              "start": None, "end": None, "end_cause": ""})
+        self.world["Q6"] = person("Q6", "Grandchild Person", "+1860-01-01T00:00:00Z", None, [{"kind": "father", "qid": "Q3"}])
+        with (self.dir / "people.csv").open("a", encoding="utf-8", newline="") as f:
+            csv.writer(f).writerow(["child-person", "Child Person", "1837", "1837", "1837", "1896", "1896", "1896",
+                                    "Q3", "researched", "notes", ""])
+        self.seed["down"] = 2
+        self.run_once()
+        people = {p["wikidata"] for p in self.rows("people.csv")}
+        self.assertIn("Q6", people)
+
     def test_pack_json_and_state(self):
         self.run_once()
         meta = json.loads((self.dir / "pack.json").read_text())
