@@ -77,6 +77,8 @@ describe("william-i pack", () => {
 
   it("offers only category fields for colouring", () => {
     const keys = colourFields(dataset.people).map(field => field.key);
+    expect(keys).toContain("type");
+    expect(dataset.people.filter(p => p.type === "monarch")).toHaveLength(15);
     expect(keys).toContain("extra:house");
     expect(keys).toContain("extra:record_status");
     expect(keys).not.toContain("extra:summary");
