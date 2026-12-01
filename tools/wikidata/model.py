@@ -17,84 +17,111 @@ def _values(qids: list[str]) -> str:
 
 
 def fetch(qids: list[str]) -> dict[str, dict]:
-    """Basic facts, date statements and relationship statements for each QID."""
-    people: dict[str, dict] = {q: {"qid": q, "birth": [], "death": [], "relations": []} for q in qids}
-    values = _values(qids)
+    """Basic facts, date statements and relationship statements for each QID.
 
-    def concat(prop: str, name: str, how: str = "GROUP_CONCAT(DISTINCT ?l; separator=\"|\")") -> str:
-        # One small sub-query per multi-valued property avoids multiplying rows together.
-        return f"""
-  OPTIONAL {{ SELECT ?p ({how} AS ?{name}) WHERE {{
-    VALUES ?p {{ {values} }} ?p wdt:{prop} ?x . ?x rdfs:label ?l FILTER(lang(?l) = "en") }} GROUP BY ?p }}"""
+    Uses the entity API (reliable). The query service is used only for one extra:
+    children who name this person as a parent but are not listed on this
+    person's own record. If that service is down, the import continues without it.
+    """
+    raw = wd.entities(qids)
+    people: dict[str, dict] = {}
+    to_label: set[str] = set()
+    for qid, entity in raw.items():
+        claims = entity.get("claims", {})
+        rec = {
+            "qid": qid,
+            "label": entity.get("labels", {}).get("en", {}).get("value", ""),
+            "description": entity.get("descriptions", {}).get("en", {}).get("value", ""),
+            "aliases": sorted({a["value"] for a in entity.get("aliases", {}).get("en", [])}),
+            "article": entity.get("sitelinks", {}).get("enwiki", {}).get("url", ""),
+            "sex": "", "birth": [], "death": [], "relations": [], "_items": {},
+        }
+        sex = _item_values(claims, "P21")
+        rec["sex"] = "M" if set(sex) & MALE else "F" if set(sex) & FEMALE else ""
+        for prop, key in (("P569", "birth"), ("P570", "death")):
+            for st in _statements(claims, prop):
+                value = st["mainsnak"].get("datavalue", {}).get("value")
+                if not isinstance(value, dict) or "time" not in value:
+                    continue  # "unknown value"
+                circumstances = _qualifier_items(st, "P1480")
+                rec[key].append({
+                    "time": value["time"], "precision": value.get("precision", 9),
+                    "julian": value.get("calendarmodel", "").endswith(JULIAN),
+                    "rank": _rank(st), "circa": "Q5727902" in circumstances,
+                    "early": _qualifier_year(st, "P1319"), "late": _qualifier_year(st, "P1326")})
+        for prop, key in (("P53", "houses"), ("P97", "titles"), ("P106", "occupations"),
+                          ("P19", "birth_place"), ("P20", "death_place"), ("P119", "burial_place")):
+            values = _item_values(claims, prop)
+            rec["_items"][key] = values
+            to_label.update(values)
+        for prop, kind in (("P22", "father"), ("P25", "mother"), ("P40", "child"), ("P26", "spouse"), ("P451", "partner")):
+            for st in _statements(claims, prop):
+                other = _item(st["mainsnak"])
+                if not other:
+                    continue
+                rel = {"kind": kind, "qid": other, "_circ": _qualifier_items(st, "P1480"),
+                       "_kin": _qualifier_items(st, "P1039"), "_end": _qualifier_items(st, "P1534"),
+                       "start": _qualifier_year(st, "P580"), "end": _qualifier_year(st, "P582")}
+                to_label.update(rel["_circ"] + rel["_kin"] + rel["_end"])
+                rec["relations"].append(rel)
+        people[qid] = rec
 
-    for b in wd.sparql(f"""
-SELECT ?p ?label ?desc ?sex ?article ?houses ?titles ?occupations ?aliases ?birthPlace ?deathPlace ?burial WHERE {{
-  VALUES ?p {{ {values} }}
-  OPTIONAL {{ ?p rdfs:label ?label FILTER(lang(?label) = "en") }}
-  OPTIONAL {{ ?p schema:description ?desc FILTER(lang(?desc) = "en") }}
-  OPTIONAL {{ ?p wdt:P21 ?sex }}
-  OPTIONAL {{ ?article schema:about ?p ; schema:isPartOf <https://en.wikipedia.org/> }}
-  OPTIONAL {{ SELECT ?p (GROUP_CONCAT(DISTINCT ?a; separator="|") AS ?aliases) WHERE {{
-    VALUES ?p {{ {values} }} ?p skos:altLabel ?a FILTER(lang(?a) = "en") }} GROUP BY ?p }}
-  {concat("P53", "houses")}{concat("P97", "titles")}{concat("P106", "occupations")}
-  {concat("P19", "birthPlace", "SAMPLE(?l)")}{concat("P20", "deathPlace", "SAMPLE(?l)")}{concat("P119", "burial", "SAMPLE(?l)")}
-}}""", "names, places and titles"):
-        q = wd.qid(b["p"]["value"])
-        g = lambda k: b.get(k, {}).get("value", "")  # noqa: E731
-        people[q].update({
-            "label": g("label"), "description": g("desc"),
-            "sex": "M" if wd.qid(g("sex")) in MALE else "F" if wd.qid(g("sex")) in FEMALE else "",
-            "article": g("article"),
-            "houses": _split(g("houses")), "titles": _split(g("titles")),
-            "occupations": _split(g("occupations")), "aliases": _split(g("aliases")),
-            "birth_place": g("birthPlace"), "death_place": g("deathPlace"), "burial_place": g("burial"),
-        })
+    # Children recorded only on the child's own page (optional; skipped if the service is down).
+    try:
+        values = _values(list(people))
+        rows = wd.sparql(f"""SELECT ?p ?c WHERE {{ VALUES ?p {{ {values} }}
+  {{ ?c wdt:P22 ?p }} UNION {{ ?c wdt:P25 ?p }} }}""", "children listed on their own records", attempts=3)
+        for b in rows:
+            p, c = wd.qid(b["p"]["value"]), wd.qid(b["c"]["value"])
+            if not any(r["kind"] == "child" and r["qid"] == c for r in people[p]["relations"]):
+                people[p]["relations"].append({"kind": "child", "qid": c, "_circ": [], "_kin": [], "_end": [],
+                                               "start": None, "end": None})
+    except Exception as error:  # noqa: BLE001
+        print(f"  (query service unavailable: {error}; using children listed on parents' records only)", flush=True)
 
-    for b in wd.sparql(f"""
-SELECT ?p ?kind ?t ?prec ?cal ?rank ?circ ?early ?late WHERE {{
-  VALUES ?p {{ {values} }}
-  {{ ?p p:P569 ?st . ?st psv:P569 ?v . BIND("birth" AS ?kind) }}
-  UNION {{ ?p p:P570 ?st . ?st psv:P570 ?v . BIND("death" AS ?kind) }}
-  ?v wikibase:timeValue ?t ; wikibase:timePrecision ?prec ; wikibase:timeCalendarModel ?cal .
-  ?st wikibase:rank ?rank .
-  OPTIONAL {{ ?st pq:P1480 ?circ }}
-  OPTIONAL {{ ?st pq:P1319 ?early }}
-  OPTIONAL {{ ?st pq:P1326 ?late }}
-}}""", "dates"):
-        q = wd.qid(b["p"]["value"])
-        g = lambda k: b.get(k, {}).get("value", "")  # noqa: E731
-        people[q][g("kind")].append({
-            "time": g("t"), "precision": int(g("prec") or 9), "julian": wd.qid(g("cal")) == JULIAN,
-            "rank": wd.qid(g("rank")), "circa": wd.qid(g("circ")) == "Q5727902",
-            "early": _year(g("early")), "late": _year(g("late"))})
-
-    for b in wd.sparql(f"""
-SELECT ?p ?kind ?o ?rank ?circL ?kinL ?start ?end ?endL WHERE {{
-  VALUES ?p {{ {values} }}
-  {{ ?p p:P22 ?st . ?st ps:P22 ?o . BIND("father" AS ?kind) }}
-  UNION {{ ?p p:P25 ?st . ?st ps:P25 ?o . BIND("mother" AS ?kind) }}
-  UNION {{ ?p p:P40 ?st . ?st ps:P40 ?o . BIND("child" AS ?kind) }}
-  UNION {{ ?p p:P26 ?st . ?st ps:P26 ?o . BIND("spouse" AS ?kind) }}
-  UNION {{ ?p p:P451 ?st . ?st ps:P451 ?o . BIND("partner" AS ?kind) }}
-  UNION {{ ?o wdt:P22 ?p . BIND("child" AS ?kind) BIND(wikibase:NormalRank AS ?rank0) }}
-  UNION {{ ?o wdt:P25 ?p . BIND("child" AS ?kind) BIND(wikibase:NormalRank AS ?rank0) }}
-  FILTER(isIRI(?o))
-  OPTIONAL {{ ?st wikibase:rank ?rank }}
-  OPTIONAL {{ ?st pq:P1480 ?c . ?c rdfs:label ?circL FILTER(lang(?circL) = "en") }}
-  OPTIONAL {{ ?st pq:P1039 ?k . ?k rdfs:label ?kinL FILTER(lang(?kinL) = "en") }}
-  OPTIONAL {{ ?st pq:P580 ?start }}
-  OPTIONAL {{ ?st pq:P582 ?end }}
-  OPTIONAL {{ ?st pq:P1534 ?ec . ?ec rdfs:label ?endL FILTER(lang(?endL) = "en") }}
-}}""", "families"):
-        q = wd.qid(b["p"]["value"])
-        g = lambda k: b.get(k, {}).get("value", "")  # noqa: E731
-        if wd.qid(g("rank")) == "DeprecatedRank":
-            continue
-        people[q]["relations"].append({
-            "kind": g("kind"), "qid": wd.qid(g("o")), "circumstance": g("circL").lower(),
-            "kinship": g("kinL").lower(), "start": _year(g("start")), "end": _year(g("end")),
-            "end_cause": g("endL").lower()})
+    names = wd.labels(sorted(to_label)) if to_label else {}
+    for rec in people.values():
+        items = rec.pop("_items")
+        for key in ("houses", "titles", "occupations"):
+            rec[key] = sorted({names[q] for q in items.get(key, []) if q in names})
+        for key in ("birth_place", "death_place", "burial_place"):
+            rec[key] = next((names[q] for q in items.get(key, []) if q in names), "")
+        for rel in rec["relations"]:
+            label = lambda ids: " ".join(names.get(q, "") for q in ids).strip().lower()  # noqa: E731
+            rel["circumstance"] = label(rel.pop("_circ"))
+            rel["kinship"] = label(rel.pop("_kin"))
+            rel["end_cause"] = label(rel.pop("_end"))
     return people
+
+
+def _statements(claims: dict, prop: str) -> list[dict]:
+    return [st for st in claims.get(prop, []) if st.get("rank") != "deprecated"]
+
+
+def _rank(st: dict) -> str:
+    return {"preferred": "PreferredRank", "normal": "NormalRank"}.get(st.get("rank", ""), "NormalRank")
+
+
+def _item(snak: dict) -> str:
+    value = snak.get("datavalue", {}).get("value")
+    return value.get("id", "") if isinstance(value, dict) else ""
+
+
+def _item_values(claims: dict, prop: str) -> list[str]:
+    preferred = [st for st in _statements(claims, prop) if st.get("rank") == "preferred"]
+    return [q for q in (_item(st["mainsnak"]) for st in (preferred or _statements(claims, prop))) if q]
+
+
+def _qualifier_items(st: dict, prop: str) -> list[str]:
+    return [q for q in (_item(snak) for snak in st.get("qualifiers", {}).get(prop, [])) if q]
+
+
+def _qualifier_year(st: dict, prop: str) -> int | None:
+    for snak in st.get("qualifiers", {}).get(prop, []):
+        value = snak.get("datavalue", {}).get("value")
+        if isinstance(value, dict) and "time" in value:
+            return _year(value["time"].lstrip("+"))
+    return None
 
 
 def _split(text: str) -> list[str]:

@@ -191,17 +191,23 @@ def overlap(a: tuple[str, str], b: tuple[str, str]) -> bool:
 def run_pack(pack: Pack, budget: int) -> int:
     pack.start()
     added = 0
-    fetched = 0
-    while added < budget and pack.state["queue"] and fetched < budget * 3:
-        items = pack.take(min(50, max(10, budget - added)))
+    rounds = 0
+    # Each round looks at up to 50 people (one request); people already in the
+    # pack cost a look but are not counted, so the number of rounds is capped too.
+    while added < budget and pack.state["queue"] and rounds < max(4, budget // 8):
+        rounds += 1
+        items = pack.take(50)
         if not items:
             break
-        fetched += len(items)
         records = model.fetch([i[0] for i in items])
         plan = {i[0]: i for i in items}
+        deferred = []
         # First pass: rows for new people, so links within the batch resolve.
         for qid, rec in records.items():
             if qid in pack.by_qid or not rec.get("label"):
+                continue
+            if added >= budget:
+                deferred.append(plan[qid])  # over this week's limit: keep for next time
                 continue
             row = person_row(rec, "")
             row["id"] = pack.new_id(row["name"], row["birth_from"], qid)
@@ -211,8 +217,12 @@ def run_pack(pack: Pack, budget: int) -> int:
             pack.report["added"].append(f"{row['name']} ({row['birth'] or '?'} – {row['death'] or '?'})")
             if row["living"] == "yes":
                 pack.report["living"].append(f"{row['name']} — {'public figure' if row['public_figure'] else 'private: details hidden when shared'}")
+        pack.state["queue"][:0] = deferred
+        later = {item[0] for item in deferred}
         # Second pass: compare, link and queue relatives.
         for qid, rec in records.items():
+            if qid in later:
+                continue
             pack.done.add(qid)
             me = pack.by_qid.get(qid)
             if not me:

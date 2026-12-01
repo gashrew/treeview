@@ -121,6 +121,11 @@ class ImportTests(unittest.TestCase):
         self.assertEqual(len(rels), len(set(rels)))
         self.assertEqual(len(self.rows("conflicts.csv")), 1 + 1)  # birth date + father not recorded
 
+    def test_batch_limit_is_exact(self):
+        pack = self.run_once(budget=2)
+        self.assertEqual(len(pack.report["added"]), 2)
+        self.assertEqual(len(self.rows("people.csv")), 3)  # the existing record plus two
+
     def test_pack_json_and_state(self):
         self.run_once()
         meta = json.loads((self.dir / "pack.json").read_text())
