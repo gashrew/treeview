@@ -139,6 +139,14 @@ class ImportTests(unittest.TestCase):
         people = {p["wikidata"] for p in self.rows("people.csv")}
         self.assertIn("Q6", people)
 
+    def test_unnamed_placeholders_are_skipped(self):
+        self.world["Q1"]["relations"].append({"kind": "child", "qid": "Q9", "circumstance": "", "kinship": "",
+                                              "start": None, "end": None, "end_cause": ""})
+        self.world["Q9"] = person("Q9", "NN", None, None, [])
+        pack = self.run_once()
+        self.assertNotIn("Q9", {p["wikidata"] for p in self.rows("people.csv")})
+        self.assertTrue(any("NN" in line for line in pack.report["skipped"]))
+
     def test_pack_json_and_state(self):
         self.run_once()
         meta = json.loads((self.dir / "pack.json").read_text())

@@ -29,6 +29,8 @@ ROOT = Path(__file__).resolve().parents[2]
 CONFIG = Path(__file__).parent / "config.json"
 TODAY = date.today().isoformat()
 PROTECTED = {"researched", "needs_source", "user_verified"}
+# Placeholder records for people whose name is unknown ("NN" = nomen nescio).
+PLACEHOLDER = re.compile(r"^(nn|n\.n\.|unnamed|unknown|anonymous|\?)\b", re.I)
 
 PEOPLE_FIELDS = ["id", "name", "type", "birth_name", "sex", "birth", "birth_from", "birth_to", "death",
                  "death_from", "death_to", "birth_order", "birth_place", "death_place", "burial_place",
@@ -83,7 +85,7 @@ class Pack:
         state_path = self.dir / "import-state.json"
         self.state = json.loads(state_path.read_text()) if state_path.exists() else {"queue": [], "done": []}
         self.done = set(self.state["done"])
-        self.report: dict[str, list[str]] = {"added": [], "conflicts": [], "checks": [], "living": []}
+        self.report: dict[str, list[str]] = {"added": [], "conflicts": [], "checks": [], "living": [], "skipped": []}
         if not (self.dir / "pack.json").exists():
             (self.dir / "pack.json").write_text(json.dumps({
                 "id": seed["pack"], "title": seed.get("title", seed["pack"]), "version": "1.0", "updated": TODAY,
@@ -204,7 +206,10 @@ def run_pack(pack: Pack, budget: int) -> int:
         deferred = []
         # First pass: rows for new people, so links within the batch resolve.
         for qid, rec in records.items():
-            if qid in pack.by_qid or not rec.get("label"):
+            if qid in pack.by_qid:
+                continue
+            if not rec.get("label") or PLACEHOLDER.match(rec["label"]):
+                pack.report["skipped"].append(f"{rec.get('label') or qid} ({qid}): no name recorded")
                 continue
             if added >= budget:
                 deferred.append(plan[qid])  # over this week's limit: keep for next time
@@ -290,12 +295,13 @@ def checks(pack: Pack) -> None:
         if r["type"] != "parent" or r["record_status"] != "imported":
             continue
         parent, child = by_id.get(r["from_id"]), by_id.get(r["to_id"])
-        if not parent or not child or not parent["birth_to"] or not child["birth_from"]:
+        if not parent or not child or not parent["birth_from"] or not child["birth_to"]:
             continue
-        gap = int(child["birth_from"]) - int(parent["birth_to"])
+        # Flag only what is impossible under every reading of approximate dates.
+        gap = int(child["birth_to"]) - int(parent["birth_from"])
         if gap < 12:
             pack.report["checks"].append(f"{parent['name']} would have been under 12 at {child['name']}'s birth — check the dates or the link")
-        if parent["death_to"] and int(child["birth_from"]) > int(parent["death_to"]) + 1:
+        if parent["death_to"] and child["birth_from"] and int(child["birth_from"]) > int(parent["death_to"]) + 1:
             pack.report["checks"].append(f"{child['name']} was born after {parent['name']}'s recorded death — check")
 
 
@@ -309,7 +315,8 @@ def report(packs: list[Pack]) -> str:
                   f"- **{len(r['conflicts'])} disagreements** with checked records (recorded in conflicts.csv).",
                   f"- **{len(r['checks'])} things to check** (impossible-looking dates).", ""]
         for title, key, limit in (("Disagreements", "conflicts", 40), ("Things to check", "checks", 40),
-                                  ("Possibly living people", "living", 40), ("Added", "added", 150)):
+                                  ("Possibly living people", "living", 40), ("Added", "added", 150),
+                                  ("Skipped", "skipped", 40)):
             if r[key]:
                 lines.append(f"<details><summary>{title} ({len(r[key])})</summary>\n")
                 lines += [f"- {x}" for x in r[key][:limit]]
