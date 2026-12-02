@@ -1,27 +1,27 @@
 ﻿from_id,to_id,type,status,legitimate,start,end,end_reason,note,sources,record_status,checked_by,checked_on
-ellen-ternan,charles-dickens,partner,,,,,,,https://www.wikidata.org/wiki/Q1223395,imported,Wikidata import,2026-12-01
-catherine-dickens,charles-dickens-jr,parent,secure,,,,,,https://www.wikidata.org/wiki/Q2625262,imported,Wikidata import,2026-12-01
-catherine-dickens,mary-dickens,parent,secure,,,,,,https://www.wikidata.org/wiki/Q2625262,imported,Wikidata import,2026-12-01
-catherine-dickens,kate-perugini,parent,secure,,,,,,https://www.wikidata.org/wiki/Q2625262,imported,Wikidata import,2026-12-01
-catherine-dickens,walter-landor-dickens,parent,secure,,,,,,https://www.wikidata.org/wiki/Q2625262,imported,Wikidata import,2026-12-01
-catherine-dickens,francis-dickens,parent,secure,,,,,,https://www.wikidata.org/wiki/Q2625262,imported,Wikidata import,2026-12-01
+ellen-ternan,charles-dickens,partner,,,1857,1870,death,"They met in 1857; the Charles Dickens Museum describes a relationship over his last 13 years, and she was the first beneficiary named in his will.",https://dickensmuseum.com/blogs/explore/charles-dickenss-will|https://dickensmuseum.com/blogs/charles-dickens-museum/scandal-at-staplehurst|https://dickens.ucsc.edu/resources/chronology.html|https://www.wikidata.org/wiki/Q1223395,researched,Claude research,2026-12-02
+catherine-dickens,charles-dickens-jr,parent,secure,yes,,,,,https://www.victorianweb.org/authors/dickens/family/child1.html|https://www.wikidata.org/wiki/Q2625262,researched,Claude research,2026-12-02
+catherine-dickens,mary-dickens,parent,secure,yes,,,,,https://victorianweb.org/victorian/authors/dickens/family/children.html|https://www.wikidata.org/wiki/Q2625262,researched,Claude research,2026-12-02
+catherine-dickens,kate-perugini,parent,secure,yes,,,,,https://victorianweb.org/victorian/authors/dickens/family/children.html|https://www.wikidata.org/wiki/Q2625262,researched,Claude research,2026-12-02
+catherine-dickens,walter-landor-dickens,parent,secure,yes,,,,,https://victorianweb.org/victorian/authors/dickens/family/children.html|https://www.wikidata.org/wiki/Q2625262,researched,Claude research,2026-12-02
+catherine-dickens,francis-dickens,parent,secure,yes,,,,,https://www.biographi.ca/en/bio/5478|https://www.wikidata.org/wiki/Q2625262,researched,Claude research,2026-12-02
 catherine-dickens,alfred-d-orsay-tennyson-dickens,parent,secure,,,,,,https://www.wikidata.org/wiki/Q2625262,imported,Wikidata import,2026-12-01
 catherine-dickens,sydney-smith-haldimand-dickens,parent,secure,,,,,,https://www.wikidata.org/wiki/Q2625262,imported,Wikidata import,2026-12-01
-catherine-dickens,henry-fielding-dickens,parent,secure,,,,,,https://www.wikidata.org/wiki/Q2625262,imported,Wikidata import,2026-12-01
+catherine-dickens,henry-fielding-dickens,parent,secure,yes,,,,,https://victorianweb.org/victorian/authors/dickens/family/children.html|https://www.wikidata.org/wiki/Q2625262,researched,Claude research,2026-12-02
 catherine-dickens,dora-annie-dickens,parent,secure,,,,,,https://www.wikidata.org/wiki/Q2625262,imported,Wikidata import,2026-12-01
 catherine-dickens,edward-dickens,parent,secure,,,,,,https://www.wikidata.org/wiki/Q2625262,imported,Wikidata import,2026-12-01
-catherine-dickens,charles-dickens,spouse,married,,1836,1858,separation,,https://www.wikidata.org/wiki/Q2625262,imported,Wikidata import,2026-12-01
-charles-dickens,mary-dickens,parent,secure,,,,,,https://www.wikidata.org/wiki/Q3850458,imported,Wikidata import,2026-12-01
-john-dickens,charles-dickens,parent,secure,,,,,,https://www.wikidata.org/wiki/Q4166950,imported,Wikidata import,2026-12-01
+catherine-dickens,charles-dickens,spouse,married,,1836,1870,death,"Married 2 April 1836 at St Luke's, Chelsea. Legally separated in 1858 but never divorced; the marriage ended at his death on 9 June 1870.",https://nrscotland.gov.uk/research/learning/hall-of-fame/hall-of-fame-a-z/dickens-catherine|https://victorianweb.org/authors/dickens/family/catherinedickens.html|https://dickens.ucsc.edu/resources/chronology.html|https://www.westminster-abbey.org/abbey-commemorations/commemorations/charles-dickens|https://www.wikidata.org/wiki/Q2625262,researched,Claude research,2026-12-02
+charles-dickens,mary-dickens,parent,secure,yes,,,,,https://victorianweb.org/victorian/authors/dickens/family/children.html|https://www.wikidata.org/wiki/Q3850458,researched,Claude research,2026-12-02
+john-dickens,charles-dickens,parent,secure,yes,,,,,https://www.westminster-abbey.org/abbey-commemorations/commemorations/charles-dickens|https://www.wikidata.org/wiki/Q4166950,researched,Claude research,2026-12-02
 john-dickens,elizabeth-dickens,spouse,married,,,,,,https://www.wikidata.org/wiki/Q4166950,imported,Wikidata import,2026-12-01
-elizabeth-dickens,charles-dickens,parent,secure,,,,,,https://www.wikidata.org/wiki/Q4166985,imported,Wikidata import,2026-12-01
+elizabeth-dickens,charles-dickens,parent,secure,yes,,,,Mother née Barrow,https://www.westminster-abbey.org/abbey-commemorations/commemorations/charles-dickens|https://www.wikidata.org/wiki/Q4166985,researched,Claude research,2026-12-02
 charles-dickens,alfred-d-orsay-tennyson-dickens,parent,secure,,,,,,https://www.wikidata.org/wiki/Q4722504,imported,Wikidata import,2026-12-01
-charles-dickens,charles-dickens-jr,parent,secure,,,,,,https://www.wikidata.org/wiki/Q4775087,imported,Wikidata import,2026-12-01
-charles-dickens,kate-perugini,parent,secure,,,,,,https://www.wikidata.org/wiki/Q4775151,imported,Wikidata import,2026-12-01
-charles-dickens,walter-landor-dickens,parent,secure,,,,,,https://www.wikidata.org/wiki/Q4775209,imported,Wikidata import,2026-12-01
-charles-dickens,francis-dickens,parent,secure,,,,,,https://www.wikidata.org/wiki/Q4775269,imported,Wikidata import,2026-12-01
+charles-dickens,charles-dickens-jr,parent,secure,yes,,,,,https://www.victorianweb.org/authors/dickens/family/child1.html|https://dickens.ucsc.edu/resources/chronology.html|https://www.wikidata.org/wiki/Q4775087,researched,Claude research,2026-12-02
+charles-dickens,kate-perugini,parent,secure,yes,,,,,https://victorianweb.org/victorian/authors/dickens/family/children.html|https://www.wikidata.org/wiki/Q4775151,researched,Claude research,2026-12-02
+charles-dickens,walter-landor-dickens,parent,secure,yes,,,,,https://victorianweb.org/victorian/authors/dickens/family/children.html|https://www.wikidata.org/wiki/Q4775209,researched,Claude research,2026-12-02
+charles-dickens,francis-dickens,parent,secure,yes,,,,,https://www.biographi.ca/en/bio/5478|https://www.wikidata.org/wiki/Q4775269,researched,Claude research,2026-12-02
 charles-dickens,sydney-smith-haldimand-dickens,parent,secure,,,,,,https://www.wikidata.org/wiki/Q4775329,imported,Wikidata import,2026-12-01
-charles-dickens,henry-fielding-dickens,parent,secure,,,,,,https://www.wikidata.org/wiki/Q4775374,imported,Wikidata import,2026-12-01
+charles-dickens,henry-fielding-dickens,parent,secure,yes,,,,,https://victorianweb.org/victorian/authors/dickens/family/children.html|https://www.wikidata.org/wiki/Q4775374,researched,Claude research,2026-12-02
 charles-dickens,dora-annie-dickens,parent,secure,,,,,,https://www.wikidata.org/wiki/Q4775480,imported,Wikidata import,2026-12-01
 charles-dickens,edward-dickens,parent,secure,,,,,,https://www.wikidata.org/wiki/Q4775528,imported,Wikidata import,2026-12-01
 william-dickens,john-dickens,parent,secure,,,,,,https://www.wikidata.org/wiki/Q101575226,imported,Wikidata import,2026-12-01
@@ -30,7 +30,7 @@ john-dickens,letitia-mary-dickens,parent,secure,,,,,,https://www.wikidata.org/wi
 elizabeth-dickens,letitia-mary-dickens,parent,secure,,,,,,https://www.wikidata.org/wiki/Q134395824,imported,Wikidata import,2026-12-01
 henry-fielding-dickens,philip-charles-dicken,parent,secure,,,,,,https://www.wikidata.org/wiki/Q18675542,imported,Wikidata import,2026-12-01
 marie-therese-l-roche,philip-charles-dicken,parent,secure,,,,,,https://www.wikidata.org/wiki/Q18675542,imported,Wikidata import,2026-12-01
-charles-edward-perugini,kate-perugini,spouse,married,,,,,,https://www.wikidata.org/wiki/Q2268720,imported,Wikidata import,2026-12-01
+charles-edward-perugini,kate-perugini,spouse,married,,1873,1918,death,Registry-office marriage 11 September 1873 (Victorian Web); Art UK describes a secret marriage late in 1873 followed by an official wedding in summer 1874.,https://victorianweb.org/victorian/authors/dickens/family/child3.html|https://batch.artuk.org/discover/stories/katey-dickens-the-forgotten-story-behind-the-black-brunswicker|https://www.victorianweb.org/victorian/painting/perugini/index.html|https://www.wikidata.org/wiki/Q2268720,researched,Claude research,2026-12-02
 charles-dickens-jr,sydney-margaret-dickens,parent,secure,,,,,,https://www.wikidata.org/wiki/Q38258529,imported,Wikidata import,2026-12-01
 elisabeth-evans,sydney-margaret-dickens,parent,secure,,,,,,https://www.wikidata.org/wiki/Q38258529,imported,Wikidata import,2026-12-01
 john-dickens,alfred-lamert-dickens,parent,secure,,,,,,https://www.wikidata.org/wiki/Q4723042,imported,Wikidata import,2026-12-01
@@ -42,7 +42,7 @@ elizabeth-dickens,augustus-dickens,parent,secure,,,,,,https://www.wikidata.org/w
 charles-dickens-jr,mary-angela-dickens,parent,secure,,,,,,https://www.wikidata.org/wiki/Q4818484,imported,Wikidata import,2026-12-01
 henry-fielding-dickens,gerald-charles-dickens,parent,secure,,,,,,https://www.wikidata.org/wiki/Q4819221,imported,Wikidata import,2026-12-01
 marie-therese-l-roche,gerald-charles-dickens,parent,secure,,,,,,https://www.wikidata.org/wiki/Q4819221,imported,Wikidata import,2026-12-01
-charles-allston-collins,kate-perugini,spouse,married,,1860,1873,,,https://www.wikidata.org/wiki/Q684856,imported,Wikidata import,2026-12-01
+charles-allston-collins,kate-perugini,spouse,married,,1860,1873,death,"Married 17 July 1860 at Higham, Kent; Collins died 9 April 1873.",https://victorianweb.org/victorian/authors/dickens/family/child3.html|https://www.royalacademy.org.uk/art-artists/name/charles-allston-collins|https://www.wikidata.org/wiki/Q684856,researched,Claude research,2026-12-02
 henry-fielding-dickens,henry-charles-dickens,parent,secure,,,,,,https://www.wikidata.org/wiki/Q84743135,imported,Wikidata import,2026-12-01
 marie-therese-l-roche,henry-charles-dickens,parent,secure,,,,,,https://www.wikidata.org/wiki/Q84743135,imported,Wikidata import,2026-12-01
 henry-fielding-dickens,enid-henrietta-dickens,parent,secure,,,,,,https://www.wikidata.org/wiki/Q84743364,imported,Wikidata import,2026-12-01
@@ -51,8 +51,8 @@ henry-fielding-dickens,olive-nina-dickens,parent,secure,,,,,,https://www.wikidat
 marie-therese-l-roche,olive-nina-dickens,parent,secure,,,,,,https://www.wikidata.org/wiki/Q96079554,imported,Wikidata import,2026-12-01
 marie-therese-l-roche,elaine-dickens,parent,secure,,,,,,https://www.wikidata.org/wiki/Q96079556,imported,Wikidata import,2026-12-01
 marie-therese-l-roche,maj-cedric-charles-dickens,parent,secure,,,,,,https://www.wikidata.org/wiki/Q96079556,imported,Wikidata import,2026-12-01
-marie-therese-l-roche,henry-fielding-dickens,spouse,married,,1876,,,,https://www.wikidata.org/wiki/Q96079556,imported,Wikidata import,2026-12-01
-elisabeth-evans,charles-dickens-jr,spouse,married,,1861,,,,https://www.wikidata.org/wiki/Q96081901,imported,Wikidata import,2026-12-01
+marie-therese-l-roche,henry-fielding-dickens,spouse,married,,1876,1933,death,"Married 25 October 1876 in Portman Square, London; ended by his death in December 1933.",https://victorianweb.org/victorian/authors/dickens/family/child8.html|https://www.wikidata.org/wiki/Q96079556,researched,Claude research,2026-12-02
+elisabeth-evans,charles-dickens-jr,spouse,married,,1861,1896,death,"Elizabeth Matilda Moule 'Bessie' Evans, daughter of the publisher Frederick Mullett Evans.",https://www.victorianweb.org/authors/dickens/family/child1.html|https://www.twhc.org.uk/person.html?pid=341844|https://www.wikidata.org/wiki/Q96081901,researched,Claude research,2026-12-02
 augusta-jessie-devlin,alfred-d-orsay-tennyson-dickens,spouse,married,,,,,,https://www.wikidata.org/wiki/Q96081907,imported,Wikidata import,2026-12-01
 emily-riley,alfred-d-orsay-tennyson-dickens,spouse,married,,,,,,https://www.wikidata.org/wiki/Q96081908,imported,Wikidata import,2026-12-01
 constance-desailly,edward-dickens,spouse,married,,,,,,https://www.wikidata.org/wiki/Q96081910,imported,Wikidata import,2026-12-01
