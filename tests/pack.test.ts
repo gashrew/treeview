@@ -44,7 +44,12 @@ describe("william-i pack", () => {
 
   it("flags only explicitly disputed or legal-only parentage", () => {
     const flaggedIds = dataset.people.filter(flagged).map(p => p.id).sort();
-    expect(flaggedIds).toEqual(["agatha-of-normandy", "richard-of-conisburgh"]);
+    expect(flaggedIds).toEqual([
+      "agatha-of-normandy",
+      "richard-of-conisburgh",
+      "robert-1st-earl-of-gloucester",
+      "sybilla-of-normandy",
+    ]);
     expect(parentageQualified(byId.get("agatha-of-normandy")!)).toBe("disputed");
     expect(parentageQualified(byId.get("richard-of-conisburgh")!)).toBe("legal");
     // Henry III has uncertainty prose but nothing disputed.
@@ -89,7 +94,7 @@ describe("william-i pack", () => {
     const csv = exportFamilyCSV(dataset.people);
     const again = importFamilyCSV(csv, suggestMapping(parseCSV(csv).headers));
     expect(again.people.map(p => p.id)).toEqual(dataset.people.map(p => p.id));
-    expect(again.people.filter(flagged)).toHaveLength(2);
+    expect(again.people.filter(flagged)).toHaveLength(4);
     expect(again.people.every(isPackPerson)).toBe(true);
   });
 });
