@@ -227,3 +227,23 @@ describe("all lines of descent", () => {
     expect(map.warnings.join(" ")).toMatch(/no recorded ancestor/);
   });
 });
+
+describe("starting person", () => {
+  it("starts William I's pack at William I", async () => {
+    const { initialPersonId } = await import("../client/src/lib/family/data");
+    expect(initialPersonId(buildPackDataset([william()]).people)).toBe("william-i");
+  });
+  it("starts from the root with the most descendants, not the first row", async () => {
+    const { initialPersonId } = await import("../client/src/lib/family/data");
+    const pack: PackInput = {
+      label: "t", meta: {}, conflicts: [], periods: [],
+      people: [{ id: "partner", name: "Partner" }, { id: "grandfather", name: "G" }, { id: "father", name: "F" }, { id: "son", name: "S" }],
+      relationships: [
+        { from_id: "grandfather", to_id: "father", type: "parent" },
+        { from_id: "father", to_id: "son", type: "parent" },
+        { from_id: "father", to_id: "partner", type: "partner" },
+      ],
+    };
+    expect(initialPersonId(buildPackDataset([pack]).people)).toBe("grandfather");
+  });
+});

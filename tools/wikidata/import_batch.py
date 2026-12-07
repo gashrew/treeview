@@ -216,6 +216,9 @@ def run_pack(pack: Pack, budget: int) -> int:
                 continue
             row = person_row(rec, "")
             row["id"] = pack.new_id(row["name"], row["birth_from"], qid)
+            # An alternative name already used by someone else would make search ambiguous.
+            taken = {n.strip().lower() for p in pack.people for n in [p["name"], *p.get("aliases", "").split("|")] if n.strip()}
+            row["aliases"] = "|".join(a for a in row["aliases"].split("|") if a and a.strip().lower() not in taken)
             pack.people.append(row)
             pack.by_qid[qid] = row
             added += 1
