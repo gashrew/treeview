@@ -153,6 +153,46 @@ class ImportTests(unittest.TestCase):
         child = next(p for p in self.rows("people.csv") if p["wikidata"] == "Q3")
         self.assertEqual(child["aliases"], "Charley")
 
+    def crown_world(self):
+        # A later monarch (Q30) reached through Child Person (Q3) and Q31; Q34 is a side branch.
+        rel = lambda kind, qid: {"kind": kind, "qid": qid}  # noqa: E731
+        self.world["Q3"]["relations"] += [{"kind": "child", "qid": q, "circumstance": "", "kinship": "", "start": None,
+                                           "end": None, "end_cause": ""} for q in ("Q31", "Q34")]
+        self.world.update({
+            "Q31": person("Q31", "Link Person", "+1860-01-01T00:00:00Z", "+1920-01-01T00:00:00Z",
+                          [rel("mother", "Q3"), rel("child", "Q30")]),
+            "Q34": person("Q34", "Side Person", "+1862-01-01T00:00:00Z", "+1930-01-01T00:00:00Z", [rel("mother", "Q3")]),
+            "Q30": person("Q30", "Later Monarch", "+1890-01-01T00:00:00Z", "+1950-01-01T00:00:00Z",
+                          [rel("father", "Q31"), rel("spouse", "Q32"), rel("child", "Q33")]),
+            "Q32": person("Q32", "Consort Person", "+1892-01-01T00:00:00Z", "+1960-01-01T00:00:00Z", [rel("spouse", "Q30")]),
+            "Q33": person("Q33", "Royal Child", "+1915-01-01T00:00:00Z", "+1990-01-01T00:00:00Z", [rel("father", "Q30")]),
+        })
+        ib.parents_of = lambda qids: {q: [r["qid"] for r in self.world[q]["relations"] if r["kind"] in ("father", "mother")]
+                                      for q in qids if q in self.world}
+        self.seed["crown"] = {"targets": ["Q1", "Q30"], "connect_up": 4}
+
+    def test_crown_line_comes_first_in_order(self):
+        self.crown_world()
+        pack = self.run_once(budget=3)
+        added = [line.split(" (")[0] for line in pack.report["added"]]
+        self.assertEqual(added, ["Child Person", "Link Person", "Later Monarch"])  # connectors, then the monarch
+        rels = {(r["from_id"], r["to_id"]) for r in self.rows("relationships.csv")}
+        self.assertIn(("child-person", "link-person"), rels)
+        self.assertIn(("link-person", "later-monarch"), rels)
+
+    def test_crown_family_then_wider_tree(self):
+        self.crown_world()
+        pack = self.run_once(budget=50)
+        people = {p["wikidata"] for p in self.rows("people.csv")}
+        self.assertTrue({"Q30", "Q31", "Q32", "Q33", "Q4"} <= people)  # monarchs' spouses and children
+        state = json.loads((self.dir / "import-state.json").read_text())
+        self.assertTrue(state["crown_done"])
+        self.assertIn("Q34", people)  # then filled in around the crown line
+        rels = {(r["from_id"], r["to_id"], r["type"]) for r in self.rows("relationships.csv")}
+        self.assertIn(("later-monarch", "royal-child", "parent"), rels)
+        self.assertTrue(any(r[2] == "spouse" and "consort-person" in r for r in rels))
+        self.assertEqual(len(people), len(self.rows("people.csv")))  # no duplicates
+
     def test_pack_json_and_state(self):
         self.run_once()
         meta = json.loads((self.dir / "pack.json").read_text())
