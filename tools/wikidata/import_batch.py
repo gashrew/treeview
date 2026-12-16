@@ -24,6 +24,7 @@ from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).parent))
 import model  # noqa: E402
+import wd  # noqa: E402
 
 ROOT = Path(__file__).resolve().parents[2]
 CONFIG = Path(__file__).parent / "config.json"
@@ -85,7 +86,7 @@ class Pack:
         state_path = self.dir / "import-state.json"
         self.state = json.loads(state_path.read_text()) if state_path.exists() else {"queue": [], "done": []}
         self.done = set(self.state["done"])
-        self.report: dict[str, list[str]] = {"added": [], "conflicts": [], "checks": [], "living": [], "skipped": []}
+        self.report: dict[str, list[str]] = {"added": [], "conflicts": [], "checks": [], "living": [], "skipped": [], "notes": []}
         if not (self.dir / "pack.json").exists():
             (self.dir / "pack.json").write_text(json.dumps({
                 "id": seed["pack"], "title": seed.get("title", seed["pack"]), "version": "1.0", "updated": TODAY,
@@ -190,9 +191,153 @@ def overlap(a: tuple[str, str], b: tuple[str, str]) -> bool:
     return int(a[0]) <= int(b[1]) + 1 and int(b[0]) <= int(a[1]) + 1
 
 
+def parents_of(qids: list[str]) -> dict[str, list[str]]:
+    """Father and mother QIDs for each person (entity API only; used to find how the crown connects)."""
+    out: dict[str, list[str]] = {}
+    for qid, entity in wd.entities(qids).items():
+        claims = entity.get("claims", {})
+        out[qid] = [q for prop in ("P22", "P25") for q in model._item_values(claims, prop)]
+    return out
+
+
+def plan_crown(pack: Pack) -> list[list]:
+    """The crown line, in order: for each monarch, the ancestors that connect them to people
+    already in the pack (or to an earlier monarch), then the monarch.
+
+    Example: Henry VII is reached through Margaret Beaufort and the two John Beauforts back to
+    John of Gaunt, and through Edmund Tudor back to Catherine of Valois.
+    """
+    crown = pack.seed["crown"]
+    known = set(pack.by_qid)
+    parents: dict[str, list[str]] = {}
+    plan: list[list] = []
+    # Look up every monarch's ancestors together, a generation at a time (50 people per request).
+    frontier, seen = list(crown["targets"]), set(crown["targets"])
+    for _ in range(crown.get("connect_up", 6)):
+        need = [q for q in frontier if q not in known and q not in parents]
+        if not need:
+            break
+        parents.update(parents_of(need))
+        frontier = [p for q in need for p in parents.get(q, []) if p not in seen]
+        seen.update(frontier)
+    for target in crown["targets"]:
+        links: list[str] = []
+        memo: dict[str, bool] = {}
+
+        def connects(q: str, depth: int = 0) -> bool:
+            if q in known:
+                return True
+            if q in memo or depth > 12:
+                return memo.get(q, False)
+            memo[q] = False  # guards against loops in bad data
+            ok = False
+            for p in parents.get(q, []):
+                ok = connects(p, depth + 1) or ok
+            memo[q] = ok
+            if ok and q != target:
+                links.append(q)  # added after its own ancestors, so parents come first
+            return ok
+
+        if not connects(target):
+            pack.report["notes"].append(f"Crown: could not connect {target} to the pack within "
+                                         f"{crown.get('connect_up', 6)} generations; added without a parent link")
+        for q in links:
+            plan.append([q, 0, 0, "crown-link"])
+            known.add(q)
+        plan.append([target, 0, 0, "crown"])
+        known.add(target)
+    return plan
+
+
+def process(pack: Pack, items: list[list], budget: int, added: int, deferred_to: list) -> int:
+    """Add the new people among `items`, link them to relatives already in the pack and queue
+    further relatives. People over the budget are put back at the front of `deferred_to`."""
+    records = model.fetch([i[0] for i in items])
+    plan = {i[0]: i for i in items}
+    deferred = []
+    # First pass: rows for new people, so links within the batch resolve.
+    for item in items:  # keep the planned order (crown line oldest first)
+        qid = item[0]
+        rec = records.get(qid)
+        if not rec or qid in pack.by_qid:
+            continue
+        if not rec.get("label") or PLACEHOLDER.match(rec["label"]):
+            pack.report["skipped"].append(f"{rec.get('label') or qid} ({qid}): no name recorded")
+            continue
+        if added >= budget:
+            deferred.append(plan[qid])  # over this week's limit: keep for next time
+            continue
+        row = person_row(rec, "")
+        row["id"] = pack.new_id(row["name"], row["birth_from"], qid)
+        # An alternative name already used by someone else would make search ambiguous.
+        taken = {n.strip().lower() for p in pack.people for n in [p["name"], *p.get("aliases", "").split("|")] if n.strip()}
+        row["aliases"] = "|".join(a for a in row["aliases"].split("|") if a and a.strip().lower() not in taken)
+        pack.people.append(row)
+        pack.by_qid[qid] = row
+        added += 1
+        label = " (crown line)" if plan[qid][3].startswith("crown") else ""
+        pack.report["added"].append(f"{row['name']} ({row['birth'] or '?'} – {row['death'] or '?'}){label}")
+        if row["living"] == "yes":
+            pack.report["living"].append(f"{row['name']} — {'public figure' if row['public_figure'] else 'private: details hidden when shared'}")
+    deferred_to[:0] = deferred
+    later = {item[0] for item in deferred}
+    family: list[list] = []
+    # Second pass: compare, link and queue relatives.
+    for qid, rec in records.items():
+        if qid in later:
+            continue
+        _, up, down, role = plan[qid]
+        if not role.startswith("crown"):
+            # Crown people stay open so the wider tree still grows through them later.
+            pack.done.add(qid)
+        me = pack.by_qid.get(qid)
+        if not me:
+            continue
+        if role == "crown":
+            # A monarch's spouses and children come straight after the monarch.
+            family += [[r["qid"], 0, 0, "crown-family"] for r in rec["relations"]
+                       if r["kind"] in ("spouse", "child") and r["qid"] not in pack.by_qid]
+        link(pack, me, rec, up, down, role)
+    if family:
+        seen = set()
+        family = [f for f in family if not (f[0] in seen or seen.add(f[0]))]
+        deferred_to[len(deferred):len(deferred)] = family
+    return added
+
+
+def run_crown(pack: Pack, budget: int) -> int:
+    """Monarchs, the ancestors connecting them, their spouses and their children, before anyone else."""
+    state = pack.state
+    if "crown" not in pack.seed or state.get("crown_done"):
+        return 0
+    if "crown_queue" not in state:
+        state["crown_queue"] = plan_crown(pack)
+        state["crown_links"] = [i[0] for i in state["crown_queue"] if i[3] == "crown-link"]
+    queue = state["crown_queue"]
+    added = 0
+    while queue and added < budget:
+        items, ids = [], set()
+        while queue and len(items) < 50:
+            item = queue.pop(0)
+            if item[0] not in ids:
+                items.append(item)
+                ids.add(item[0])
+        added = process(pack, items, budget, added, queue)
+    if not queue:
+        state["crown_done"] = True
+        # Then fill in around the crown first: siblings along the line, and the monarchs'
+        # children's spouses. After that the wider tree continues as before.
+        crown_people = [q for q in pack.seed["crown"]["targets"] if q in pack.by_qid]
+        links = [q for q in state.get("crown_links", []) if q in pack.by_qid]
+        front = [[q, 0, 1, "line"] for q in links + crown_people]
+        pack.state["queue"] = front + [i for i in pack.state["queue"] if i[0] not in {f[0] for f in front}]
+        pack.report["notes"].append("Crown line complete: the import now fills in around it, then continues the wider tree.")
+    return added
+
+
 def run_pack(pack: Pack, budget: int) -> int:
     pack.start()
-    added = 0
+    added = run_crown(pack, budget)
     rounds = 0
     # Each round looks at up to 50 people (one request); people already in the
     # pack cost a look but are not counted, so the number of rounds is capped too.
@@ -201,82 +346,52 @@ def run_pack(pack: Pack, budget: int) -> int:
         items = pack.take(50)
         if not items:
             break
-        records = model.fetch([i[0] for i in items])
-        plan = {i[0]: i for i in items}
-        deferred = []
-        # First pass: rows for new people, so links within the batch resolve.
-        for qid, rec in records.items():
-            if qid in pack.by_qid:
-                continue
-            if not rec.get("label") or PLACEHOLDER.match(rec["label"]):
-                pack.report["skipped"].append(f"{rec.get('label') or qid} ({qid}): no name recorded")
-                continue
-            if added >= budget:
-                deferred.append(plan[qid])  # over this week's limit: keep for next time
-                continue
-            row = person_row(rec, "")
-            row["id"] = pack.new_id(row["name"], row["birth_from"], qid)
-            # An alternative name already used by someone else would make search ambiguous.
-            taken = {n.strip().lower() for p in pack.people for n in [p["name"], *p.get("aliases", "").split("|")] if n.strip()}
-            row["aliases"] = "|".join(a for a in row["aliases"].split("|") if a and a.strip().lower() not in taken)
-            pack.people.append(row)
-            pack.by_qid[qid] = row
-            added += 1
-            pack.report["added"].append(f"{row['name']} ({row['birth'] or '?'} – {row['death'] or '?'})")
-            if row["living"] == "yes":
-                pack.report["living"].append(f"{row['name']} — {'public figure' if row['public_figure'] else 'private: details hidden when shared'}")
-        pack.state["queue"][:0] = deferred
-        later = {item[0] for item in deferred}
-        # Second pass: compare, link and queue relatives.
-        for qid, rec in records.items():
-            if qid in later:
-                continue
-            pack.done.add(qid)
-            me = pack.by_qid.get(qid)
-            if not me:
-                continue
-            _, up, down, role = plan[qid]
-            if me["record_status"] in PROTECTED:
-                compare(pack, me, rec)
-            for rel in rec["relations"]:
-                other = pack.by_qid.get(rel["qid"])
-                kind = rel["kind"]
-                if kind in ("father", "mother"):
-                    sibling_down = 1 if role == "seed" and pack.seed.get("siblings") else 0
-                    if other and up > 0:
-                        pack.enqueue(rel["qid"], up - 1, sibling_down, "ancestor")  # keep going up
-                    if other and me["record_status"] in PROTECTED:
-                        pass  # handled by compare(): a checked person's parents are not changed
-                    elif other:
-                        pack.add_rel({"from_id": other["id"], "to_id": me["id"], "type": model.parent_type(rel),
-                                      "status": model.parent_status(rel), "legitimate": model.legitimacy(rel),
-                                      "note": rel["circumstance"].capitalize(), "sources": wd_url(qid)})
-                    elif up > 0:
-                        # Ancestors are followed up, not down — except the seed's parents, for siblings.
-                        pack.enqueue(rel["qid"], up - 1, sibling_down, "ancestor")
-                elif kind == "child":
-                    if other and down > 0:
-                        pack.enqueue(rel["qid"], 0, down - 1, "line")  # keep going down through known people
-                    if other and other["record_status"] in PROTECTED:
-                        # Never give a checked person a parent automatically; record it for review.
-                        known = {r["from_id"] for r in pack.rels if r["to_id"] == other["id"] and "parent" in r["type"]}
-                        if me["id"] not in known:
-                            pack.add_conflict(other, "parent", "not recorded", f"{me['name']} as parent", other["wikidata"], me["id"])
-                    elif other:
-                        pack.add_rel({"from_id": me["id"], "to_id": other["id"], "type": "parent",
-                                      "status": "secure", "sources": wd_url(qid)})
-                    elif down > 0:
-                        pack.enqueue(rel["qid"], 0, down - 1, "line")
-                elif kind in ("spouse", "partner"):
-                    if other:
-                        pack.add_rel({"from_id": me["id"], "to_id": other["id"], "type": kind,
-                                      "status": "married" if kind == "spouse" else "",
-                                      "start": str(rel["start"] or ""), "end": str(rel["end"] or ""),
-                                      "end_reason": model.end_reason(rel["end_cause"]), "sources": wd_url(qid)})
-                    elif role in ("seed", "line") and pack.seed.get("spouses", True):
-                        pack.enqueue(rel["qid"], 0, 0, "spouse")
+        added = process(pack, items, budget, added, pack.state["queue"])
     checks(pack)
     return added
+
+
+def link(pack: Pack, me: dict, rec: dict, up: int, down: int, role: str) -> None:
+    qid = rec["qid"]
+    if me["record_status"] in PROTECTED:
+        compare(pack, me, rec)
+    for rel in rec["relations"]:
+        other = pack.by_qid.get(rel["qid"])
+        kind = rel["kind"]
+        if kind in ("father", "mother"):
+            sibling_down = 1 if role == "seed" and pack.seed.get("siblings") else 0
+            if other and up > 0:
+                pack.enqueue(rel["qid"], up - 1, sibling_down, "ancestor")  # keep going up
+            if other and me["record_status"] in PROTECTED:
+                pass  # handled by compare(): a checked person's parents are not changed
+            elif other:
+                pack.add_rel({"from_id": other["id"], "to_id": me["id"], "type": model.parent_type(rel),
+                              "status": model.parent_status(rel), "legitimate": model.legitimacy(rel),
+                              "note": rel["circumstance"].capitalize(), "sources": wd_url(qid)})
+            elif up > 0:
+                # Ancestors are followed up, not down — except the seed's parents, for siblings.
+                pack.enqueue(rel["qid"], up - 1, sibling_down, "ancestor")
+        elif kind == "child":
+            if other and down > 0:
+                pack.enqueue(rel["qid"], 0, down - 1, "line")  # keep going down through known people
+            if other and other["record_status"] in PROTECTED:
+                # Never give a checked person a parent automatically; record it for review.
+                known = {r["from_id"] for r in pack.rels if r["to_id"] == other["id"] and "parent" in r["type"]}
+                if me["id"] not in known:
+                    pack.add_conflict(other, "parent", "not recorded", f"{me['name']} as parent", other["wikidata"], me["id"])
+            elif other:
+                pack.add_rel({"from_id": me["id"], "to_id": other["id"], "type": "parent",
+                              "status": "secure", "sources": wd_url(qid)})
+            elif down > 0:
+                pack.enqueue(rel["qid"], 0, down - 1, "line")
+        elif kind in ("spouse", "partner"):
+            if other:
+                pack.add_rel({"from_id": me["id"], "to_id": other["id"], "type": kind,
+                              "status": "married" if kind == "spouse" else "",
+                              "start": str(rel["start"] or ""), "end": str(rel["end"] or ""),
+                              "end_reason": model.end_reason(rel["end_cause"]), "sources": wd_url(qid)})
+            elif role in ("seed", "line") and pack.seed.get("spouses", True):
+                pack.enqueue(rel["qid"], 0, 0, "spouse")
 
 
 def compare(pack: Pack, me: dict, rec: dict) -> None:
@@ -316,7 +431,8 @@ def report(packs: list[Pack]) -> str:
         lines += [f"### {pack.seed.get('title', pack.seed['pack'])}", "",
                   f"- **{len(r['added'])} people added**; {len(pack.state['queue'])} more waiting for later weeks.",
                   f"- **{len(r['conflicts'])} disagreements** with checked records (recorded in conflicts.csv).",
-                  f"- **{len(r['checks'])} things to check** (impossible-looking dates).", ""]
+                  f"- **{len(r['checks'])} things to check** (impossible-looking dates).",
+                  *[f"- {note}" for note in r.get("notes", [])], ""]
         for title, key, limit in (("Disagreements", "conflicts", 40), ("Things to check", "checks", 40),
                                   ("Possibly living people", "living", 40), ("Added", "added", 150),
                                   ("Skipped", "skipped", 40)):
