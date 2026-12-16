@@ -5,7 +5,8 @@ Instructions for the scheduled Claude task that checks imported records. Edit th
 ## Scope each week
 
 - Up to **20 people** whose `record_status` is `imported`, split between the packs in `tools/wikidata/config.json` (about half each).
-- Choose people closest to the family's main line first: people who have parents or children already marked `researched` or `user_verified`, then people with an English Wikipedia article (`further_reading`).
+- In the William I pack, take the crown line first: monarchs (`type` = `monarch`), then the people connecting one monarch to the next (for example the Beauforts and Tudors between Henry VI and Henry VII), then monarchs' spouses and children. Work forward in date order.
+- After that, choose people closest to the family's main line: people who have parents or children already marked `researched` or `user_verified`, then people with an English Wikipedia article (`further_reading`).
 - **Skip** anyone with `living = yes` who is not a `public_figure`. Do not research private living people.
 - Never change a row marked `user_verified`. Never change `researched` rows except to add a `conflicts.csv` entry.
 
