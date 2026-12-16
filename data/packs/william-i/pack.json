@@ -4,6 +4,6 @@
   "version": "2.0",
   "updated": "2026-12-16",
   "builds_on": [],
-  "coverage": "Selected lines, mothers and siblings from William I to Henry VI and the York and Mortimer branches. Not a complete genealogy; absence of a child is not evidence of childlessness.",
+  "coverage": "Selected lines, mothers and siblings from William I to Henry VI and the York and Mortimer branches, then the line of English and British monarchs from Edward IV to Charles III with their spouses and the ancestors that connect them, plus a wider Wikidata import. Not a complete genealogy; absence of a child is not evidence of childlessness.",
   "converted_from": "william-family.csv (92 people, KinWindow research batches v1-v3)"
 }

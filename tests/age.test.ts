@@ -33,7 +33,7 @@ describe("age at death", () => {
 
   it("gives an honest range otherwise", () => {
     expect(age("empress-matilda")).toBe("64–65"); // 1102 – 1167
-    expect(age("william-i")).toBe("56–61"); // c. 1028 – 1087
+    expect(age("william-i")).toBe("58–60"); // c. 1027/1028 – 1087
     expect(age("edward-iii")).toBe("64–65"); // year-only birth
   });
 
