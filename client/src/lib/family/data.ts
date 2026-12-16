@@ -578,12 +578,39 @@ export function createFamilyIndex(people: Person[]): {
   };
 }
 
+/**
+ * Where the explorer starts: the person with no recorded parents who has the
+ * most recorded descendants (ties keep file order). For William I's pack that is
+ * William I; for the Dickens pack, the earliest Dickens ancestor rather than
+ * whoever happens to be first in the file.
+ */
 export function initialPersonId(people: Person[]): string {
   const byId = new Set(people.map(person => person.id));
-  return (
-    people.find(person => person.id === "william-i")?.id ??
-    people.find(person => !person.parentIds.some(id => byId.has(id)))?.id ??
-    people[0]?.id ??
-    ""
-  );
+  if (byId.has("william-i")) return "william-i"; // the original sample's natural start
+  const children = new Map<string, string[]>();
+  for (const person of people)
+    for (const parent of person.parentIds)
+      if (byId.has(parent)) children.set(parent, [...(children.get(parent) ?? []), person.id]);
+  const descendants = (id: string): number => {
+    const seen = new Set<string>();
+    const stack = [...(children.get(id) ?? [])];
+    while (stack.length) {
+      const next = stack.pop()!;
+      if (seen.has(next)) continue;
+      seen.add(next);
+      stack.push(...(children.get(next) ?? []));
+    }
+    return seen.size;
+  };
+  let best = "";
+  let bestCount = -1;
+  for (const person of people) {
+    if (person.parentIds.some(id => byId.has(id))) continue;
+    const count = descendants(person.id);
+    if (count > bestCount) {
+      best = person.id;
+      bestCount = count;
+    }
+  }
+  return best || people[0]?.id || "";
 }
