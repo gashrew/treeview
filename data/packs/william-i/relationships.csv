@@ -161,7 +161,7 @@ edward-black-prince,joan-of-kent,spouse,married,,,,,,,needs_source,added by Clau
 john-of-gaunt,blanche-of-lancaster,spouse,married,,,,,,,needs_source,added by Claude from existing records,2026-11-30
 henry-iv,mary-de-bohun,spouse,married,,,,,,,needs_source,added by Claude from existing records,2026-11-30
 henry-v,catherine-of-valois,spouse,married,,,,,,,needs_source,added by Claude from existing records,2026-11-30
-henry-i,mabel-of-england,parent,secure,,,,,,https://www.wikidata.org/wiki/Q117304523,imported,Wikidata import,2026-12-01
+henry-i,mabel-of-england,parent,probable,no,,,,"Henry Project: illegitimate daughter, 'probably Mabel', m. William Gouet III; assignment tentative.",https://fasg.org/projects/henryproject/data/henry001.htm|https://www.wikidata.org/wiki/Q117304523,researched,Claude research,2026-12-23
 henry-i,reginald-de-dunstanville-1st-earl-of-cornwall,parent,secure,no,,,,Illegitimate son of Henry I,https://fasg.org/projects/henryproject/data/henry001.htm|https://prod.british-history.ac.uk/node/33152|https://www.wikidata.org/wiki/Q1363727,researched,Claude research,2026-12-02
 sybilla-corbet,reginald-de-dunstanville-1st-earl-of-cornwall,parent,probable,no,,,,His mother is called Sibyl in later sources; the Corbet surname is inferred and uncertain,https://fasg.org/projects/henryproject/data/henry001.htm|https://www.wikidata.org/wiki/Q1363727,researched,Claude research,2026-12-02
 sybilla-corbet,rohese,parent,probable,,,,,FMG describes Rohese as a daughter of Sibyl Corbet; the Henry Project doubts Henry I was her father.,"https://fmg.ac/Projects/MedLands/ENGLAND,%20Kings%201066-1603.htm|https://fasg.org/projects/henryproject/data/henry001.htm|https://www.wikidata.org/wiki/Q2001541",researched,Claude research,2026-12-09
@@ -198,7 +198,7 @@ henry-i,constance-fitzroy,parent,secure,,,,,,https://www.wikidata.org/wiki/Q5761
 henry-i,matilda-fitzroy-countess-of-perche,parent,secure,no,,,,,"https://fasg.org/projects/henryproject/data/henry001.htm|https://fmg.ac/Projects/MedLands/ENGLAND,%20Kings%201066-1603.htm|https://www.wikidata.org/wiki/Q6681668",researched,Claude research,2026-12-09
 edith,matilda-fitzroy-countess-of-perche,parent,secure,,,,,"Henry Project, citing White and the Pipe Roll of 31 Henry I.",https://fasg.org/projects/henryproject/data/henry001.htm|https://www.wikidata.org/wiki/Q6681668,researched,Claude research,2026-12-09
 henry-i,robert-fitzedith-lord-okehampton,parent,secure,no,,,,,"https://fasg.org/projects/henryproject/data/henry001.htm|https://fmg.ac/Projects/MedLands/ENGLAND,%20Kings%201066-1603.htm|https://www.wikidata.org/wiki/Q7344358",researched,Claude research,2026-12-09
-henry-i,gundred,parent,secure,,,,,,https://www.wikidata.org/wiki/Q75290300,imported,Wikidata import,2026-12-01
+henry-i,gundred,parent,disputed,no,,,,The Henry Project lists Gundred among falsely attributed daughters of Henry I.,https://fasg.org/projects/henryproject/data/henry001.htm|https://www.wikidata.org/wiki/Q75290300,researched,Claude research,2026-12-23
 edith,henry-i,partner,,,,,,,https://www.wikidata.org/wiki/Q75383206,imported,Wikidata import,2026-12-01
 henry-i,isabella,parent,secure,,,,,,https://www.wikidata.org/wiki/Q75384444,imported,Wikidata import,2026-12-01
 isabel-de-beaumont,isabella,parent,secure,,,,,,https://www.wikidata.org/wiki/Q75384444,imported,Wikidata import,2026-12-01
@@ -224,7 +224,7 @@ henry-i,elizabeth,parent,secure,,,,,,https://www.wikidata.org/wiki/Q75765336,imp
 stephen-count-of-blois,william-count-of-sully,parent,secure,yes,,,,,https://fmg.ac/Projects/MedLands/CENTRAL%20FRANCE.htm|https://www.wikidata.org/wiki/Q780224,researched,Claude research,2026-12-02
 adela-of-normandy,william-count-of-sully,parent,secure,yes,,,,,https://fmg.ac/Projects/MedLands/CENTRAL%20FRANCE.htm|https://www.wikidata.org/wiki/Q780224,researched,Claude research,2026-12-02
 richard-d-avranches-2nd-earl-of-chester,mathilde-of-blois,spouse,married,,1115,1120,death,"Both drowned in the White Ship, 25 November 1120.",https://fmg.ac/Projects/MedLands/CENTRAL%20FRANCE.htm|https://www.wikidata.org/wiki/Q115248,researched,Claude research,2026-12-02
-guillaume-iii-gouet-seigneur-de-montmirail,mabel-of-england,spouse,married,,,,,,https://www.wikidata.org/wiki/Q117304534,imported,Wikidata import,2026-12-01
+guillaume-iii-gouet-seigneur-de-montmirail,mabel-of-england,spouse,married,,,,,,https://fasg.org/projects/henryproject/data/henry001.htm|https://www.wikidata.org/wiki/Q117304534,researched,Claude research,2026-12-23
 theobald-ii-of-champagne,agnes-of-blois,parent,secure,,,,,,https://www.wikidata.org/wiki/Q12898618,imported,Wikidata import,2026-12-01
 theobald-ii-of-champagne,matilda-of-champagne,parent,secure,,,,,,https://www.wikidata.org/wiki/Q12900966,imported,Wikidata import,2026-12-01
 geoffrey-v-of-anjou,william-fitzempress,parent,secure,yes,,,,,https://fasg.org/projects/henryproject/data/geoff005.htm|https://www.wikidata.org/wiki/Q14806894,researched,Claude research,2026-12-02
@@ -346,7 +346,7 @@ john-ii-of-castile,isabella-of-portugal,spouse,married,,1447,1454,,,https://www.
 richard-of-conisburgh,richard-of-york-3rd-duke-of-york,parent,secure,yes,,,,,"https://worldhistory.org/Richard_Duke_of_York|https://en.wikipedia.org/wiki/Richard_of_York,_3rd_Duke_of_York|https://historyofparliament.com/2025/12/17/the-origin-of-the-wars-of-the-roses-the-marriage-of-richard-of-conisbrough-and-anne-mortimer-and-the-union-of-the-houses-of-york-and-mortimer/|https://www.wikidata.org/wiki/Q312137",researched,Claude research,2026-12-16
 catherine-of-valois,edmund-tudor-1st-earl-of-richmond,parent,secure,yes,,,,Parents' secret marriage is unrecorded; legitimacy was generally accepted.,https://biography.wales/article/s-TUDO-EDM-1430|https://tudorhistory.org/people/etudor/|https://www.wikidata.org/wiki/Q361204,researched,Claude research,2026-12-16
 edmund-tudor-1st-earl-of-richmond,henry-vii-of-england,parent,secure,yes,,,,Henry was born about three months after Edmund's death.,https://www.westminster-abbey.org/abbey-commemorations/royals/henry-vii-and-elizabeth-of-york|https://www.rmg.co.uk/stories/royal-history/henry-vii-where-was-he-born-how-did-he-die|https://www.wikidata.org/wiki/Q361204,researched,Claude research,2026-12-16
-william-i,alberta,parent,secure,,,,,,https://www.wikidata.org/wiki/Q37594,imported,Wikidata import,2026-12-16
+william-i,alberta,parent,disputed,,,,,No reliable genealogy gives William I a daughter Alberta; the Henry Project and FMG give instead a doubtful daughter Agatha betrothed to Alfonso VI. Origins of Sancho II's queen Alberta are unknown.,"https://fasg.org/projects/henryproject/data/willi001.htm|https://fmg.ac/Projects/MedLands/ENGLAND,%20Kings%201066-1603.htm|https://www.wikidata.org/wiki/Q37594",researched,Claude research,2026-12-23
 henry-vii-of-england,henry-viii-of-england,parent,secure,yes,,,,,https://royal.uk/henry-viii|https://www.westminster-abbey.org/abbey-commemorations/royals/henry-viii|https://www.wikidata.org/wiki/Q38370,researched,Claude research,2026-12-16
 henry-viii-of-england,mary-i,parent,secure,yes,,,,Born in wedlock; declared illegitimate by the Act of Succession (1533/34) after the marriage was declared invalid; restored to the succession in 1544.,https://www.westminster-abbey.org/abbey-commemorations/royals/mary-i|https://royal.uk/mary-i|https://www.hrp.org.uk/media/1737/teach089_henrytomarychronology.pdf|https://www.wikidata.org/wiki/Q38370,researched,Claude research,2026-12-16
 henry-viii-of-england,elizabeth-i-of-england,parent,secure,yes,,,,Declared illegitimate in 1536 after the annulment of Anne Boleyn's marriage; restored to the succession in 1544.,https://www.royal.uk/elizabeth-i|https://www.westminster-abbey.org/abbey-commemorations/royals/elizabeth-i|https://hrp.org.uk/hampton-court-palace/history-and-stories/henry-viiis-children/|https://www.wikidata.org/wiki/Q38370,researched,Claude research,2026-12-16
@@ -370,11 +370,11 @@ henry-vii-of-england,mary-tudor,parent,secure,,,,,,https://www.wikidata.org/wiki
 joan-of-kent,thomas-holland-2nd-earl-of-kent,parent,secure,,,,,,https://www.wikidata.org/wiki/Q933789,imported,Wikidata import,2026-12-16
 john,joan-lady-of-wales,parent,secure,,,,,,https://www.wikidata.org/wiki/Q1091368,imported,Wikidata import,2026-12-16
 henry-ii,william-longespee-3rd-earl-of-salisbury,parent,secure,,,,,,https://www.wikidata.org/wiki/Q1121970,imported,Wikidata import,2026-12-16
-henry-ii,morgan,parent,secure,,,,,,https://www.wikidata.org/wiki/Q11989934,imported,Wikidata import,2026-12-16
+henry-ii,morgan,parent,secure,no,,,,,https://www.british-history.ac.uk/fasti-ecclesiae/1066-1300/vol2/pp29-32|https://www.wikidata.org/wiki/Q11989934,researched,Claude research,2026-12-23
 henry-ii,geoffrey,parent,secure,,,,,,https://www.wikidata.org/wiki/Q1357271,imported,Wikidata import,2026-12-16
 edward-iv-of-england,george-plantagenet-1st-duke-of-bedford,parent,secure,,,,,,https://www.wikidata.org/wiki/Q1412715,imported,Wikidata import,2026-12-16
 edward-iv-of-england,margaret-of-york,parent,secure,,,,,,https://www.wikidata.org/wiki/Q1466210,imported,Wikidata import,2026-12-16
-john,oliver-fitzroy,parent,secure,,,,,,https://www.wikidata.org/wiki/Q1667951,imported,Wikidata import,2026-12-16
+john,oliver-fitzroy,parent,secure,no,,,,"Mother Hawise, probably a sister of Fulk Fitzwarine (Westminster Abbey).",https://www.westminster-abbey.org/abbey-commemorations/commemorations/oliver-fitzregis|https://www.wikidata.org/wiki/Q1667951,researched,Claude research,2026-12-23
 edward-iii,john-de-southeray,parent,secure,,,,,,https://www.wikidata.org/wiki/Q16863367,imported,Wikidata import,2026-12-16
 edward-iv-of-england,richard-of-shrewsbury-1st-duke-of-york,parent,secure,,,,,,https://www.wikidata.org/wiki/Q221367,imported,Wikidata import,2026-12-16
 anne-neville,edward-of-middleham-prince-of-wales,parent,secure,,,,,,https://www.wikidata.org/wiki/Q229218,imported,Wikidata import,2026-12-16
@@ -382,8 +382,8 @@ anne-neville,richard-iii-of-england,spouse,married,,1472,1485,death,Married 12 J
 anne-neville,edward-of-westminster,spouse,married,,1470,1471,,,https://www.wikidata.org/wiki/Q229218,imported,Wikidata import,2026-12-16
 margaret-of-anjou,edward-of-westminster,parent,secure,,,,,,https://www.wikidata.org/wiki/Q231145,imported,Wikidata import,2026-12-16
 margaret-of-anjou,henry-vi,spouse,married,,1445,1471,death,,https://www.wikidata.org/wiki/Q231145,imported,Wikidata import,2026-12-16
-william-fitz-robert-2nd-earl-of-gloucester,isabel-countess-of-gloucester,parent,secure,,,,,,https://www.wikidata.org/wiki/Q242636,imported,Wikidata import,2026-12-16
-isabel-countess-of-gloucester,john,spouse,married,,1189,1199,divorce,,https://www.wikidata.org/wiki/Q242636,imported,Wikidata import,2026-12-16
+william-fitz-robert-2nd-earl-of-gloucester,isabel-countess-of-gloucester,parent,secure,yes,,,,,https://magnacarta800th.com/schools/biographies/women-of-magna-carta/isabella-of-gloucester|https://www.encyclopedia.com/history/encyclopedias-almanacs-transcripts-and-maps/isabella-gloucester|https://www.wikidata.org/wiki/Q242636,researched,Claude research,2026-12-23
+isabel-countess-of-gloucester,john,spouse,annulled,,1189,1199,annulment,"Married 1189; annulled after John became king, on grounds of consanguinity (1199 or 1200).",https://magnacarta800th.com/schools/biographies/women-of-magna-carta/isabella-of-gloucester|https://www.encyclopedia.com/history/encyclopedias-almanacs-transcripts-and-maps/isabella-gloucester|https://www.wikidata.org/wiki/Q242636,researched,Claude research,2026-12-23
 henry-vi,edward-of-westminster,parent,secure,,,,,,https://www.wikidata.org/wiki/Q313262,imported,Wikidata import,2026-12-16
 john,richard-fitzroy,parent,secure,,,,,,https://www.wikidata.org/wiki/Q3430764,imported,Wikidata import,2026-12-16
 richard-iii-of-england,edward-of-middleham-prince-of-wales,parent,secure,,,,,,https://www.wikidata.org/wiki/Q436676,imported,Wikidata import,2026-12-16
@@ -544,15 +544,15 @@ james-iv-of-scotland,james-v-of-scotland,parent,secure,yes,,,,,https://www.royal
 margaret-tudor,james-v-of-scotland,parent,secure,yes,,,,,https://www.royal.uk/james-v-r1513-1542|https://archontology.org/nations/uk/scotland/stuart1/james5.php|https://encyclopedia.com/women/encyclopedias-almanacs-transcripts-and-maps/margaret-tudor-1489-1541|https://www.wikidata.org/wiki/Q137814,researched,Claude research,2026-12-16
 james-iii-of-scotland,james-iv-of-scotland,parent,secure,,,,,,https://www.wikidata.org/wiki/Q137906,imported,Wikidata import,2026-12-16
 james-iv-of-scotland,margaret-tudor,spouse,married,,1503,1513,death,Proxy marriage at Richmond 25 Jan 1502; in person at Holyrood 8 Aug 1503. Ended by James IV's death at Flodden.,https://www.royal.uk/james-iv-r1488-1513|https://www.archontology.org/nations/uk/scotland/stuart1/james4.php|https://encyclopedia.com/women/encyclopedias-almanacs-transcripts-and-maps/margaret-tudor-1489-1541|https://www.undiscoveredscotland.co.uk/usbiography/t/margarettudor.html|https://www.wikidata.org/wiki/Q137906,researched,Claude research,2026-12-16
-juana-i-of-castile,ferdinand-i-holy-roman-emperor,parent,secure,,,,,,https://www.wikidata.org/wiki/Q150611,imported,Wikidata import,2026-12-16
-ferdinand-i-holy-roman-emperor,joanna-of-austria-grand-duchess-of-tuscany,parent,secure,,,,,,https://www.wikidata.org/wiki/Q150611,imported,Wikidata import,2026-12-16
+juana-i-of-castile,ferdinand-i-holy-roman-emperor,parent,secure,yes,,,,,https://www.deutsche-biographie.de/sfz56884.html|https://www.encyclopedia.com/women/encyclopedias-almanacs-transcripts-and-maps/juana-la-loca-1479-1555|https://www.wikidata.org/wiki/Q150611,researched,Claude research,2026-12-23
+ferdinand-i-holy-roman-emperor,joanna-of-austria-grand-duchess-of-tuscany,parent,secure,yes,,,,,https://encyclopedia.com/women/encyclopedias-almanacs-transcripts-and-maps/joanna-austria-1546-1578|https://www.wikidata.org/wiki/Q150611,researched,Claude research,2026-12-23
 james-vi-and-i,elizabeth-stuart-queen-of-bohemia,parent,secure,yes,,,,,https://www.westminster-abbey.org/abbey-commemorations/royals/elizabeth-stuart-queen-of-bohemia|https://www.rmg.co.uk/stories/topics/elizabeth-stuart-bohemia-winter-queen|https://www.wikidata.org/wiki/Q158252,researched,Claude research,2026-12-16
 elizabeth-stuart-queen-of-bohemia,sophia-of-hanover,parent,secure,yes,,,,,https://www.rmg.co.uk/stories/topics/elizabeth-stuart-bohemia-winter-queen|https://www.deutsche-biographie.de/sfz56325.html|https://encyclopedia.com/women/encyclopedias-almanacs-transcripts-and-maps/sophia-1630-1714|https://www.wikidata.org/wiki/Q158252,researched,Claude research,2026-12-16
 elizabeth-hamilton,john-stewart-3rd-earl-of-lennox,parent,secure,,,,,,https://www.wikidata.org/wiki/Q1701831,imported,Wikidata import,2026-12-16
 john-stewart-3rd-earl-of-lennox,matthew-stewart-4th-earl-of-lennox,parent,secure,,,,,,https://www.wikidata.org/wiki/Q1701831,imported,Wikidata import,2026-12-16
 john-stewart-3rd-earl-of-lennox,elizabeth-stewart,spouse,married,,,,,,https://www.wikidata.org/wiki/Q1701831,imported,Wikidata import,2026-12-16
 anne-of-bohemia,richard-ii,spouse,married,,1382,,,,https://www.wikidata.org/wiki/Q170202,imported,Wikidata import,2026-12-16
-isabella-i-of-castile,juana-i-of-castile,parent,secure,,,,,,https://www.wikidata.org/wiki/Q171136,imported,Wikidata import,2026-12-16
+isabella-i-of-castile,juana-i-of-castile,parent,secure,yes,,,,,https://www.encyclopedia.com/women/encyclopedias-almanacs-transcripts-and-maps/juana-la-loca-1479-1555|https://www.deutsche-biographie.de/sfz56884.html|https://www.wikidata.org/wiki/Q171136,researched,Claude research,2026-12-23
 joanna-of-austria-grand-duchess-of-tuscany,marie-de-medici,parent,secure,,,,,,https://www.wikidata.org/wiki/Q182021,imported,Wikidata import,2026-12-16
 marie-de-medici,henrietta-maria-of-france,parent,secure,,,,,,https://www.wikidata.org/wiki/Q182021,imported,Wikidata import,2026-12-16
 james-ii-of-scotland,james-iii-of-scotland,parent,secure,,,,,,https://www.wikidata.org/wiki/Q222616,imported,Wikidata import,2026-12-16
@@ -752,9 +752,9 @@ george-i-of-great-britain,margarethe-gertrud-von-oeynhausen,parent,secure,,,,,,h
 george-iv-of-the-united-kingdom,george-seymour-crole,parent,secure,,,,,,https://www.wikidata.org/wiki/Q75938532,imported,Wikidata import,2026-12-16
 george-i-of-great-britain,luise-sophia-von-der-schulenburg-countess-of-dolitz,parent,secure,,,,,,https://www.wikidata.org/wiki/Q76333425,imported,Wikidata import,2026-12-16
 george-iv-of-the-united-kingdom,emma-anne-finucane,parent,secure,,,,,,https://www.wikidata.org/wiki/Q96087932,imported,Wikidata import,2026-12-16
-princess-louise-caroline-of-hesse-kassel,christian-ix-of-denmark,parent,secure,,,,,,https://www.wikidata.org/wiki/Q151305,imported,Wikidata import,2026-12-16
-christian-ix-of-denmark,alexandra-of-denmark,parent,secure,,,,,,https://www.wikidata.org/wiki/Q151305,imported,Wikidata import,2026-12-16
-christian-ix-of-denmark,louise-of-hesse-kassel,spouse,married,,1842,1898,death,,https://www.wikidata.org/wiki/Q151305,imported,Wikidata import,2026-12-16
+princess-louise-caroline-of-hesse-kassel,christian-ix-of-denmark,parent,secure,yes,,,,,https://lex.dk/Christian_9.|https://www.wikidata.org/wiki/Q151305,researched,Claude research,2026-12-23
+christian-ix-of-denmark,alexandra-of-denmark,parent,secure,yes,,,,,https://lex.dk/Christian_9.|https://denkongeligesamling.dk/en/the-collection/persons/christian-ix-1818-1906|https://www.wikidata.org/wiki/Q151305,researched,Claude research,2026-12-23
+christian-ix-of-denmark,louise-of-hesse-kassel,spouse,married,,1842,1898,death,,https://lex.dk/Christian_9.|https://denkongeligesamling.dk/en/the-collection/persons/christian-ix-1818-1906|https://www.wikidata.org/wiki/Q151305,researched,Claude research,2026-12-23
 louise-of-hesse-kassel,alexandra-of-denmark,parent,secure,,,,,,https://www.wikidata.org/wiki/Q152260,imported,Wikidata import,2026-12-16
 alexandra-of-denmark,george-v,parent,secure,yes,,,,,https://www.everydayexceptional.royal.uk/george-v|https://www.westminster-abbey.org/abbey-commemorations/royals/george-v|https://www.encyclopedia.com/women/encyclopedias-almanacs-transcripts-and-maps/alexandra-denmark-1844-1925|https://www.wikidata.org/wiki/Q152260,researched,Claude research,2026-12-16
 alexandra-of-denmark,edward-vii,spouse,married,,1863,1910,death,"Married 10 March 1863, St George's Chapel, Windsor.",https://www.everydayexceptional.royal.uk/edward-vii|https://www.westminster-abbey.org/abbey-commemorations/royals/queen-alexandra-wife-of-edward-vii|https://www.wikidata.org/wiki/Q152260,researched,Claude research,2026-12-16
@@ -972,7 +972,7 @@ matilda-d-avranches-dame-du-sap,maud-fitzroy-dame-du-sap,parent,secure,,,,,,http
 matilda-d-avranches-dame-du-sap,robert-fitzedith-lord-okehampton,spouse,married,,,,,,https://www.wikidata.org/wiki/Q75384461,imported,Wikidata import,2026-12-16
 henry-de-la-pomerai,henry-de-la-pomerai-q75384499,parent,secure,,,,,,https://www.wikidata.org/wiki/Q75384498,imported,Wikidata import,2026-12-16
 henry-de-la-pomerai,joscelin-de-la-pomerai,parent,secure,,,,,,https://www.wikidata.org/wiki/Q75384498,imported,Wikidata import,2026-12-16
-henry-de-la-pomerai,gundred,spouse,married,,1130,,,,https://www.wikidata.org/wiki/Q75384498,imported,Wikidata import,2026-12-16
+henry-de-la-pomerai,gundred,spouse,uncertain,,1130,,,"The Henry Project gives Henry de la Pomerai's wife as Rohese, not Gundred.",https://fasg.org/projects/henryproject/data/henry001.htm|https://www.wikidata.org/wiki/Q75384498,imported,Wikidata import,2026-12-16
 henry-de-la-pomerai,rohese,spouse,married,,,,,,https://www.wikidata.org/wiki/Q75384498,imported,Wikidata import,2026-12-16
 rohese,henry-de-la-pomerai-q75384499,parent,secure,,,,,,https://www.wikidata.org/wiki/Q75384499,imported,Wikidata import,2026-12-16
 rohese,joscelin-de-la-pomerai,parent,secure,,,,,,https://www.wikidata.org/wiki/Q75384501,imported,Wikidata import,2026-12-16
