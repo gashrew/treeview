@@ -200,8 +200,8 @@ edith,matilda-fitzroy-countess-of-perche,parent,secure,,,,,"Henry Project, citin
 henry-i,robert-fitzedith-lord-okehampton,parent,secure,no,,,,,"https://fasg.org/projects/henryproject/data/henry001.htm|https://fmg.ac/Projects/MedLands/ENGLAND,%20Kings%201066-1603.htm|https://www.wikidata.org/wiki/Q7344358",researched,Claude research,2026-12-09
 henry-i,gundred,parent,secure,,,,,,https://www.wikidata.org/wiki/Q75290300,imported,Wikidata import,2026-12-01
 edith,henry-i,partner,,,,,,,https://www.wikidata.org/wiki/Q75383206,imported,Wikidata import,2026-12-01
-henry-i,isabella,parent,secure,,,,,,https://www.wikidata.org/wiki/Q75384444,imported,Wikidata import,2026-12-01
-isabel-de-beaumont,isabella,parent,secure,,,,,,https://www.wikidata.org/wiki/Q75384444,imported,Wikidata import,2026-12-01
+henry-i,isabella,parent,secure,no,,,,,"https://fasg.org/projects/henryproject/data/henry001.htm|https://fmg.ac/Projects/MedLands/ENGLAND,%20Kings%201066-1603.htm|https://www.wikidata.org/wiki/Q75384444",researched,Claude research,2026-12-30
+isabel-de-beaumont,isabella,parent,secure,no,,,,,"https://fasg.org/projects/henryproject/data/henry001.htm|https://fmg.ac/Projects/MedLands/ENGLAND,%20Kings%201066-1603.htm|https://www.wikidata.org/wiki/Q75384444",researched,Claude research,2026-12-30
 isabel-de-beaumont,henry-i,partner,,,,,,,https://www.wikidata.org/wiki/Q75384445,imported,Wikidata import,2026-12-01
 ansfride,henry-i,partner,,,,,,,https://www.wikidata.org/wiki/Q75384474,imported,Wikidata import,2026-12-01
 henry-i,rohese,parent,secure,,,,,,https://www.wikidata.org/wiki/Q75384495,imported,Wikidata import,2026-12-01
@@ -368,10 +368,10 @@ john-of-gaunt,john-beaufort-1st-earl-of-somerset,parent,secure,no,,,,Born before
 john-beaufort-1st-earl-of-somerset,john-beaufort-1st-duke-of-somerset,parent,secure,yes,,,,Mother Margaret Holland.,"https://thetudortravelguide.com/?p=31444|https://en.wikipedia.org/wiki/John_Beaufort,_1st_Duke_of_Somerset|https://www.wikidata.org/wiki/Q544076",researched,Claude research,2026-12-16
 henry-vii-of-england,mary-tudor,parent,secure,,,,,,https://www.wikidata.org/wiki/Q588852,imported,Wikidata import,2026-12-16
 joan-of-kent,thomas-holland-2nd-earl-of-kent,parent,secure,,,,,,https://www.wikidata.org/wiki/Q933789,imported,Wikidata import,2026-12-16
-john,joan-lady-of-wales,parent,secure,,,,,,https://www.wikidata.org/wiki/Q1091368,imported,Wikidata import,2026-12-16
-henry-ii,william-longespee-3rd-earl-of-salisbury,parent,secure,,,,,,https://www.wikidata.org/wiki/Q1121970,imported,Wikidata import,2026-12-16
+john,joan-lady-of-wales,parent,secure,no,,,,,https://biography.wales/article/s12-JOAN-TYW-1237|https://www.wikidata.org/wiki/Q1091368,researched,Claude research,2026-12-30
+henry-ii,william-longespee-3rd-earl-of-salisbury,parent,secure,no,,,,,https://studylight.org/encyclopedias/eng/bri/w/william-longsword-salisbury.html|https://magnacarta.cmp.uea.ac.uk/read/people/William_Longuesp_e_earl_of_Salisbury__c_1167-1226_|https://www.wikidata.org/wiki/Q1121970,researched,Claude research,2026-12-30
 henry-ii,morgan,parent,secure,,,,,,https://www.wikidata.org/wiki/Q11989934,imported,Wikidata import,2026-12-16
-henry-ii,geoffrey,parent,secure,,,,,,https://www.wikidata.org/wiki/Q1357271,imported,Wikidata import,2026-12-16
+henry-ii,geoffrey,parent,secure,no,,,,,https://prod.british-history.ac.uk/node/3973|https://www.encyclopedia.com/religion/encyclopedias-almanacs-transcripts-and-maps/geoffrey-york|https://www.wikidata.org/wiki/Q1357271,researched,Claude research,2026-12-30
 edward-iv-of-england,george-plantagenet-1st-duke-of-bedford,parent,secure,,,,,,https://www.wikidata.org/wiki/Q1412715,imported,Wikidata import,2026-12-16
 edward-iv-of-england,margaret-of-york,parent,secure,,,,,,https://www.wikidata.org/wiki/Q1466210,imported,Wikidata import,2026-12-16
 john,oliver-fitzroy,parent,secure,,,,,,https://www.wikidata.org/wiki/Q1667951,imported,Wikidata import,2026-12-16
@@ -385,11 +385,11 @@ margaret-of-anjou,henry-vi,spouse,married,,1445,1471,death,,https://www.wikidata
 william-fitz-robert-2nd-earl-of-gloucester,isabel-countess-of-gloucester,parent,secure,,,,,,https://www.wikidata.org/wiki/Q242636,imported,Wikidata import,2026-12-16
 isabel-countess-of-gloucester,john,spouse,married,,1189,1199,divorce,,https://www.wikidata.org/wiki/Q242636,imported,Wikidata import,2026-12-16
 henry-vi,edward-of-westminster,parent,secure,,,,,,https://www.wikidata.org/wiki/Q313262,imported,Wikidata import,2026-12-16
-john,richard-fitzroy,parent,secure,,,,,,https://www.wikidata.org/wiki/Q3430764,imported,Wikidata import,2026-12-16
+john,richard-fitzroy,parent,secure,no,,,,,https://www.kentarchaeology.org.uk/journal/131/rose-dover-d-1261-richard-chilham-and-inheritance-kent|https://finerollshenry3.org.uk/content/month/fm-08-2008.html|https://www.wikidata.org/wiki/Q3430764,researched,Claude research,2026-12-30
 richard-iii-of-england,edward-of-middleham-prince-of-wales,parent,secure,,,,,,https://www.wikidata.org/wiki/Q436676,imported,Wikidata import,2026-12-16
 richard-iii-of-england,john-of-gloucester,parent,secure,,,,,,https://www.wikidata.org/wiki/Q5888256,imported,Wikidata import,2026-12-16
-henry-ii,william-ix-count-of-poitiers,parent,secure,,,,,,https://www.wikidata.org/wiki/Q719148,imported,Wikidata import,2026-12-16
-eleanor-of-aquitaine,william-ix-count-of-poitiers,parent,secure,,,,,,https://www.wikidata.org/wiki/Q719148,imported,Wikidata import,2026-12-16
+henry-ii,william-ix-count-of-poitiers,parent,secure,yes,,,,,"https://fmg.ac/Projects/MedLands/ENGLAND,%20Kings%201066-1603.htm|https://www.wikidata.org/wiki/Q719148",researched,Claude research,2026-12-30
+eleanor-of-aquitaine,william-ix-count-of-poitiers,parent,secure,yes,,,,,"https://fmg.ac/Projects/MedLands/ENGLAND,%20Kings%201066-1603.htm|https://www.wikidata.org/wiki/Q719148",researched,Claude research,2026-12-30
 richard-iii-of-england,richard-plantagenet,parent,secure,,,,,,https://www.wikidata.org/wiki/Q7328454,imported,Wikidata import,2026-12-16
 edward-iii,william-of-hatfield,parent,secure,,,,,,https://www.wikidata.org/wiki/Q75382047,imported,Wikidata import,2026-12-16
 philippa-of-hainault,william-of-hatfield,parent,secure,,,,,,https://www.wikidata.org/wiki/Q75382047,imported,Wikidata import,2026-12-16
@@ -450,7 +450,7 @@ elizabeth-woodville,george-plantagenet-1st-duke-of-bedford,parent,secure,,,,,,ht
 elizabeth-woodville,catherine-of-york,parent,secure,,,,,,https://www.wikidata.org/wiki/Q229214,imported,Wikidata import,2026-12-16
 elizabeth-woodville,bridget-of-york,parent,secure,,,,,,https://www.wikidata.org/wiki/Q229214,imported,Wikidata import,2026-12-16
 elizabeth-woodville,edward-iv-of-england,spouse,married,,1464,1483,death,"Secret marriage at Grafton, traditionally 1 May 1464. Declared invalid in 1483 (Titulus Regius, 1484) on grounds of a precontract with Eleanor Butler; that act was repealed under Henry VII.",https://www.westminster-abbey.org/abbey-commemorations/royals/edward-iv|https://www.westminster-abbey.org/abbey-commemorations/commemorations/elizabeth-woodville|https://worldhistory.org/Edward_IV_of_England|https://www.wikidata.org/wiki/Q229214,researched,Claude research,2026-12-16
-berengaria-of-navarre,richard-i,spouse,married,,1191,1199,death,,https://www.wikidata.org/wiki/Q229807,imported,Wikidata import,2026-12-16
+berengaria-of-navarre,richard-i,spouse,married,,1191,1199,death,"Married 12 May 1191 at Limassol, Cyprus.","https://fmg.ac/Projects/MedLands/ENGLAND,%20Kings%201066-1603.htm|https://www.encyclopedia.com/women/dictionaries-thesauruses-pictures-and-press-releases/berengaria-navarre-c-1163-c-1230|https://www.wikidata.org/wiki/Q229807",researched,Claude research,2026-12-30
 joan-of-navarre,henry-iv,spouse,married,,1403,1413,,,https://www.wikidata.org/wiki/Q231476,imported,Wikidata import,2026-12-16
 henry-iv,philippa-of-england,parent,secure,,,,,,https://www.wikidata.org/wiki/Q235447,imported,Wikidata import,2026-12-16
 mary-de-bohun,philippa-of-england,parent,secure,,,,,,https://www.wikidata.org/wiki/Q235447,imported,Wikidata import,2026-12-16
@@ -461,8 +461,8 @@ mary-de-bohun,blanche-of-england,parent,secure,,,,,,https://www.wikidata.org/wik
 henry-iv,john-of-lancaster-duke-of-bedford,parent,secure,,,,,,https://www.wikidata.org/wiki/Q348441,imported,Wikidata import,2026-12-16
 mary-de-bohun,john-of-lancaster-duke-of-bedford,parent,secure,,,,,,https://www.wikidata.org/wiki/Q348441,imported,Wikidata import,2026-12-16
 henry-viii-of-england,henry-fitzroy-1st-duke-of-richmond-and-somerset,parent,secure,,,,,,https://www.wikidata.org/wiki/Q358863,imported,Wikidata import,2026-12-16
-edward-i,henry-of-england-1268,parent,secure,,,,,,https://www.wikidata.org/wiki/Q361793,imported,Wikidata import,2026-12-16
-eleanor-of-castile,henry-of-england-1268,parent,secure,,,,,,https://www.wikidata.org/wiki/Q361793,imported,Wikidata import,2026-12-16
+edward-i,henry-of-england-1268,parent,secure,yes,,,,,https://www.westminster-abbey.org/abbey-commemorations/royals/edward-i-and-eleanor-of-castile|https://www.wikidata.org/wiki/Q361793,researched,Claude research,2026-12-30
+eleanor-of-castile,henry-of-england-1268,parent,secure,yes,,,,,https://www.westminster-abbey.org/abbey-commemorations/royals/edward-i-and-eleanor-of-castile|https://www.wikidata.org/wiki/Q361793,researched,Claude research,2026-12-30
 henry-iv,humphrey-of-lancaster-1st-duke-of-gloucester,parent,secure,,,,,,https://www.wikidata.org/wiki/Q447541,imported,Wikidata import,2026-12-16
 mary-de-bohun,humphrey-of-lancaster-1st-duke-of-gloucester,parent,secure,,,,,,https://www.wikidata.org/wiki/Q447541,imported,Wikidata import,2026-12-16
 lord-guildford-dudley,lady-jane-grey,spouse,married,,1553,1554,,,https://www.wikidata.org/wiki/Q453480,imported,Wikidata import,2026-12-16
@@ -495,8 +495,8 @@ henry-iv,edward-plantagenet,parent,secure,,,,,,https://www.wikidata.org/wiki/Q75
 mary-de-bohun,edward-plantagenet,parent,secure,,,,,,https://www.wikidata.org/wiki/Q75382037,imported,Wikidata import,2026-12-16
 edward-i,joan-of-england-q75382059,parent,secure,,,,,,https://www.wikidata.org/wiki/Q75382059,imported,Wikidata import,2026-12-16
 eleanor-of-castile,joan-of-england-q75382059,parent,secure,,,,,,https://www.wikidata.org/wiki/Q75382059,imported,Wikidata import,2026-12-16
-edward-i,john-of-england-1266,parent,secure,,,,,,https://www.wikidata.org/wiki/Q75382060,imported,Wikidata import,2026-12-16
-eleanor-of-castile,john-of-england-1266,parent,secure,,,,,,https://www.wikidata.org/wiki/Q75382060,imported,Wikidata import,2026-12-16
+edward-i,john-of-england-1266,parent,secure,yes,,,,,https://www.westminster-abbey.org/abbey-commemorations/royals/edward-i-and-eleanor-of-castile|https://www.wikidata.org/wiki/Q75382060,researched,Claude research,2026-12-30
+eleanor-of-castile,john-of-england-1266,parent,secure,yes,,,,,https://www.westminster-abbey.org/abbey-commemorations/royals/edward-i-and-eleanor-of-castile|https://www.wikidata.org/wiki/Q75382060,researched,Claude research,2026-12-30
 edward-i,juliana-of-england,parent,secure,,,,,,https://www.wikidata.org/wiki/Q75382063,imported,Wikidata import,2026-12-16
 eleanor-of-castile,juliana-of-england,parent,secure,,,,,,https://www.wikidata.org/wiki/Q75382063,imported,Wikidata import,2026-12-16
 edward-i,berengaria-of-england,parent,secure,,,,,,https://www.wikidata.org/wiki/Q75382064,imported,Wikidata import,2026-12-16
@@ -583,8 +583,8 @@ elizabeth-of-york,arthur-prince-of-wales,parent,secure,,,,,,https://www.wikidata
 arthur-prince-of-wales,catherine-of-aragon,spouse,married,,1501,1502,death,,https://www.wikidata.org/wiki/Q711801,imported,Wikidata import,2026-12-16
 henry-vii-of-england,edmund-tudor-duke-of-somerset,parent,secure,,,,,,https://www.wikidata.org/wiki/Q718991,imported,Wikidata import,2026-12-16
 elizabeth-of-york,edmund-tudor-duke-of-somerset,parent,secure,,,,,,https://www.wikidata.org/wiki/Q718991,imported,Wikidata import,2026-12-16
-stephen,baldwin-de-boulogne,parent,secure,,,,,,https://www.wikidata.org/wiki/Q75382118,imported,Wikidata import,2026-12-16
-matilda-of-boulogne,baldwin-de-boulogne,parent,secure,,,,,,https://www.wikidata.org/wiki/Q75382118,imported,Wikidata import,2026-12-16
+stephen,baldwin-de-boulogne,parent,secure,yes,,,,,"https://fmg.ac/Projects/MedLands/ENGLAND,%20Kings%201066-1603.htm|https://www.wikidata.org/wiki/Q75382118",researched,Claude research,2026-12-30
+matilda-of-boulogne,baldwin-de-boulogne,parent,secure,yes,,,,,"https://fmg.ac/Projects/MedLands/ENGLAND,%20Kings%201066-1603.htm|https://www.wikidata.org/wiki/Q75382118",researched,Claude research,2026-12-30
 stephen,matilda-de-blois,parent,secure,,,,,,https://www.wikidata.org/wiki/Q75382120,imported,Wikidata import,2026-12-16
 matilda-of-boulogne,matilda-de-blois,parent,secure,,,,,,https://www.wikidata.org/wiki/Q75382120,imported,Wikidata import,2026-12-16
 richard-ii,richard-maudelyn,parent,secure,,,,,,https://www.wikidata.org/wiki/Q75384746,imported,Wikidata import,2026-12-16
